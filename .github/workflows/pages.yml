@@ -34,13 +34,13 @@ jobs:
             node "tools/check-mock.mjs" "tools/new/m$n/index.mjs"
           done
           git diff --exit-code -- data.js
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - name: Package site
         run: |
           mkdir _site
           cp index.html data.js _site/
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
         id: deployment
