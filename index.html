@@ -103,6 +103,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .fb:empty{display:none}
 .fb p{margin:0 0 6px}
 .fb p:last-child{margin:0}
+.discussion-toggle{margin-top:14px}
 .verdict{font:700 17px/1.4 var(--sans)}
 .verdict.ok{color:var(--ok)}
 .verdict.no{color:var(--no)}
@@ -263,9 +264,12 @@ function stemHTML(it) {
   return out + esc(it.q.slice(at));
 }
 
-function feedback(it, a) {
+function feedback(it, a, preview = false) {
   const good = right(it, a);
-  return `<p class="verdict ${good ? 'ok' : 'no'}">${!a ? `Tidak dijawab.${keyText(it)}` : good ? 'Benar.' : `Belum tepat.${keyText(it)}`}</p>${it.fix ? `<p><b>Perbaikan:</b> ${esc(it.fix)}</p>` : ''}${it.why && !it.more ? `<p>${esc(it.why)}</p>` : ''}${it.note ? `<p class="note">${esc(it.note)}</p>` : ''}`;
+  const verdict = preview
+    ? (it.free ? 'Semua pilihan diterima.' : keyText(it).trim())
+    : (!a ? `Tidak dijawab.${keyText(it)}` : good ? 'Benar.' : `Belum tepat.${keyText(it)}`);
+  return `<p class="verdict${preview ? '' : good ? ' ok' : ' no'}">${verdict}</p>${it.fix ? `<p><b>Perbaikan:</b> ${esc(it.fix)}</p>` : ''}${it.why && !it.more ? `<p>${esc(it.why)}</p>` : ''}${it.note ? `<p class="note">${esc(it.note)}</p>` : ''}`;
 }
 
 const EXP = {};
@@ -304,6 +308,11 @@ function paintQ(just) {
   const prev = r.i > 0 ? s.parts.find((p) => r.ns[r.i - 1] >= p.from && r.ns[r.i - 1] <= p.to) : null;
   const a = r.a[n];
   const rev = revealed(r, n);
+  const canPreview = r.mode === 'latihan' && !rev && !!it.more;
+  const preview = canPreview && !!view.preview;
+  const discussionToggle = canPreview
+    ? `<button class="btn discussion-toggle" data-act="discussion" aria-expanded="${preview}" aria-controls="discussion">${preview ? 'Tutup pembahasan' : 'Lihat pembahasan'}</button>`
+    : '';
   const opts = it.opts.map((o, k) => {
     const l = L[k], mine = a === l, good = rev && right(it, l) && (mine || !it.free), wrong = rev && mine && !good;
     const isKey = good && !it.free;
@@ -316,9 +325,10 @@ function paintQ(just) {
     : view.review ? '<button class="btn pri" data-act="quit">Ke hasil</button>'
     : `<button class="btn pri" data-act="finish">${r.mode === 'simulasi' ? 'Kumpulkan' : 'Lihat hasil'}</button>`;
   const dir = part.directions && part !== prev ? `<p class="dir">${esc(part.directions)}</p>` : '';
-  document.getElementById('q').innerHTML = `<h2 id="qh" tabindex="-1"><span class="qn">${n}</span><span class="pt">${esc(part.title)}</span></h2>${dir}<p class="stem${it.u ? ' we' : ''}">${stemHTML(it)}</p><div class="opts" role="group" aria-label="Pilihan jawaban soal ${n}">${opts}</div><div class="fb">${rev ? feedback(it, a) : ''}</div>${rev ? moreHTML(s, n, it) : ''}<div class="nav"><button class="btn" data-act="step" data-d="-1"${r.i === 0 ? ' disabled' : ''}>Sebelumnya</button>${next}</div>`;
+  const discussion = rev || preview ? `<div class="fb">${feedback(it, a, preview)}</div>${moreHTML(s, n, it)}` : '';
+  document.getElementById('q').innerHTML = `<h2 id="qh" tabindex="-1"><span class="qn">${n}</span><span class="pt">${esc(part.title)}</span></h2>${dir}<p class="stem${it.u ? ' we' : ''}">${stemHTML(it)}</p><div class="opts" role="group" aria-label="Pilihan jawaban soal ${n}">${opts}</div>${discussionToggle}<div id="discussion"${discussion ? '' : ' hidden'}>${discussion}</div><div class="nav"><button class="btn" data-act="step" data-d="-1"${r.i === 0 ? ' disabled' : ''}>Sebelumnya</button>${next}</div>`;
   document.getElementById('count').textContent = `${r.i + 1}/${r.ns.length}`;
-  if (s.passages) paintPsg(s, it, rev);
+  if (s.passages) paintPsg(s, it, rev || preview);
 }
 
 function markText(t, rs) {
@@ -441,6 +451,7 @@ function pick(l) {
 function goTo(i) {
   const r = R();
   if (i < 0 || i >= r.ns.length) return;
+  if (r.i !== i) view.preview = false;
   r.i = i;
   if (!view.review) save();
   paintQ();
@@ -494,6 +505,10 @@ const ACT = {
     ask(blank ? `${blank} soal belum dijawab. Kumpulkan sekarang?` : 'Kumpulkan dan lihat hasil?', 'Kumpulkan', () => finish(false));
   },
   pick: (b) => pick(b.dataset.l),
+  discussion: () => {
+    view.preview = !view.preview;
+    keepFocus(() => paintQ());
+  },
   step: (b) => goTo(R().i + Number(b.dataset.d)),
   go: (b) => (view.name === 'result' ? ACT.review(b) : goTo(Number(b.dataset.i))),
   psg: (b) => {
