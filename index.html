@@ -227,7 +227,7 @@ function homeView() {
   const resume = r ? `<div class="resume"><p>Belum selesai: <b>${esc(SEC[r.sec].test)}, ${esc(SEC[r.sec].title)}</b> (${MODE[r.mode]}), soal ${r.i + 1} dari ${r.ns.length}${r.mode === 'simulasi' ? `, sisa waktu ${clock(r.left)}` : ''}.</p><div class="acts"><button class="btn pri" data-act="resume">Lanjutkan</button><button class="btn" data-act="discard">Buang</button></div></div>` : '';
   const tests = T.tests.map((t) => `<section class="test"><h2>${esc(t.title)}</h2>${t.sections.map((s) => secRow(SEC[s.id])).join('')}</section>`).join('');
   const warn = storeOk ? '' : '<p class="warn">Riwayat tidak dapat disimpan di peramban ini. Latihan tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
-  return `<header class="cover band"><div class="wrap"><h1 tabindex="-1">Latihan TOEFL</h1>${resume}</div></header><main class="band wrap">${warn}${tests}</main>`;
+  return `<header class="cover"><div class="band wrap"><h1 tabindex="-1">Latihan TOEFL</h1>${resume}</div></header><main class="band wrap">${warn}${tests}</main>`;
 }
 
 function secRow(s) {
