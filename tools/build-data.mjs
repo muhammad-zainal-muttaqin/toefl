@@ -139,18 +139,18 @@ const swParts = [
   { title: 'Structure', from: 1, to: 15, directions: structure.directions },
   { title: 'Written Expression', from: 16, to: 40, directions: written.directions },
 ];
-const test = (id, title, note, sw, r, passages) => ({
-  id, title, note,
+const test = (id, title, sw, r, passages) => ({
+  id, title,
   sections: [
     { id: `${id}-sw`, title: 'Structure & Written Expression', minutes: 25, parts: swParts, items: sw },
     { id: `${id}-r`, title: 'Reading', minutes: 55, parts: passages.map(({ title, from, to }) => ({ title, from, to })), passages, items: r },
   ],
 });
 
-const tests = [test('m1', 'Mock Test 1', undefined, m1Sw, m1R, m1Passages)];
+const tests = [test('m1', 'Mock Test 1', m1Sw, m1R, m1Passages)];
 for (const id of ['m2', 'm3', 'm4']) {
   const b = buildPaket(id);
-  tests.push(test(id, mocks[id].title, 'Kunci ditentukan oleh AI, bukan kunci resmi.', b.sw, b.r, b.passages));
+  tests.push(test(id, mocks[id].title, b.sw, b.r, b.passages));
 }
 for (const t of tests) {
   const ex = EXPLAIN[t.id];
@@ -162,7 +162,7 @@ const newDir = join(root, 'tools', 'new');
 const newIds = !CHECK && existsSync(newDir) ? readdirSync(newDir).filter((d) => /^m\d+$/.test(d) && existsSync(join(newDir, d, 'index.mjs'))).sort((a, b) => +a.slice(1) - +b.slice(1)) : [];
 for (const d of newIds) {
   const b = newTest(await load(join(newDir, d, 'index.mjs')));
-  tests.push(test(b.id, b.title, 'Soal, kunci, dan pembahasan dibuat oleh AI.', b.sw, b.r, b.passages));
+  tests.push(test(b.id, b.title, b.sw, b.r, b.passages));
 }
 
 for (const t of tests) {
