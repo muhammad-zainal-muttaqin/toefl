@@ -1,0 +1,386 @@
+Mock Test 2, Structure & Written Expression
+
+### Soal 1 (Structure)
+---- on the first Saturday in May at Churchill Downs.
+  (A) For the running of the Kentucky Derby
+  (B) The Kentucky Derby is run
+  (C) To run the Kentucky Derby
+  (D) When the Kentucky Derby is run
+Kunci: B
+Catatan singkat: Kalimat belum memiliki subjek dan kata kerja; "The Kentucky Derby is run" melengkapi keduanya.
+
+### Soal 2 (Structure)
+According to ---- quantum mechanics, it is normally impossible to pinpoint the orbit of an electron bond to an atom.
+  (A) The related laws
+  (B) The laws are related
+  (C) The laws of
+  (D) The laws are relate
+Kunci: C
+Catatan singkat: Setelah "According to" dibutuhkan frasa nomina: "the laws of quantum mechanics".
+
+### Soal 3 (Structure)
+Chicago is home to more than 4 million people ---- as many as 54 languages and dialects.
+  (A) Speak
+  (B) They speak
+  (C) Spoke
+  (D) Speaking
+Kunci: D
+Catatan singkat: Bentuk ringkas klausa adjektiva: "people (who are) speaking as many as 54 languages".
+
+### Soal 4 (Structure)
+When Mexico ceded California to the United States in 1848, signers of the treatry did not know ---- had been discovered there.
+  (A) Golden
+  (B) That with gold
+  (C) That gold
+  (D) With gold
+Kunci: C
+Catatan singkat: "Know" membutuhkan klausa nomina sebagai objek: "that gold had been discovered".
+
+### Soal 5 (Structure)
+Rubber came to the attention of Europeans ---- found Native Americans using it.
+  (A) Explorer
+  (B) After explorers
+  (C) When explored
+  (D) After explorers they
+Kunci: B
+Catatan singkat: "After" sebagai konjungsi diikuti subjek "explorers" untuk kata kerja "found".
+
+### Soal 6 (Structure)
+Most asteroids are located in ---- called the asteroid belt.
+  (A) What is
+  (B) What is in
+  (C) Is what
+  (D) Is it
+Kunci: A
+Catatan singkat: Setelah preposisi "in" dibutuhkan klausa nomina: "in what is called the asteroid belt".
+
+### Soal 7 (Structure)
+About three-fourth of the books published in the United States are put out by publishers ---- in New York City.
+  (A) Locates
+  (B) Located
+  (C) They locate
+  (D) They are located
+Kunci: B
+Catatan singkat: Bentuk ringkas klausa adjektiva pasif: "publishers (that are) located in New York City".
+
+### Soal 8 (Structure)
+The physical phenomenon ---- use to obtain water from the soil is osmosis.
+  (A) Plants have roots
+  (B) That plant roots
+  (C) What plant roots
+  (D) Plants are rooted
+Kunci: B
+Catatan singkat: Klausa adjektiva "that plant roots use" menerangkan "phenomenon"; kata kerja utamanya "is".
+
+### Soal 9 (Structure)
+More books have been written about the Civil War ---- any other war in history.
+  (A) That there is
+  (B) About
+  (C) Of
+  (D) Than about
+Kunci: D
+Catatan singkat: Perbandingan "more ... than" dibuat sejajar: "about the Civil War than about any other war".
+
+### Soal 10 (Structure)
+A sheet of clear glass, ---- with a film or metal, results in a luminously clear mirror.
+  (A) When backed
+  (B) It is backed
+  (C) Is backed
+  (D) When is it backed
+Kunci: A
+Catatan singkat: Bentuk ringkas klausa keterangan: "when (it is) backed with a film".
+
+### Soal 11 (Structure)
+The Liberty Bell, ---- its own pavilion on Independence Mall, hung for nearly a century at Independence Hall.
+  (A) That now has
+  (B) Now has
+  (C) When does it have
+  (D) Which now has
+Kunci: D
+Catatan singkat: Klausa adjektiva nonrestriktif di antara koma memakai "which": "which now has its own pavilion".
+
+### Soal 12 (Structure)
+Not until about 8.000 years ago ---- come into use.
+  (A) Bronze tools for weapons
+  (B) Bronze tools for weapons have
+  (C) Bronze tools for weapons were to
+  (D) Did bronze tools for weapons
+Kunci: D
+Catatan singkat: Setelah "Not until ..." di awal kalimat, auxiliary dan subjek dibalik: "did bronze tools ... come".
+
+### Soal 13 (Structure)
+The state of Michigan can rightfully claim to be a "Water Wonderland" ---- gas a 3,121-mile shoreline.
+  (A) Because
+  (B) That
+  (C) In that it
+  (D) That it
+Kunci: C
+Catatan singkat: "In that" berarti "karena"; klausa ini membutuhkan subjek "it" untuk kata kerja "has" (tertulis "gas" di sumber).
+
+### Soal 14 (Structure)
+---- glacial sediment, the moister the surface soil becomes.
+  (A) It is thicker
+  (B) In the thick
+  (C) The thicker the
+  (D) The thick
+Kunci: C
+Catatan singkat: Pola "the + komparatif ..., the + komparatif": "The thicker the glacial sediment, the moister ...".
+
+### Soal 15 (Structure)
+---- cut away, the wheel could be strengthened with struts or crossbars.
+  (A) Were large sections of a wheel
+  (B) Large sections of a wheel
+  (C) Large sections of a wheel were
+  (D) Large sections of a wheel to
+Kunci: A
+Catatan singkat: Kondisional tanpa "if" dengan inversi: "Were large sections cut away" sama dengan "If large sections were cut away".
+
+### Soal 16 (Written Expression)
+Various chemical element have more than one isotope.
+  (A) chemical
+  (B) element
+  (C) one
+  (D) isotope
+Kunci: B
+Perbaikan: element → elements
+Catatan singkat: "Various" diikuti kata benda jamak.
+
+### Soal 17 (Written Expression)
+Top management must took a hard look at its current product lines to see if resources can be reallocated.
+  (A) took
+  (B) look
+  (C) its
+  (D) product
+Kunci: A
+Perbaikan: took → take
+Catatan singkat: Setelah modal "must" harus kata kerja bentuk dasar.
+
+### Soal 18 (Written Expression)
+Today, the glaciers of the world occupies about 10 percent of the Earth's surface.
+  (A) Today
+  (B) occupies
+  (C) about
+  (D) percent
+Kunci: B
+Perbaikan: occupies → occupy
+Catatan singkat: Subjek "the glaciers" jamak.
+
+### Soal 19 (Written Expression)
+Polystyrene comes in both a hard form or a lightweight foam.
+  (A) comes
+  (B) hard
+  (C) or
+  (D) foam
+Kunci: C
+Perbaikan: or → and
+Catatan singkat: Pasangan korelatif yang benar adalah "both ... and".
+
+### Soal 20 (Written Expression)
+Although the bow and arrow were first invented in the Mesolithic Period, it continued to be used for hunting in the early Neolithic Period.
+  (A) first invented
+  (B) it
+  (C) be used
+  (D) hunting
+Kunci: B
+Perbaikan: it → they
+Catatan singkat: Pronomina merujuk "the bow and arrow" yang jamak (kata kerjanya "were").
+
+### Soal 21 (Written Expression)
+An understanding of latent heat became importantly in the improvement of the steam engine.
+  (A) an
+  (B) became
+  (C) importantly
+  (D) improvement
+Kunci: C
+Perbaikan: importantly → important
+Catatan singkat: Setelah "became" dibutuhkan adjektiva.
+
+### Soal 22 (Written Expression)
+Only a few mineral can resist weathering by rain water, which is a weak acid.
+  (A) only
+  (B) mineral
+  (C) resist
+  (D) which is
+Kunci: B
+Perbaikan: mineral → minerals
+Catatan singkat: "A few" diikuti kata benda jamak.
+
+### Soal 23 (Written Expression)
+The Stanley brothers built their first small steam car in 1897, and 200 were sell by the end of the first year.
+  (A) built
+  (B) their
+  (C) were
+  (D) sell
+Kunci: D
+Perbaikan: sell → sold
+Catatan singkat: Bentuk pasif membutuhkan past participle: "were sold".
+
+### Soal 24 (Written Expression)
+All of the Great Lakes is in the United States and Canada except Lake Michigan, which is entirely in the United States.
+  (A) is
+  (B) except
+  (C) which
+  (D) entirely
+Kunci: A
+Perbaikan: is → are
+Catatan singkat: "All of the Great Lakes" jamak.
+
+### Soal 25 (Written Expression)
+Kangaroos sometimes rest or groom themselves while they are sitting on them hind legs.
+  (A) rest or groom
+  (B) themselves
+  (C) them
+  (D) legs
+Kunci: C
+Perbaikan: them → their
+Catatan singkat: Sebelum kata benda dipakai possessive adjective "their".
+
+### Soal 26 (Written Expression)
+Despite the turmoil of the Civil War, the relative new game of "base-ball" attracted great numbers of spectators.
+  (A) despite
+  (B) relative
+  (C) attracted
+  (D) numbers
+Kunci: B
+Perbaikan: relative → relatively
+Catatan singkat: Adjektiva "new" diterangkan adverbia "relatively".
+
+### Soal 27 (Written Expression)
+Anyone who takes the Rorschach test for personality are asked to interpret a series of inkblots.
+  (A) who
+  (B) takes
+  (C) are asked
+  (D) series
+Kunci: C
+Perbaikan: are asked → is asked
+Catatan singkat: Subjek "Anyone" tunggal.
+
+### Soal 28 (Written Expression)
+Alexander Hamilton's financial program included a central bank to serve the Treasury, provide a depository for public money, and regulation of the currency.
+  (A) included
+  (B) central
+  (C) regulation of
+  (D) currency
+Kunci: C
+Perbaikan: regulation of → regulate
+Catatan singkat: Harus sejajar: "to serve ..., provide ..., and regulate ...".
+
+### Soal 29 (Written Expression)
+In 1890, the city of Pasadena has started sponsorship of the Tournament of Roses Parade on New Year's morning.
+  (A) has started
+  (B) sponsorship
+  (C) on
+  (D) morning
+Kunci: A
+Perbaikan: has started → started
+Catatan singkat: Keterangan waktu lampau "In 1890" memakai simple past.
+
+### Soal 30 (Written Expression)
+The Louisiana state legal system is based with the legal system established.
+  (A) legal
+  (B) with
+  (C) legal
+  (D) established
+Kunci: B
+Perbaikan: with → on
+Catatan singkat: Pasangan yang benar adalah "based on".
+
+### Soal 31 (Written Expression)
+The White House was designed by Jameds Hobar, an Irishman whom the proposal in the design competition won $500.
+  (A) designed
+  (B) an
+  (C) whom the
+  (D) won
+Kunci: C
+Perbaikan: whom the → whose
+Catatan singkat: Kepemilikan memakai "whose": "an Irishman whose proposal ... won". ("Jameds Hobar" di sumber maksudnya James Hoban.)
+
+### Soal 32 (Written Expression)
+Fuel cells, alike batteries, generate electricity by chemical reaction.
+  (A) alike
+  (B) generate
+  (C) electricity
+  (D) chemical reaction
+Kunci: A
+Perbaikan: alike → like
+Catatan singkat: "Like" adalah preposisi yang berarti "seperti"; "alike" tidak dipakai sebelum kata benda.
+
+### Soal 33 (Written Expression)
+The Virginia Company, which founded colony at Jamestown, sent over glassmakers from Poland with the intention of developing the glass-making industry in the New World.
+  (A) which
+  (B) colony
+  (C) of developing
+  (D) industry
+Kunci: B
+Perbaikan: colony → the colony
+Catatan singkat: Kata benda tunggal yang dapat dihitung membutuhkan artikel: "the colony".
+
+### Soal 34 (Written Expression)
+Of the more than 1,300 volcanoes in the world, only about 600 can classify as active.
+  (A) volcanoes
+  (B) only
+  (C) classify
+  (D) active
+Kunci: C
+Perbaikan: classify → be classified
+Catatan singkat: Gunung api diklasifikasikan, jadi bentuknya pasif: "can be classified".
+
+### Soal 35 (Written Expression)
+Ben Franklin, needing one set of lenses for distant vision and other for near vision, devised bifocals in 1784.
+  (A) needing
+  (B) distant vision
+  (C) other
+  (D) devised
+Kunci: C
+Perbaikan: other → another
+Catatan singkat: Kata benda tunggal "set" memakai "another".
+
+### Soal 36 (Written Expression)
+Key West traces its modern settlement to an American business who purchased the island in 1882.
+  (A) its
+  (B) settlement
+  (C) business
+  (D) purchased
+Kunci: C
+Perbaikan: business → businessman
+Catatan singkat: "Who" merujuk orang, jadi "businessman".
+
+### Soal 37 (Written Expression)
+The Indianapolis 500 race is run each Memorial Day weekend on the two-and-a-half-miles Motor Speedway track outside of Indianapolis.
+  (A) run
+  (B) each
+  (C) miles
+  (D) outside
+Kunci: C
+Perbaikan: miles → mile
+Catatan singkat: Kata majemuk sebelum kata benda memakai bentuk tunggal: "two-and-a-half-mile track".
+
+### Soal 38 (Written Expression)
+The streets of Salt Lake City were laid out wide enough for an ex cart to do a turn without brushing the curb.
+  (A) laid
+  (B) wide enough
+  (C) do
+  (D) without brushing
+Kunci: C
+Perbaikan: do → make
+Catatan singkat: Kolokasi yang benar adalah "make a turn". ("ex cart" di sumber maksudnya "ox cart".)
+
+### Soal 39 (Written Expression)
+Most of the vertebrae have two flanges, or wings, one on each side, calling transverse processes.
+  (A) most
+  (B) have
+  (C) side
+  (D) calling
+Kunci: D
+Perbaikan: calling → called
+Catatan singkat: Sayap itu disebut, jadi bentuk pasif "called".
+
+### Soal 40 (Written Expression)
+Overlooking the Hudson River in New York, the Cloisters included parts several medieval monasteries and chapels brought from Europe.
+  (A) overlooking
+  (B) included
+  (C) parts
+  (D) brought
+Kunci: C
+Perbaikan: parts → parts of
+Catatan singkat: Dibutuhkan preposisi: "parts of several medieval monasteries".

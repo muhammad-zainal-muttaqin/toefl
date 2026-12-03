@@ -1,0 +1,388 @@
+Mock Test 1, Structure & Written Expression
+
+### Soal 1 (Structure)
+_____ lived on Earth for nearly 150 million years.
+  (A) Dinosaurs
+  (B) Dinosaurs who
+  (C) If dinosaurs
+  (D) Since dinosaurs
+Kunci: A
+Catatan singkat: Kalimat membutuhkan subjek untuk kata kerja "lived". Pilihan lain membuat klausa tidak lengkap.
+
+### Soal 2 (Structure)
+Early printers arranged type into _____ a small, flat composing stick.
+  (A) words
+  (B) are words on
+  (C) words on
+  (D) the words are on
+Kunci: C
+Catatan singkat: Setelah "into" dibutuhkan objek "words", lalu preposisi "on" untuk menyatakan tempat.
+
+### Soal 3 (Structure)
+____ along most of its length into an upper chamber and a lower chamber.
+  (A) The divided cochlea
+  (B) Dividing the cochlea
+  (C) The cochlea is divided
+  (D) With a divided cochlea
+Kunci: C
+Catatan singkat: Kalimat belum memiliki subjek dan kata kerja. Hanya C yang memberikan keduanya (pasif "is divided").
+
+### Soal 4 (Structure)
+Yeast is an organic catalyst ____ known to prehistoric humanity.
+  (A) was
+  (B) which was
+  (C) which it
+  (D) which
+Kunci: B
+Catatan singkat: Klausa adjektiva membutuhkan kata ganti relatif dan kata kerja: "which was known".
+
+### Soal 5 (Structure)
+Many communities ____ a complex system of linguistic levels in order to show respect.
+  (A) useful
+  (B) use already made
+  (C) making it useful
+  (D) make use of
+Kunci: D
+Catatan singkat: Subjek "Many communities" membutuhkan kata kerja utama: "make use of".
+
+### Soal 6 (Structure)
+The ear is a flexible organ, ____ simply was not designed to withstand the noise of modern living.
+  (A) but it
+  (B) it
+  (C) but
+  (D) its
+Kunci: A
+Catatan singkat: Dua klausa independen digabung dengan koma dan "but"; klausa kedua membutuhkan subjek "it".
+
+### Soal 7 (Structure)
+In 1934, Chemist Wallace Carothers produced a plastic which ____ nylon.
+  (A) his call
+  (B) he called
+  (C) to call him
+  (D) calling
+Kunci: B
+Catatan singkat: Klausa relatif setelah "which" membutuhkan subjek dan kata kerja: "he called".
+
+### Soal 8 (Structure)
+As ____ grows, the shell in which it lives grows, too.
+  (A) a mollusk
+  (B) a mollusk it
+  (C) has a mollusk
+  (D) it has a mollusk
+Kunci: A
+Catatan singkat: "As" adalah konjungsi, jadi klausanya membutuhkan subjek "a mollusk" untuk kata kerja "grows".
+
+### Soal 9 (Structure)
+The first ____ the Civil War was fired from Fort Johnson upon Fort Sumter on April 12, 1861.
+  (A) shot
+  (B) shot in
+  (C) shot was in
+  (D) it was shot
+Kunci: B
+Catatan singkat: Subjek "The first shot in the Civil War" sudah memiliki kata kerja "was fired"; yang kurang hanya preposisi "in".
+Catatan sumber: Kunci di Mock1.txt tertulis A. "The first shot the Civil War" tidak gramatikal, jadi jawaban yang benar adalah B.
+
+### Soal 10 (Structure)
+Stalactites are formed in caves by groundwater _____ dissolved lime.
+  (A) it contains
+  (B) containing
+  (C) contains
+  (D) containment
+Kunci: B
+Catatan singkat: Bentuk ringkas klausa adjektiva: "groundwater (which is) containing dissolved lime".
+
+### Soal 11 (Structure)
+By studying the movements of the Sun and Moon, even early astronomers could ____ eclipses would take place.
+  (A) predicting when
+  (B) when it predicts
+  (C) the prediction when
+  (D) predict when
+Kunci: D
+Catatan singkat: Setelah modal "could" harus kata kerja bentuk dasar: "predict".
+
+### Soal 12 (Structure)
+Coffee probably originally grew wild in Ethiopia in the province of Kaffe, and from there ____ to southern Arabia.
+  (A) bringing it
+  (B) it was brought
+  (C) brought it
+  (D) brought with it
+Kunci: B
+Catatan singkat: Klausa setelah "and from there" membutuhkan subjek dan kata kerja; kopi dibawa, jadi pasif "it was brought".
+
+### Soal 13 (Structure)
+Alabama was occupied by the French and Spanish before ____ to England in 1763.
+  (A) was ceded
+  (B) ceded to it
+  (C) it was ceded
+  (D) ceded it
+Kunci: C
+Catatan singkat: "Before" sebagai konjungsi diikuti klausa lengkap: "it was ceded".
+
+### Soal 14 (Structure)
+A group of winged reptiles ____ pterosaurs is believed to have been the first vertebrates with the power of flight.
+  (A) call
+  (B) calls
+  (C) called
+  (D) is called
+Kunci: C
+Catatan singkat: Kata kerja utama sudah ada ("is believed"); "called pterosaurs" adalah bentuk ringkas "which are called".
+
+### Soal 15 (Structure)
+On November 23, 1863, Grant stunned the Confederates on Missionary Ridge with what ____ to be a full-dress military parade of troops who unexpectedly opened fire.
+  (A) appeared
+  (B) appearing
+  (C) appearance
+  (D) apparent
+Kunci: A
+Catatan singkat: Klausa nomina "what" membutuhkan kata kerja: "what appeared to be".
+
+### Soal 16 (Written Expression)
+Vast flows of information is carried on hair-thin fiber-optic cables.
+  (A) Vast
+  (B) information
+  (C) is
+  (D) cables
+Kunci: C
+Perbaikan: is → are
+Catatan singkat: Subjek "Vast flows" jamak, jadi kata kerjanya "are".
+
+### Soal 17 (Written Expression)
+The crafting of fine violins has been proceeding for several century as a secret art.
+  (A) fine
+  (B) proceeding
+  (C) century
+  (D) secret
+Kunci: C
+Perbaikan: century → centuries
+Catatan singkat: "Several" diikuti kata benda jamak: "centuries".
+
+### Soal 18 (Written Expression)
+Linguistic conflicts due to divided ethnic and national loyalties can be both biter or violent.
+  (A) due to
+  (B) divided
+  (C) or
+  (D) violent
+Kunci: C
+Perbaikan: or → and
+Catatan singkat: Pasangan korelatif yang benar adalah "both ... and".
+
+### Soal 19 (Written Expression)
+In 1851, with the publication of hers antislavery novel, Harriet Beecher Stowe rocketed to fame.
+  (A) hers
+  (B) novel
+  (C) rocketed
+  (D) fame
+Kunci: A
+Perbaikan: hers → her
+Catatan singkat: Sebelum kata benda dipakai possessive adjective "her", bukan "hers".
+
+### Soal 20 (Written Expression)
+The smallest and simple living organisms on Earth are bacteria.
+  (A) simple
+  (B) living
+  (C) on
+  (D) are
+Kunci: A
+Perbaikan: simple → simplest
+Catatan singkat: Harus sejajar dengan superlatif "smallest": "simplest".
+
+### Soal 21 (Written Expression)
+The effort to determine the exact numerical value of pi has now reach 2.16 billion decimal digits.
+  (A) effort
+  (B) numerical
+  (C) now reach
+  (D) decimal digits
+Kunci: C
+Perbaikan: now reach → now reached
+Catatan singkat: Present perfect: "has now reached".
+
+### Soal 22 (Written Expression)
+The hammerhead shark is usual found in warm, of the temperate waters.
+  (A) usual
+  (B) warm
+  (C) temperate
+  (D) waters
+Kunci: A
+Perbaikan: usual → usually
+Catatan singkat: Kata kerja "found" diterangkan adverbia: "usually".
+
+### Soal 23 (Written Expression)
+Princeton University, which was establish in 1746, is one of the oldest universities in the United States.
+  (A) establish
+  (B) one
+  (C) oldest
+  (D) universities
+Kunci: A
+Perbaikan: establish → established
+Catatan singkat: Bentuk pasif membutuhkan past participle: "was established".
+
+### Soal 24 (Written Expression)
+According to a World Resource Institute report, a significant part of forest acreage disappear each year.
+  (A) According
+  (B) significant
+  (C) disappear
+  (D) each
+Kunci: C
+Perbaikan: disappear → disappears
+Catatan singkat: Subjek "a significant part" tunggal, jadi "disappears".
+
+### Soal 25 (Written Expression)
+The Earth's crust is composed of 15 plates which float on the partially molten layer below they.
+  (A) plates
+  (B) float
+  (C) partially
+  (D) they
+Kunci: D
+Perbaikan: they → them
+Catatan singkat: Setelah preposisi "below" dipakai pronomina objek "them".
+
+### Soal 26 (Written Expression)
+As one climbs high up a mountain, the air becomes both colder or thinner.
+  (A) climbs
+  (B) becomes
+  (C) or
+  (D) thinner
+Kunci: C
+Perbaikan: or → and
+Catatan singkat: Pasangan korelatif yang benar adalah "both ... and".
+
+### Soal 27 (Written Expression)
+When a bound is broke into several pieces, doctors may pin the pieces together for proper healing.
+  (A) broke
+  (B) pieces
+  (C) pin
+  (D) healing
+Kunci: A
+Perbaikan: broke → broken
+Catatan singkat: Bentuk pasif membutuhkan past participle: "is broken". ("bound" pada sumber maksudnya "bone".)
+
+### Soal 28 (Written Expression)
+The long necks of much plant-eating dinosaurs were useful for reaching up to the treetops to feed.
+  (A) much
+  (B) were
+  (C) useful
+  (D) reaching
+Kunci: A
+Perbaikan: much → many
+Catatan singkat: "Dinosaurs" dapat dihitung, jadi "many", bukan "much".
+
+### Soal 29 (Written Expression)
+Hippocrates believed the good health was dependently on the balance of the four fluids of the body.
+  (A) believed
+  (B) dependently
+  (C) balance
+  (D) fluids
+Kunci: B
+Perbaikan: dependently → dependent
+Catatan singkat: Setelah "was" dibutuhkan adjektiva: "dependent on".
+
+### Soal 30 (Written Expression)
+A jet stream is a flat and narrow tube of air the moves more rapid than the surrounding air.
+  (A) flat and narrow
+  (B) air
+  (C) rapid
+  (D) surrounding
+Kunci: C
+Perbaikan: rapid → rapidly
+Catatan singkat: Kata kerja "moves" diterangkan adverbia: "rapidly". ("the moves" seharusnya "that moves", tetapi bagian itu tidak digarisbawahi.)
+
+### Soal 31 (Written Expression)
+Because mistletoe berries are poisonous, everyone with Christmas decorations containing mistletoe need to be aware of the potential danger.
+  (A) poisonous
+  (B) containing
+  (C) need
+  (D) danger
+Kunci: C
+Perbaikan: need → needs
+Catatan singkat: "Everyone" tunggal, jadi "needs".
+
+### Soal 32 (Written Expression)
+When Pierre L'Enfant designed the national capital in 1791, her envisioned a broad boulevard linking the White House and the Capital.
+  (A) designed
+  (B) capital
+  (C) her
+  (D) linking
+Kunci: C
+Perbaikan: her → he
+Catatan singkat: Subjek klausa adalah Pierre L'Enfant (laki-laki), jadi "he".
+
+### Soal 33 (Written Expression)
+In a copperhead snakes, the venom flows from a single venom glands to a pair of hollow teeth.
+  (A) snakes
+  (B) glands
+  (C) pair
+  (D) teeth
+Kunci: A (jawaban lain yang juga diterima: B)
+Perbaikan: snakes → snake
+Catatan singkat: Setelah "a" dipakai kata benda tunggal: "snake".
+Catatan sumber: Kalimat sumber juga memuat "a single venom glands" (seharusnya "gland"), sehingga A dan B sama-sama dinilai benar.
+
+### Soal 34 (Written Expression)
+A hawk swallows its food in large pieces, digest some of it, and regurgitating the rest.
+  (A) its
+  (B) pieces
+  (C) some
+  (D) regurgitating
+Kunci: D
+Perbaikan: regurgitating → regurgitates
+Catatan singkat: Harus sejajar dengan "swallows" dan "digest(s)": "regurgitates".
+
+### Soal 35 (Written Expression)
+Defects can occurring when liquid helium undergoes a phase transition to its superfluid phase.
+  (A) Defects
+  (B) occurring
+  (C) undergoes
+  (D) its
+Kunci: B
+Perbaikan: occurring → occur
+Catatan singkat: Setelah modal "can" harus kata kerja bentuk dasar: "occur".
+
+### Soal 36 (Written Expression)
+Cavemen created a large amount of early works of art using a mixture of clay, chalk, and burned wood and bones.
+  (A) amount
+  (B) mixture
+  (C) burned
+  (D) bones
+Kunci: A
+Perbaikan: amount → number
+Catatan singkat: "Works" dapat dihitung, jadi "number", bukan "amount".
+
+### Soal 37 (Written Expression)
+Variations in melody, rhythm, and tone of voice becomes a major feature of child speech toward the end of the first year.
+  (A) rhythm
+  (B) becomes
+  (C) major
+  (D) toward
+Kunci: B
+Perbaikan: becomes → become
+Catatan singkat: Subjek "Variations" jamak, jadi "become".
+
+### Soal 38 (Written Expression)
+As a protective protein molecule, an antibody can combines with a foreign virus protein.
+  (A) protective
+  (B) an
+  (C) combines
+  (D) with
+Kunci: C
+Perbaikan: combines → combine
+Catatan singkat: Setelah modal "can" harus kata kerja bentuk dasar: "combine".
+
+### Soal 39 (Written Expression)
+The water moccasin is a high venomous and extremely dangerous pit viper.
+  (A) high
+  (B) venomous
+  (C) extremely
+  (D) dangerous
+Kunci: A
+Perbaikan: high → highly
+Catatan singkat: Adjektiva "venomous" diterangkan adverbia: "highly".
+
+### Soal 40 (Written Expression)
+Though aluminum is more common than iron, it is extremely difficult to break their hold on other atoms.
+  (A) Though
+  (B) is
+  (C) their
+  (D) other
+Kunci: C
+Perbaikan: their → its
+Catatan singkat: Pronomina merujuk "aluminum" yang tunggal, jadi "its".

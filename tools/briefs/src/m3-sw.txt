@@ -1,0 +1,386 @@
+Mock Test 3, Structure & Written Expression
+
+### Soal 1 (Structure)
+Lionel Hampton, ---------, was born on April 12, 1913.
+  (A) for whom an orchestra leader and vibraphone improviser
+  (B) was an orchestra leader and vibraphone improviser
+  (C) an orchestra leader and vibraphone improviser who
+  (D) orchestra leader and vibraphone improviser
+Kunci: D
+Catatan singkat: Aposisi di antara koma berupa frasa nomina: "Lionel Hampton, orchestra leader and vibraphone improviser, was born ...".
+
+### Soal 2 (Structure)
+The term "money" --------- to any medium that is generally accepted in exchange for goods and services.
+  (A) referring
+  (B) can refer
+  (C) refers
+  (D) it refers
+Kunci: C (jawaban lain yang juga diterima: B)
+Catatan singkat: Subjek "The term 'money'" membutuhkan kata kerja utama: "refers".
+Catatan sumber: "Can refer" (B) juga gramatikal, jadi B ikut dinilai benar.
+
+### Soal 3 (Structure)
+Meteorologists, ---------, have long sought ways of controlling local and regional climates.
+  (A) whose study of the weather and its patterns
+  (B) they study the weather and
+  (C) their study of the weather and its patterns
+  (D) who study the weather and its patterns
+Kunci: D
+Catatan singkat: Klausa adjektiva nonrestriktif "who study the weather and its patterns" menerangkan "Meteorologists".
+
+### Soal 4 (Structure)
+According to the United States Department of Agriculture, corn has developed into a larger American cash crop ---------.
+  (A) than wheat has
+  (B) more than wheat
+  (C) like that of wheat
+  (D) over that of wheat
+Kunci: A
+Catatan singkat: Perbandingan "larger ... than" dilengkapi klausa "than wheat has".
+
+### Soal 5 (Structure)
+--------- is probably linoleum tile.
+  (A) Flooring the most durable accepted material
+  (B) The most durable material
+  (C) The most durable accepted flooring material
+  (D) Accepted the most durable flooring material
+Kunci: C
+Catatan singkat: Subjek berupa frasa nomina dengan urutan yang benar: "The most durable accepted flooring material".
+
+### Soal 6 (Structure)
+--------- that of most other vertebrates, the human eye is remarkable for the functions it serves in relation to vision.
+  (A) It is like
+  (B) Like
+  (C) Similar
+  (D) How it is like
+Kunci: B
+Catatan singkat: "Like" sebagai preposisi diikuti objek "that of most other vertebrates".
+
+### Soal 7 (Structure)
+By experimenting with garden peas, Gregor Mendel --------- some of the basic concepts of heredity and the means by which genetic traits are passed from parents to offspring.
+  (A) was derived
+  (B) deriving
+  (C) he derived
+  (D) derived
+Kunci: D
+Catatan singkat: Subjek "Gregor Mendel" membutuhkan kata kerja aktif bentuk lampau: "derived".
+
+### Soal 8 (Structure)
+--------- by word of mouth, much Native American literature is oral.
+  (A) It is transmitted
+  (B) Transmitting it
+  (C) Transmitted
+  (D) Transmitted it
+Kunci: C
+Catatan singkat: Bentuk ringkas klausa pasif: "(Being) transmitted by word of mouth".
+
+### Soal 9 (Structure)
+Although tornadoes are most common in the central U.S., they sometimes occur ---------.
+  (A) east as far
+  (B) to the east
+  (C) as far east as
+  (D) farthest east
+Kunci: B (jawaban lain yang juga diterima: C)
+Catatan singkat: Kalimat berakhir setelah bagian kosong, jadi frasa yang lengkap adalah "to the east".
+Catatan sumber: Kalimat di sumber tampak terpotong. Versi aslinya kemungkinan berlanjut, misalnya "... as far east as the Atlantic coast", sehingga C juga dinilai benar.
+
+### Soal 10 (Structure)
+Not only --------, but he also won the hearts of may as a chivalrous hero
+  (A) was an outlaw Jesse James
+  (B) was Jesse James an outlaw
+  (C) Jesse James was an outlaw
+  (D) Jesse James being an outlaw
+Kunci: B
+Catatan singkat: Setelah "Not only" di awal kalimat, kata kerja dan subjek dibalik: "was Jesse James an outlaw".
+
+### Soal 11 (Structure)
+Macroeconomics, ---------, analyze aggregate production and consumption activities.
+  (A) global economic trends seeking to predict
+  (B) seeking to predict global economic trends
+  (C) sought predicting global economic trends
+  (D) they seek to predict global economic trends
+Kunci: B
+Catatan singkat: Frasa partisipel "seeking to predict global economic trends" menerangkan "Macroeconomics".
+
+### Soal 12 (Structure)
+Short-tailed whipscorpians are not commonly found in North America, --------- micro-whipscorpians.
+  (A) and are neither
+  (B) and neither
+  (C) and neither are
+  (D) are neither
+Kunci: C
+Catatan singkat: "Neither" di awal klausa diikuti inversi: "and neither are micro-whipscorpians".
+
+### Soal 13 (Structure)
+Only by reproducing at a tremendous rate --------- to survive in the sea.
+  (A) many plant and animal species manage
+  (B) manage many plant and animal species
+  (C) do many plant and animal species manage
+  (D) manage plant and animal species many
+Kunci: C
+Catatan singkat: Setelah "Only by ..." di awal kalimat, auxiliary dan subjek dibalik: "do many plant and animal species manage".
+
+### Soal 14 (Structure)
+As archaeologists study the prehistory of early food production, they are developing new techniques --------- prehistoric food residues and early domestic animals.
+  (A) are analyzing
+  (B) analysis of
+  (C) to analyze
+  (D) analyzed
+Kunci: C
+Catatan singkat: Infinitif menyatakan tujuan: "techniques to analyze".
+
+### Soal 15 (Structure)
+In his poetry, Robert Frost expressed emotions forcefully, ---------.
+  (A) were felt
+  (B) that he felt them
+  (C) as he felt them
+  (D) they were felt
+Kunci: C
+Catatan singkat: "As he felt them" adalah klausa keterangan cara: sebagaimana ia merasakannya.
+
+### Soal 16 (Written Expression)
+John F. Kennedy, forty-three year old on his inauguration, was the youngest man and the first Roman Catholic elected to the American Presidency.
+  (A) forty-three year
+  (B) his inauguration
+  (C) the youngest man
+  (D) elected to
+Kunci: A
+Perbaikan: forty-three year → forty-three years
+Catatan singkat: Usia yang diletakkan setelah nama memakai bentuk "forty-three years old".
+
+### Soal 17 (Written Expression)
+Summer comes to the Northern Hemisphere when the earth's axis tilts toward the solar.
+  (A) when
+  (B) axis
+  (C) toward
+  (D) solar
+Kunci: D
+Perbaikan: solar → sun
+Catatan singkat: Setelah "the" dibutuhkan kata benda: "the sun".
+
+### Soal 18 (Written Expression)
+Modern American women, whom lives have become more and more stressful and career-oriented, still have longer life expectancies than do men.
+  (A) whom
+  (B) more and more
+  (C) life
+  (D) than do
+Kunci: A
+Perbaikan: whom → whose
+Catatan singkat: Kepemilikan memakai "whose": "whose lives".
+
+### Soal 19 (Written Expression)
+Because much species of plants and animals in Hawaii are threatened with extinction within a short period of time, scientists are trying desperately to rescue.
+  (A) much
+  (B) in Hawaii
+  (C) with
+  (D) are trying desperately
+Kunci: A
+Perbaikan: much → many
+Catatan singkat: "Species" dapat dihitung, jadi "many".
+
+### Soal 20 (Written Expression)
+Most males begin to experience lost of hair at around forty years of age.
+  (A) to experience
+  (B) lost
+  (C) around
+  (D) of age
+Kunci: B
+Perbaikan: lost → loss
+Catatan singkat: Dibutuhkan kata benda: "loss of hair".
+
+### Soal 21 (Written Expression)
+Empathy includes sentiments of sympathy, compassion, and to pity.
+  (A) includes
+  (B) of
+  (C) compassion
+  (D) to pity
+Kunci: D
+Perbaikan: to pity → pity
+Catatan singkat: Harus sejajar dengan kata benda: "sympathy, compassion, and pity".
+
+### Soal 22 (Written Expression)
+In his quest for national united, Thomas Jefferson sought political support from banking, commercial, and manufacturing interests.
+  (A) national united
+  (B) sought
+  (C) political
+  (D) interests
+Kunci: A
+Perbaikan: national united → national unity
+Catatan singkat: Setelah adjektiva "national" dibutuhkan kata benda: "unity".
+
+### Soal 23 (Written Expression)
+Identical twins have all almost of their genes in common, so any variation between two identical twins is in large part due to the effects of the environment.
+  (A) all almost
+  (B) in common
+  (C) in large part
+  (D) effects
+Kunci: A
+Perbaikan: all almost → almost all
+Catatan singkat: Urutan kata yang benar adalah "almost all".
+
+### Soal 24 (Written Expression)
+At Dinosaur National Monument in Utah, the ancient remains of many animals are left part unexcavated so that visitors can see how their fossilization occurred.
+  (A) At
+  (B) ancient
+  (C) part
+  (D) occurred
+Kunci: C
+Perbaikan: part → partly
+Catatan singkat: Adjektiva "unexcavated" diterangkan adverbia: "partly".
+
+### Soal 25 (Written Expression)
+Giant cuttlefish are camouflage artists, displaying a vivid and expressive range of colors.
+  (A) camouflage artists
+  (B) displaying
+  (C) and
+  (D) range of colors
+Kunci: A (SOAL CACAT: semua pilihan dinilai benar)
+Catatan sumber: Keempat bagian yang digarisbawahi sudah benar; kalimat sumber kemungkinan salah salin. Jawaban apa pun dinilai benar.
+
+### Soal 26 (Written Expression)
+Soon after its opening on the stage, The Glass Menagerie won criticize acclaim for its author, Tennessee Williams
+  (A) Soon after
+  (B) on the stage
+  (C) criticize
+  (D) its
+Kunci: C
+Perbaikan: criticize → critical
+Catatan singkat: Sebelum kata benda "acclaim" dibutuhkan adjektiva: "critical".
+
+### Soal 27 (Written Expression)
+Food can pick up microbes during processing, to package, transportation, storage, or preparation.
+  (A) can
+  (B) pick up
+  (C) to package
+  (D) or
+Kunci: C
+Perbaikan: to package → packaging
+Catatan singkat: Harus sejajar dengan kata benda: "processing, packaging, transportation".
+
+### Soal 28 (Written Expression)
+Phonologist study the sounds and patterns of language to learn the rules that governance the way sounds are combined.
+  (A) study
+  (B) to learn
+  (C) that
+  (D) governance
+Kunci: D
+Perbaikan: governance → govern
+Catatan singkat: Setelah "that" sebagai subjek klausa dibutuhkan kata kerja: "govern".
+Catatan sumber: "Phonologist" seharusnya "Phonologists", tetapi kata itu tidak digarisbawahi.
+
+### Soal 29 (Written Expression)
+In 1860, while staying of her parents, Rebecca Harding Davis wrote "Life in the Iron Mills," her first, and possibly her greatest, short story.
+  (A) while
+  (B) of her parents
+  (C) her first
+  (D) greatest
+Kunci: B
+Perbaikan: of her parents → with her parents
+Catatan singkat: "Staying with" berarti tinggal bersama.
+
+### Soal 30 (Written Expression)
+Emotionally stable people seem to have about the same number of nightmares as highly anxiously individuals.
+  (A) Emotionally
+  (B) to have
+  (C) the same number
+  (D) anxiously
+Kunci: D
+Perbaikan: anxiously → anxious
+Catatan singkat: Kata benda "individuals" diterangkan adjektiva: "anxious".
+
+### Soal 31 (Written Expression)
+Both the red and the white poppy grows wild in mountainous areas that receive a lot of sun.
+  (A) grows
+  (B) wild in
+  (C) that
+  (D) a lot of
+Kunci: A
+Perbaikan: grows → grow
+Catatan singkat: Subjek "the red and the white poppy" jamak.
+
+### Soal 32 (Written Expression)
+If the concentration of chlorine in water is carefully controlled, and it will not harm human beings.
+  (A) chlorine in water
+  (B) carefully
+  (C) and it
+  (D) human beings
+Kunci: C
+Perbaikan: and it → it
+Catatan singkat: Klausa "If ..." langsung diikuti klausa utama tanpa "and".
+
+### Soal 33 (Written Expression)
+The Humane Society fights to discourage cruelty treatment of animals and sponsors shelters for the protection of stray and lost pets.
+  (A) fights
+  (B) cruelty
+  (C) shelters
+  (D) the protection of
+Kunci: B
+Perbaikan: cruelty → cruel
+Catatan singkat: Sebelum kata benda "treatment" dibutuhkan adjektiva: "cruel".
+
+### Soal 34 (Written Expression)
+Beginning her life in North America as an immigrant whose English language skills were limited, Eva Hoffman went on to become one of the greatest American writers of the twentieth century.
+  (A) whose
+  (B) were limited
+  (C) went on
+  (D) one of the greatest
+Kunci: A (SOAL CACAT: semua pilihan dinilai benar)
+Catatan sumber: Keempat bagian yang digarisbawahi sudah benar; kalimat sumber kemungkinan salah salin. Jawaban apa pun dinilai benar.
+
+### Soal 35 (Written Expression)
+The more a robot can be programmed regarding its domain of activity, the best it can perform that activity without frequent human intervention or reprogramming.
+  (A) can be programmed
+  (B) the best
+  (C) that activity
+  (D) reprogramming
+Kunci: B
+Perbaikan: the best → the better
+Catatan singkat: Pola "the more ..., the better ...".
+
+### Soal 36 (Written Expression)
+Success as a radio performer depends heavily the kind of vocal personality expressed.
+  (A) as a
+  (B) depends heavily
+  (C) of
+  (D) expressed
+Kunci: B
+Perbaikan: depends heavily → depends heavily on
+Catatan singkat: Kata kerja "depend" memerlukan preposisi "on".
+
+### Soal 37 (Written Expression)
+In spite of countless obstacles, Charles Lindbergh remained relentlessly in his efforts to cross the Atlantic in his small monoplane and finally succeeded in the spring of 1927.
+  (A) countless obstacle
+  (B) relentlessly
+  (C) to cross
+  (D) finally
+Kunci: B
+Perbaikan: relentlessly → relentless
+Catatan singkat: Setelah "remained" dibutuhkan adjektiva: "relentless".
+
+### Soal 38 (Written Expression)
+Although suspects denied to commit any offense against controversial author George Washington Harris, it is commonly thought that poison was the cause of his untimely death in 1869.
+  (A) to commit
+  (B) any
+  (C) that
+  (D) untimely
+Kunci: A
+Perbaikan: to commit → committing
+Catatan singkat: "Deny" diikuti gerund: "denied committing".
+
+### Soal 39 (Written Expression)
+A fossil skull estimated to be over nine million years old was unearthed in the fall of 1989 and is thought to be the earliest known example of a hominid.
+  (A) unearthed
+  (B) fall of 1989
+  (C) earliest known example
+  (D) hominid
+Kunci: A (SOAL CACAT: semua pilihan dinilai benar)
+Catatan sumber: Keempat bagian yang digarisbawahi sudah benar; kalimat sumber kemungkinan salah salin. Jawaban apa pun dinilai benar.
+
+### Soal 40 (Written Expression)
+Although certain features of human behavior are known to have a genetic basis, but it is impossible to assess the effects of the environment on the expression of the many genes that influence behavior.
+  (A) are known
+  (B) but it
+  (C) effects
+  (D) many genes
+Kunci: B
+Perbaikan: but it → it
+Catatan singkat: "Although" tidak dipasangkan dengan "but".
