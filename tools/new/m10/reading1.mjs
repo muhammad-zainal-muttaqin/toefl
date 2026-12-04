@@ -91,6 +91,7 @@ export default [
     "n": 5,
     "passage": 0,
     "q": "The word \"they\" in paragraph 3, in \"they neither bite nor sting,\" refers to",
+    "hlAfter": "entirely defenseless; ",
     "opts": [
       "the predators approaching the trees",
       "biologists observing the event",

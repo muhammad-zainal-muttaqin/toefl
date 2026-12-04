@@ -172,6 +172,15 @@ for (const t of tests) {
   checkPassages(t.id, t.sections[1].passages, t.sections[1].items);
 }
 
+// Urutan tampil: paket HOTS (m11) di posisi pertama, paket lain diacak. Id tetap agar progres tersimpan tidak berubah.
+const ORDER = ['m11', 'm7', 'm13', 'm3', 'm9', 'm1', 'm14', 'm5', 'm10', 'm2', 'm12', 'm6', 'm4', 'm15', 'm8'];
+if (!CHECK) {
+  const missing = ORDER.filter((id) => !tests.some((t) => t.id === id));
+  if (missing.length || tests.length !== ORDER.length) fail(`urutan paket tidak cocok: ${missing.join(', ') || `${tests.length} paket`}`);
+  tests.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
+  tests.forEach((t, i) => { t.title = `Mock Test ${i + 1}`; });
+}
+
 if (problems.length) {
   console.error(`${problems.length} masalah:\n${problems.join('\n')}`);
   process.exit(1);

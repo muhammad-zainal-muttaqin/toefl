@@ -1,8 +1,14 @@
 # Status Latihan TOEFL
 
-Repo ini memuat Mock Test 1–10. Tiap paket memiliki 40 soal Structure & Written Expression dan 50 soal Reading. Semua soal memiliki pembahasan. Tiap soal Structure & Written Expression juga memiliki lima contoh latihan.
+Repo ini memuat 15 paket. Paket HOTS tampil sebagai Mock Test 1; urutan paket lain diacak melalui `ORDER` di `tools/build-data.mjs`. Nomor Mock pada catatan di bawah merujuk ke id internal (`m1`, `m2`, dan seterusnya). Tiap paket memiliki 40 soal Structure & Written Expression dan 50 soal Reading. Semua soal memiliki pembahasan. Tiap soal Structure & Written Expression juga memiliki lima contoh latihan.
 
-Versi awal tersedia di [Claude Artifact](https://claude.ai/artifact/Ve934LfKez6HrpQLkXZFgR) dan memuat Mock 1–5. Versi lengkap diterbitkan melalui [GitHub Pages](https://muhammad-zainal-muttaqin.github.io/toefl/).
+Situs terbit di [Claude Artifact](https://claude.ai/artifact/Ve934LfKez6HrpQLkXZFgR) dan [GitHub Pages](https://muhammad-zainal-muttaqin.github.io/toefl/).
+
+## Penambahan 2026-12-05
+
+- Paket HOTS (`m11`) disalin dari foto di folder `HOTS/` (tidak ikut repo). Kunci ditentukan oleh AI. Salah ketik sumber diperbaiki.
+- Empat paket baru (`m12`-`m15`) meniru gaya HOTS.
+- Uji peramban lokal menjawab seluruh 1.350 soal dengan kunci, menampilkan semua pembahasan dan 3.000 contoh latihan, tanpa galat konsol. Soal grammar `m12`-`m15` dan Reading `m15` dikerjakan ulang tanpa melihat kunci; Reading `m12`-`m14` belum.
 
 ## Perubahan materi
 
