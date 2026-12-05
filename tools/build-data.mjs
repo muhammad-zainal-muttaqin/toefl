@@ -5,6 +5,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 import { m1Why, m1Fixes, readingEdits, readingNotes } from './notes.mjs';
 import { mocks } from './keys-mock2-4.mjs';
+import { reshuffle } from './reshuffle.mjs';
 import { L, problems, fail, underline, highlight, checkSection, checkPassages, swMore, rMore, newTest } from './lib.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -160,8 +161,11 @@ for (const t of tests) {
 
 const newDir = join(root, 'tools', 'new');
 const newIds = !CHECK && existsSync(newDir) ? readdirSync(newDir).filter((d) => /^m\d+$/.test(d) && existsSync(join(newDir, d, 'index.mjs'))).sort((a, b) => +a.slice(1) - +b.slice(1)) : [];
+// Urutan kunci paket-paket ini hampir sama, sehingga pilihannya diacak saat build.
+const PATTERNED = ['m16', 'm17', 'm18'];
 for (const d of newIds) {
-  const b = newTest(await load(join(newDir, d, 'index.mjs')));
+  const mod = await load(join(newDir, d, 'index.mjs'));
+  const b = newTest(PATTERNED.includes(d) ? reshuffle(mod) : mod);
   tests.push(test(b.id, b.title, b.sw, b.r, b.passages));
 }
 
@@ -173,8 +177,11 @@ for (const t of tests) {
 }
 
 // Urutan tampil: paket HOTS (m11) di posisi pertama, paket lain diacak. Id tetap agar progres tersimpan tidak berubah.
-const ORDER = ['m11', 'm7', 'm13', 'm3', 'm9', 'm1', 'm14', 'm5', 'm10', 'm2', 'm12', 'm6', 'm4', 'm15', 'm8'];
+// Paket pengganti memakai id baru. Id yang dipensiunkan tetap diurai, tetapi tidak diterbitkan.
+const RETIRED = ['m1', 'm2', 'm3', 'm13', 'm14'];
+const ORDER = ['m11', 'm7', 'm19', 'm18', 'm9', 'm16', 'm20', 'm5', 'm10', 'm17', 'm12', 'm6', 'm4', 'm15', 'm8'];
 if (!CHECK) {
+  for (const id of RETIRED) tests.splice(tests.findIndex((t) => t.id === id), 1);
   const missing = ORDER.filter((id) => !tests.some((t) => t.id === id));
   if (missing.length || tests.length !== ORDER.length) fail(`urutan paket tidak cocok: ${missing.join(', ') || `${tests.length} paket`}`);
   tests.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));

@@ -4,6 +4,14 @@ Repo ini memuat 15 paket. Paket HOTS tampil sebagai Mock Test 1; urutan paket la
 
 Situs terbit di [Claude Artifact](https://claude.ai/artifact/Ve934LfKez6HrpQLkXZFgR) dan [GitHub Pages](https://muhammad-zainal-muttaqin.github.io/toefl/).
 
+## Penggantian paket mudah
+
+- Pengguna meminta paket yang lebih mudah daripada Mock Test 1 dinaikkan kesulitannya. `m1`, `m2`, `m3`, `m13`, dan `m14` dipensiunkan lewat `RETIRED`; penggantinya `m16`-`m20` mengikuti `tools/briefs/brief-hard.md` dan tampil sebagai Mock Test 6, 10, 4, 3, dan 7.
+- Urutan kunci `m16`-`m18` hampir sama, sehingga `tools/reshuffle.mjs` mengacak pilihan Structure dan Reading saat build. Written Expression tidak diacak.
+- Soal utama paket baru dikerjakan ulang tanpa melihat kunci sebelum pengacakan: 448 dari 450 cocok, dan dua selisih ditinjau serta kuncinya dipertahankan. Contoh latihan hanya diperiksa oleh penulis paket. Fakta bacaan belum diverifikasi ke sumber luar.
+- Uji peramban lokal menjawab 450 soal paket baru dengan kunci dan menampilkan pembahasan serta 1.000 contoh latihan, tanpa pesan konsol.
+- Mock Test 13 (`m4`) masih lebih pendek daripada paket lain dan belum diganti.
+
 ## Penambahan 2026-12-05
 
 - Paket HOTS (`m11`) disalin dari foto di folder `HOTS/` (tidak ikut repo). Kunci ditentukan oleh AI. Salah ketik sumber diperbaiki.
