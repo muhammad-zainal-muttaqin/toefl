@@ -10,6 +10,7 @@ Situs terbit di [Claude Artifact](https://claude.ai/artifact/Ve934LfKez6HrpQLkXZ
 - Urutan kunci `m16`-`m18` hampir sama, sehingga `tools/reshuffle.mjs` mengacak pilihan Structure dan Reading saat build. Written Expression tidak diacak.
 - Soal utama paket baru dikerjakan ulang tanpa melihat kunci sebelum pengacakan: 448 dari 450 cocok, dan dua selisih ditinjau serta kuncinya dipertahankan. Contoh latihan hanya diperiksa oleh penulis paket. Fakta bacaan belum diverifikasi ke sumber luar.
 - Uji peramban lokal menjawab 450 soal paket baru dengan kunci dan menampilkan pembahasan serta 1.000 contoh latihan, tanpa pesan konsol.
+- Tes buta dengan Haiku (effort low) cocok pada 1.327 dari 1.350 kunci. Peninjauan 23 selisih tidak menemukan kunci keliru; Written Expression `m18` nomor 22 dan `m16` nomor 28 ditulis ulang karena rujukan pronominanya lemah. Tes ini tidak membedakan tingkat kesulitan antarpaket.
 - Mock Test 13 (`m4`) masih lebih pendek daripada paket lain dan belum diganti.
 
 ## Penambahan 2026-12-05

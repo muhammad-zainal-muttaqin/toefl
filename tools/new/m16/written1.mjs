@@ -144,9 +144,9 @@ export default [
         `The committee could not decide whether accepting the offer or to wait for better terms in the spring. | could not | decide | whether accepting | to wait | C | whether accepting → whether to accept`,
         `Her grandmother, who had never attended school, taught her how reading the signs of an approaching storm. | who had never | taught | how reading | approaching | C | how reading → how to read`,
       ] } },
-  { n: 28, q: `Sea otters have no layer of blubber, so to stay warm they must eat heavily and keep their dense fur so clean that bubbles of air remain trapped within them.`, opts: [`no layer`, `to stay`, `so clean`, `them`], key: 'D', fix: `them → it`, why: `Pronomina merujuk pada "fur" yang tak terhitung.`,
-    more: { s: `Sea otters have no layer of blubber, so to stay warm they must eat heavily and keep their dense fur so clean that bubbles of air remain trapped within [[it|pronomina tunggal]].`,
-      x: `Gelembung udara terperangkap di dalam bulu, yaitu "their dense fur". Nomina "fur" tak terhitung sehingga pronominanya "it". Pronomina "them" akan merujuk pada berang-berang atau gelembung, yang tidak masuk akal. A benar karena "no layer" diikuti "of". B benar karena infinitif "to stay" menyatakan tujuan. C benar karena "so clean that" menyatakan akibat.`,
+  { n: 28, q: `A sea otter has no layer of blubber, so to stay warm it must eat heavily and keep its dense fur so clean that bubbles of air remain trapped within them.`, opts: [`no layer`, `to stay`, `so clean`, `them`], key: 'D', fix: `them → it`, why: `Pronomina merujuk pada "fur" yang tak terhitung.`,
+    more: { s: `A sea otter has no layer of blubber, so to stay warm it must eat heavily and keep its dense fur so clean that bubbles of air remain trapped within [[it|pronomina tunggal]].`,
+      x: `Gelembung udara terperangkap di dalam bulu, yaitu "its dense fur". Nomina "fur" tak terhitung sehingga pronominanya "it". Pronomina "them" salah karena subjek "a sea otter" tunggal, sedangkan gelembung tidak mungkin terperangkap di dalam dirinya sendiri. A benar karena "no layer" diikuti "of". B benar karena infinitif "to stay" menyatakan tujuan. C benar karena "so clean that" menyatakan akibat.`,
       p: `nomina tak terhitung + ... + it`,
       t: `Telusuri makna kalimat untuk menemukan benda yang dirujuk. Fur, equipment, information, dan furniture selalu diganti dengan it.`,
       ex: [
