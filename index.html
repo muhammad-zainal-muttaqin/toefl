@@ -134,7 +134,16 @@ mark{background:var(--tint);color:inherit;box-shadow:inset 0 -2px var(--acc);pad
 .more p{margin:0 0 12px}
 .ann{font:19px/2 var(--serif)}
 .an{text-decoration:underline 2px var(--acc);text-underline-offset:5px;text-decoration-skip-ink:none}
-.al{margin-left:5px;padding:1px 6px;border-radius:4px;background:var(--tint);color:var(--acc);font:700 12px/1.5 var(--sans);white-space:nowrap;vertical-align:.12em}
+.al{margin-left:5px;padding:1px 6px;border-radius:4px;background:var(--tint);color:var(--acc);font:600 12px/1.5 var(--sans);white-space:nowrap;vertical-align:.12em}
+.al b{margin-right:4px;font-weight:800;color:var(--acc2)}
+.gt{text-decoration:underline 1.5px var(--acc);text-underline-offset:3px;text-decoration-skip-ink:none}
+.gs{display:inline-block;margin-left:3px;padding:0 4px;border-radius:3px;background:var(--tint);color:var(--acc2);font:700 11px/1.45 var(--sans);vertical-align:.08em}
+.xb{list-style:none;margin:12px 0 14px;padding:0;border-top:1px solid var(--line)}
+.xb li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:9px 0;border-bottom:1px solid var(--line)}
+.xb .ov{width:auto;min-width:28px;height:22px;padding:0 7px;margin-top:2px;font-size:12px;border-radius:999px}
+.xb li.ok .ov{border-color:var(--ok);color:var(--ok);background:var(--okt)}
+.xb li.no .ov{border-color:var(--no);color:var(--no)}
+.xb p{margin:0;line-height:1.55}
 .quote{padding:10px 14px;border-radius:8px;background:var(--okt);font:17px/1.6 var(--serif)}
 .quote .pn2{display:block;margin-bottom:2px;font:700 13px var(--sans);color:var(--ok)}
 .xl{list-style:none;margin:0;padding:0}
@@ -272,8 +281,124 @@ function feedback(it, a, preview = false) {
 const EXP = {};
 const fill = (e) => e.q.replace(/_{3,}/, e.opts[L.indexOf(e.key)]);
 
+const GRAM_SYM = [
+  [/\b(?:gerund|partisip(?:el)? aktif|v-ing)\b/i, 'V-ing'],
+  [/\b(?:partisip(?:el)? (?:lampau|pasif)|v3|pasif)\b/i, 'V3'],
+  [/\b(?:infinitif|to\s*v1|infinitive)\b/i, 'to-V1'],
+  [/\b(?:adjektiva|kata sifat|adjective)\b/i, 'Adj'],
+  [/\b(?:adverbia|kata keterangan|keterangan|adverb)\b/i, 'Adv'],
+  [/\b(?:subjek|subject)\b/i, 'S'],
+  [/\b(?:kata kerja|verba|verb)\b/i, 'V'],
+  [/\b(?:objek|object)\b/i, 'O'],
+  [/\b(?:nomina|kata benda|frasa benda|noun)\b/i, 'N'],
+  [/\b(?:preposisi|kata depan|preposition)\b/i, 'Prep'],
+  [/\b(?:konjungsi|kata hubung|kata penghubung|penghubung|conjunction)\b/i, 'Conj'],
+  [/\b(?:modal|kata bantu|auxiliary)\b/i, 'Aux'],
+  [/\b(?:pronomina|kata ganti|pronoun)\b/i, 'Pron'],
+  [/\b(?:klausa|clause)\b/i, 'Cl'],
+  [/\b(?:aposisi|appositive)\b/i, 'App'],
+  [/\b(?:artikel|penentu|determiner)\b/i, 'Det'],
+  [/\b(?:inversi|inversion)\b/i, 'Inv'],
+];
+const gramSym = (label) => (GRAM_SYM.find(([re]) => re.test(label)) || [])[1] || '';
+
+const GRAM_TERM_RE = /\b(kata kerja (?:finit (?:kedua|pertama|utama)?|utama|finit|tunggal|jamak|dasar|bantu)|kata kerja|verba frasal|frasa (?:benda|preposisi|partisip(?:el)?(?: (?:pasif|aktif|lampau))?)|klausa (?:adjektiva|relatif|utama|terikat|baru|independen|waktu|nomina)|klausa|pelengkap (?:objek|subjek)|partisip(?:el)? (?:lampau|pasif|aktif)|kata (?:sifat|keterangan|benda|hubung|penghubung|ganti|bantu|depan)|nomina (?:abstrak|tunggal|jamak|inti)|subjek (?:utama|tunggal|jamak|semu)|subjek|objek|adjektiva|adverbia|nomina|preposisi|konjungsi|gerund|infinitif|pronomina|modal|aposisi|inversi)\b/gi;
+
+function markGramHTML(text, enable) {
+  if (!enable) return esc(text);
+  const parts = String(text ?? '').split(/("[^"]*")/g);
+  return parts.map((seg, i) => {
+    if (i % 2 === 1) return esc(seg);
+    let out = '', last = 0;
+    for (const m of seg.matchAll(GRAM_TERM_RE)) {
+      const sym = gramSym(m[0]);
+      if (!sym) continue;
+      out += esc(seg.slice(last, m.index));
+      out += `<span class="gt">${esc(m[0])}</span><span class="gs" aria-hidden="true">${sym}</span>`;
+      last = m.index + m[0].length;
+    }
+    return out + esc(seg.slice(last));
+  }).join('');
+}
+
+function splitSents(text) {
+  const out = [];
+  let start = 0, inQ = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === '"') inQ = !inQ;
+    if (!inQ && (c === '.' || c === '!' || c === '?') && (i + 1 === text.length || /\s/.test(text[i + 1]))) {
+      const prev = text.slice(Math.max(0, i - 4), i + 1);
+      if (/\b(?:Dr|Mr|Ms|Mrs|St|vs|etc|e\.g|i\.e|U\.S|D\.C|B\.C|A\.D)\.$/i.test(prev)) continue;
+      if (/[A-Z]\.$/.test(prev) && /\s[A-Z]\./.test(text.slice(Math.max(0, i - 3), i + 4))) continue;
+      const seg = text.slice(start, i + 1).trim();
+      if (seg) out.push(seg);
+      start = i + 1;
+    }
+  }
+  const rest = text.slice(start).trim();
+  if (rest) out.push(rest);
+  return out;
+}
+
+const OPT_VERB = '(?:salah|benar|keliru|tidak|hanya|menggoda|kurang|berarti|menyebut|menyangkut|menambah|membalik|berlebihan|menggabungkan|memakai|mengubah|merujuk|menjelaskan|juga|adalah|bermakna|butuh|perlu|membuat|membentuk|menuntut|mempertahankan|mencakup|disebut|didukung|dibahas|dinyatakan|terlalu|bukan|justru|tetap|sudah|masih|belum|secara|tanpa|gagal|kehilangan|terbalik|mengandung|menggunakan|mengulang|memiliki|menghilangkan|menyalahi|melanggar|memerlukan|menunjukkan|menyatakan|mengacu|terbatas|berfokus|berlawanan|bertentangan|mengira|tepat|cocok|sesuai|lebih|mempersempit|memperluas|menggambarkan|menjadi|diikuti|mengabaikan|menghasilkan|menyisakan|mengacaukan|mempertentangkan|berbeda|sama|serupa|dipakai|digunakan|muncul|berada|terletak|menekankan|mengganti|mengulangi|mewakili|merusak|mengurangi|menghapus)';
+const OPT_SPLIT_RE = new RegExp(`^(?:(Pilihan|Opsi|Pengecoh|Jawaban|Bagian)\\s+)?([A-D](?:(?:,\\s*[A-D])*\\s+dan\\s+[A-D])?)(?=\\s+${OPT_VERB}\\b|\\s*[,:(])`);
+
+function explainHTML(x, it, isGram) {
+  const sents = splitSents(x);
+  const intro = [];
+  const items = [];
+  for (const s of sents) {
+    const m = s.match(OPT_SPLIT_RE);
+    if (m) {
+      const label = m[2].replace(/\s+dan\s+/g, ', ').replace(/\s*,\s*/g, ', ');
+      let body = s.slice(m[0].length).trim();
+      if (/^[:,]/.test(body)) body = body.slice(1).trim();
+      body = body ? body[0].toUpperCase() + body.slice(1) : s;
+      const isNo = /^(?:Salah|Keliru|Tidak|Bukan|Kurang|Terlalu|Hanya|Menggoda|Gagal|Melanggar|Menyalahi|Membalik|Berlebihan)/i.test(body) || /\bsalah\b/i.test(body);
+      const isOk = !isNo && /\b(?:benar|tepat|cocok|sesuai|mencakup|memenuhi|menjawab|mempertahankan|menyatakan fungsi|menggambarkan|menarik kesimpulan)\b/i.test(body);
+      items.push({ label, body, tone: isNo ? 'no' : isOk ? 'ok' : '' });
+      continue;
+    }
+    if (it.u && /\bbenar\b/i.test(s)) {
+      const hits = [];
+      it.opts.forEach((opt, idx) => {
+        const re = new RegExp(`"${opt.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`, 'i');
+        const hit = re.exec(s);
+        if (hit) hits.push({ idx, pos: hit.index });
+      });
+      if (hits.length && hits.every((h) => L[h.idx] !== it.key)) {
+        hits.sort((a, b) => a.pos - b.pos);
+        if (hits.length === 1) {
+          items.push({ label: L[hits[0].idx], body: s, tone: 'ok' });
+        } else {
+          hits.forEach((h, j) => {
+            const a = j === 0 ? 0 : h.pos;
+            const b = j + 1 < hits.length ? hits[j + 1].pos : s.length;
+            let chunk = s.slice(a, b).replace(/,?\s*(?:dan|serta)\s*$/i, '').replace(/,\s*$/, '').replace(/^(?:dan|serta)\s+/i, '').trim();
+            if (!/[.!?]$/.test(chunk)) chunk += '.';
+            chunk = chunk[0].toUpperCase() + chunk.slice(1);
+            items.push({ label: L[h.idx], body: chunk, tone: 'ok' });
+          });
+        }
+        continue;
+      }
+    }
+    if (items.length) items[items.length - 1].body += ' ' + s;
+    else intro.push(s);
+  }
+  const head = intro.length ? `<p>${markGramHTML(intro.join(' '), isGram)}</p>` : '';
+  if (!items.length) return head || `<p>${markGramHTML(x, isGram)}</p>`;
+  const list = items.map((o) => `<li${o.tone ? ` class="${o.tone}"` : ''}><span class="ov" aria-label="Pilihan ${esc(o.label)}">${esc(o.label)}</span><p>${markGramHTML(o.body, isGram)}</p></li>`).join('');
+  return `${head}<ul class="xb" aria-label="Ulasan per pilihan">${list}</ul>`;
+}
+
 function annHTML(segs) {
-  return segs.map((g) => (typeof g === 'string' ? esc(g) : `<span class="an">${esc(g[0])}</span><span class="al">${esc(g[1])}</span>`)).join('');
+  return segs.map((g) => {
+    if (typeof g === 'string') return esc(g);
+    const sym = gramSym(g[1]);
+    return `<span class="an">${esc(g[0])}</span><span class="al">${sym ? `<b>${sym}</b>` : ''}${esc(g[1])}</span>`;
+  }).join('');
 }
 
 function exHTML(id, e, k) {
@@ -293,10 +418,10 @@ function moreHTML(s, n, it) {
   if (m.ev) {
     const p = s.passages[it.passage];
     const quotes = m.ev.map(([pi, a, b]) => `<p class="quote"><span class="pn2">Paragraf ${pi + 1}</span>${esc(p.paras[pi].slice(a, b))}</p>`).join('');
-    return `<section class="more" aria-labelledby="mh"><h3 id="mh">Pembahasan <span class="tag">${esc(m.type)}</span></h3>${quotes}<p>${esc(m.x)}</p>${tip}</section>`;
+    return `<section class="more" aria-labelledby="mh"><h3 id="mh">Pembahasan <span class="tag">${esc(m.type)}</span></h3>${quotes}${explainHTML(m.x, it, false)}${tip}</section>`;
   }
   const ex = m.ex.map((e, k) => exHTML(`${s.id}|${n}`, e, k)).join('');
-  return `<section class="more" aria-labelledby="mh"><h3 id="mh">Pembahasan</h3><p class="ann">${annHTML(m.s)}</p><p>${esc(m.x)}</p><p><b>Pola:</b> ${esc(m.p)}</p>${tip}<h3>Contoh serupa</h3><ol class="xl">${ex}</ol></section>`;
+  return `<section class="more" aria-labelledby="mh"><h3 id="mh">Pembahasan</h3><p class="ann">${annHTML(m.s)}</p>${explainHTML(m.x, it, true)}<p><b>Pola:</b> ${esc(m.p)}</p>${tip}<h3>Contoh serupa</h3><ol class="xl">${ex}</ol></section>`;
 }
 
 function paintQ(just) {
