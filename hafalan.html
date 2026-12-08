@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paket Kosakata TOEFL</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap">
+<style>
+/* Same palette and type as materi.html and kosakata.html.
+   Packs follow the mock tests: pack N holds every glossary word that first appears in Mock Test N,
+   so finishing packs 1..N covers all glossary words of Mock Test N. The test is typed recall in both directions,
+   typo tolerant, with a manual override when the automatic check is too strict. */
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ed,#1e1d1b);--card:light-dark(#fffcf0,#262522);--ink:light-dark(#1c1b19,#edeae4);--mut:light-dark(#5e5a53,#a8a39a);--acc:light-dark(#3b5b7d,#9cb8d8);--acc2:light-dark(#2c4664,#b9cde4);--on:light-dark(#fff,#16181b);--tint:light-dark(#e9e4da,#302e2a);--ok:light-dark(#2d6b4f,#8cc7a6);--okt:light-dark(#e3eee6,#1f3027);--no:light-dark(#9c4a33,#e3a48e);--not:light-dark(#f5e6df,#3a2620);--line:light-dark(#e2dcd0,#36342f);--edge:light-dark(#c4bcae,#4d4a44);--sans:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Literata',Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--serif);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--sans);text-wrap:balance;line-height:1.2}
+a{color:var(--acc2);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}
+button,summary,a[href],label[for]{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px/1.2 var(--sans);white-space:nowrap;text-decoration:none}
+.btn:hover{background:var(--tint)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
+
+.cover{background:var(--tint)}
+.cover-in{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,40px) max(5vw,16px) clamp(24px,4vw,40px)}
+.cover .back{display:inline-flex;align-items:center;min-height:44px;font:600 15px var(--sans)}
+.cover h1{margin:6px 0 0;font:700 clamp(36px,6vw,54px)/1.05 var(--sans);font-stretch:88%;letter-spacing:-.015em;color:var(--acc2)}
+
+.layout{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
+.toc-m{margin:20px 0 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.toc-m summary{min-height:48px;padding:12px 16px;font:700 16px var(--sans)}
+.toc-m ol{margin:0;padding:0 16px 12px}
+.toc{display:none}
+.toc ol,.toc-m ol{list-style:none}
+.toc a,.toc-m a{display:flex;align-items:center;min-height:40px;padding:4px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font:500 15px/1.3 var(--sans)}
+.toc a:hover,.toc-m a:hover{background:var(--tint)}
+.toc a[aria-current=true]{background:var(--tint);color:var(--acc2);font-weight:700}
+
+article{max-width:44rem}
+section.ch{padding-top:40px;scroll-margin-top:8px}
+section.ch>h2{margin:0 0 18px;padding-top:22px;border-top:1.5px solid var(--edge);font:700 clamp(26px,3.4vw,32px)/1.15 var(--sans);font-stretch:92%}
+section.ch:first-child>h2{border-top:0;padding-top:0}
+h3{margin:34px 0 10px;font-size:21px;font-weight:700}
+h4{margin:26px 0 8px;font-size:17px;font-weight:700;color:var(--acc2)}
+article p{margin:0 0 14px;max-width:66ch}
+article ul,article ol.num{margin:0 0 16px;padding-left:1.3em;max-width:66ch}
+article li{margin-bottom:6px}
+article li::marker{color:var(--acc)}
+dl.terms{margin:0 0 16px;max-width:66ch}
+dl.terms dt{font:700 16px/1.4 var(--sans);margin-top:12px}
+dl.terms dd{margin:2px 0 0}
+.en{font-style:italic}
+code{font:600 .88em var(--sans);background:var(--tint);padding:1px 6px;border-radius:4px}
+.box{margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:66ch}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.box h4{margin-top:0}
+
+.tbl{overflow-x:auto;margin:12px 0 22px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font:15px/1.4 var(--sans);font-variant-numeric:tabular-nums}
+caption{text-align:left;padding:12px 14px 4px;font:700 16px var(--sans)}
+th,td{padding:9px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{border-top:0;color:var(--mut);font-weight:600;font-size:14px}
+tbody th{font-weight:600}
+td.r,th.r{text-align:right}
+tfoot td,tfoot th{font-weight:700;border-top:1.5px solid var(--edge)}
+
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font:14px/1.5 var(--sans);color:var(--mut)}
+footer p{max-width:1180px;margin:0 auto}
+
+
+.wrap{max-width:860px;margin:0 auto;padding:0 max(5vw,16px) 64px}
+.cover-in{max-width:860px}
+.cover .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.btn.pri:hover{background:var(--acc2);border-color:var(--acc2)}
+.btn.sm{min-height:40px;padding:0 12px;font-size:14px}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.mut{color:var(--mut)}
+.warn{margin:16px 0 0;padding:10px 14px;border:1.5px solid var(--no);border-radius:8px;font:500 15px var(--sans)}
+.track{height:8px;border-radius:4px;background:var(--tint);overflow:hidden}
+.track span{display:block;height:100%;background:var(--ok)}
+.sum{margin:24px 0 8px;font:600 16px var(--sans)}
+.sum b{font-variant-numeric:tabular-nums}
+.mock{padding-top:28px;scroll-margin-top:8px}
+.mock h2{margin:0;padding-top:20px;border-top:1.5px solid var(--edge);font:700 24px/1.2 var(--sans);font-stretch:92%}
+.mock .ms{margin:6px 0 12px;font:500 15px var(--sans);color:var(--mut)}
+.mock .ms b{color:var(--ink);font-variant-numeric:tabular-nums}
+.packs{list-style:none;margin:12px 0 0;padding:0}
+.packs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.packs h3{margin:0;font:700 18px/1.3 var(--sans)}
+.packs h3 span{font-weight:500;font-size:15px;color:var(--mut)}
+.packs .pm{margin:4px 0 0;font:500 14px var(--sans);color:var(--mut)}
+.packs .track{margin-top:6px;max-width:320px}
+.pass{color:var(--ok);font-weight:700}
+.backup{margin:40px 0 0;border-top:1px solid var(--line)}
+.backup summary{display:flex;align-items:center;min-height:48px;font:700 16px var(--sans);color:var(--acc2)}
+.backup .acts{padding-bottom:8px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:16px 0 6px}
+.top h1{flex:1 1 auto;margin:0;font:700 clamp(26px,4vw,34px)/1.15 var(--sans);font-stretch:92%}
+.top .meta{width:100%;margin:0;font:500 15px var(--sans);color:var(--mut)}
+.tools{position:sticky;top:0;z-index:5;padding:10px 0;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:500 15px var(--sans);cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--acc);margin:0}
+.wl{list-style:none;margin:8px 0 26px;padding:0;border-top:1px solid var(--line)}
+.wl>li{display:grid;grid-template-columns:minmax(150px,13rem) minmax(0,1fr) minmax(0,1fr);gap:2px 18px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 48px}
+.hw{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;min-height:32px;padding:0;border:0;background:none;text-align:left;font:700 17px/1.35 var(--sans);color:var(--ink)}
+.hw:hover .wd{text-decoration:underline;text-underline-offset:3px}
+.pos{font:500 13px var(--sans);color:var(--mut)}
+.mk{font:600 11px/1.6 var(--sans);color:var(--ok);border:1px solid currentColor;border-radius:4px;padding:0 4px}
+.ar{font-size:16px;line-height:1.5}
+.sy{font:15px/1.5 var(--sans);color:var(--mut)}
+.cx{grid-column:1/-1;margin:4px 0 2px;padding:8px 12px;border-radius:6px;background:var(--card);font-size:16px;line-height:1.6}
+.cx .src{display:block;margin-top:2px;font:600 12px var(--sans);color:var(--mut)}
+.quiz .wl>li:not(.open) .ar,.quiz .wl>li:not(.open) .sy{color:transparent;background:var(--tint);border-radius:4px;user-select:none}
+fieldset{margin:18px 0;padding:0;border:0}
+legend{margin-bottom:6px;font:700 16px var(--sans)}
+.opts{display:grid;gap:4px}
+.opts label{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font:500 16px var(--sans);cursor:pointer}
+.opts input{width:20px;height:20px;margin:0;accent-color:var(--acc)}
+.opts label:has(input:checked){border-color:var(--acc);background:var(--tint)}
+.qz{max-width:640px;margin:0 auto;padding-top:14px}
+.qbar{display:flex;align-items:center;gap:12px}
+.qbar b{flex:1;font:700 16px var(--sans)}
+.qbar .cnt{font:700 16px var(--sans);font-variant-numeric:tabular-nums}
+.qz .track{margin:10px 0 0}
+.qd{margin:28px 0 6px;font:600 15px var(--sans);color:var(--mut)}
+.qw{margin:0 0 18px;font:700 clamp(30px,6vw,42px)/1.15 var(--sans);font-stretch:92%;overflow-wrap:anywhere}
+.qw.id{font:500 clamp(24px,4.6vw,32px)/1.3 var(--serif);font-stretch:100%}
+.qw .pos{font-size:15px;font-stretch:100%;vertical-align:middle;margin-left:8px}
+.af{display:flex;gap:8px}
+.af input{flex:1;min-width:0;min-height:52px;padding:8px 14px;border:2px solid var(--edge);border-radius:10px;background:var(--card);font:500 20px var(--sans)}
+.af input:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px var(--tint)}
+.af input[readonly]{background:var(--bg)}
+.af .btn{min-height:52px}
+.qa{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.hint{margin:10px 0 0;font:600 18px var(--sans);letter-spacing:.12em;color:var(--acc2)}
+.fb{margin-top:18px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.fb[hidden]{display:none}
+.fb p{margin:0 0 6px}
+.fb p:last-child{margin:0}
+.verdict{font:700 18px/1.4 var(--sans)}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--no)}
+.fb .key{font:700 19px/1.4 var(--sans)}
+.fb .key.id{font:600 18px/1.5 var(--serif)}
+.fb .yours s{color:var(--no);text-decoration-thickness:2px}
+.fb .ex{font-size:16px;line-height:1.6}
+.fb .src{display:block;font:600 12px var(--sans);color:var(--mut)}
+.fb .acts{margin-top:12px}
+.score{margin:20px 0 4px;font:700 clamp(54px,10vw,84px)/1 var(--sans);font-stretch:85%;color:var(--acc2);font-variant-numeric:tabular-nums}
+.score small{font-size:.35em;color:var(--mut)}
+.res-l{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--line)}
+.res-l li{padding:10px 0;border-bottom:1px solid var(--line)}
+.res-l b{font:700 17px var(--sans)}
+.res-l .yours{display:block;font:15px var(--sans);color:var(--mut)}
+.res-l .yours s{color:var(--no)}
+.ready{margin:16px 0;padding:12px 16px;border:1.5px solid var(--ok);border-radius:10px;background:var(--okt);font:600 16px/1.5 var(--sans)}
+dialog{max-width:min(420px,calc(100vw - 32px));padding:20px;border:1px solid var(--edge);border-radius:12px;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgb(0 0 0/.45)}
+dialog p{margin:0 0 16px}
+@media(max-width:760px){.wl>li{grid-template-columns:minmax(0,1fr);padding:10px 0}.packs li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){body{font-size:17px}.af{flex-wrap:wrap}.af .btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){.btn:active{transform:none}}
+</style>
+</head>
+<body>
+<div id="app"><main class="wrap"><p>Memuat paket kosakata...</p></main></div>
+<dialog id="dlg" aria-labelledby="dlgT"><p id="dlgT"></p><div class="acts"><button class="btn" id="dlgNo" type="button">Batal</button><button class="btn pri" id="dlgOk" type="button">Hapus</button></div></dialog>
+<input type="file" id="imp" accept="application/json,.json" hidden>
+<script src="kosakata-data.js"></script>
+<script>
+(function () {
+'use strict';
+const K = window.KOSAKATA;
+const app = document.getElementById('app');
+if (!K || !Array.isArray(K.words)) { app.innerHTML = '<main class="wrap"><p class="warn">Data kosakata gagal dimuat. Muat ulang halaman.</p></main>'; return; }
+const W = K.words, BY = new Map(W.map((e) => [e.w, e]));
+const PACKS = K.packs, PBY = new Map(PACKS.map((p) => [p.id, p]));
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const cap = (s) => s ? s[0].toUpperCase() + s.slice(1) : s;
+
+// ---------- Penyimpanan ----------
+const KEY = 'toefl-hafalan-v1', SUM = 'toefl-hafalan-ringkas';
+let S = { v: 1, w: {}, s: {}, last: {} };
+let storeOk = true;
+function valid(x) { return x && typeof x === 'object' && x.v === 1 && x.w && typeof x.w === 'object'; }
+function load() {
+  try {
+    const x = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (valid(x)) S = { v: 1, w: x.w, s: x.s && typeof x.s === 'object' ? x.s : {}, last: x.last && typeof x.last === 'object' ? x.last : {} };
+  } catch { storeOk = false; }
+}
+function save() {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(S));
+    const sum = {};
+    K.mocks.forEach((m) => { sum[m.id] = [m.words.filter((i) => isM(W[i].w)).length, m.words.length]; });
+    localStorage.setItem(SUM, JSON.stringify(sum));
+    storeOk = true;
+  } catch { storeOk = false; }
+}
+const rec = (w) => S.w[w] || (S.w[w] = { e: null, i: null, c: 0, x: 0 });
+const isM = (w) => { const r = S.w[w]; return !!r && (r.e === 1 || r.i === 1) && r.e !== 0 && r.i !== 0; };
+const mCount = (idx) => idx.filter((i) => isM(W[i].w)).length;
+
+// ---------- Penilaian ----------
+function normT(s) {
+  return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’‘`]/g, "'")
+    .replace(/-/g, ' ').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function lev(a, b, max) {
+  if (a === b) return 0;
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let pp = null, p = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const c = [i];
+    let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      let v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (pp && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, pp[j - 2] + 1);
+      c[j] = v;
+      if (v < best) best = v;
+    }
+    if (best > max) return max + 1;
+    pp = p; p = c;
+  }
+  return p[b.length];
+}
+const tol = (n) => n <= 3 ? 0 : n <= 5 ? 1 : n <= 10 ? 2 : 3;
+const near = (a, b) => lev(a, b, tol(b.length)) <= tol(b.length);
+const FN = new Set(['yang', 'secara', 'dengan', 'untuk', 'dari', 'ke', 'di', 'dan', 'atau', 'sangat', 'lebih', 'agar', 'sebagai', 'bersifat', 'hal', 'sesuatu', 'orang', 'suatu', 'akan', 'telah', 'sudah', 'tidak', 'bukan', 'belum', 'pada', 'dalam', 'oleh']);
+function idStem(w) {
+  let s = w;
+  if (s.length > 5) s = s.replace(/(lah|kah|nya)$/, '');
+  if (s.length > 5) s = s.replace(/(kan|an|i)$/, '');
+  const m = s.match(/^(meng|meny|mem|men|me|peng|peny|pem|pen|pe|di|ter|ber|per|ke|se)(.{3,})$/);
+  return m ? m[2] : s;
+}
+const altCache = new Map();
+function idAlts(arti) {
+  if (altCache.has(arti)) return altCache.get(arti);
+  const out = new Set();
+  for (const a of arti.split(/[;,/]/).map((x) => x.trim()).filter(Boolean)) {
+    const inPar = (a.match(/\(([^)]*)\)/g) || []).map((x) => x.slice(1, -1));
+    for (const v of [a.replace(/\([^)]*\)/g, ' '), a.replace(/[()]/g, ' '), ...inPar]) {
+      const n = normT(v);
+      if (!n) continue;
+      out.add(n);
+      const lean = n.replace(/^(secara|bersifat|yang|sangat|untuk|sejenis|semacam) /, '');
+      if (lean) out.add(lean);
+    }
+  }
+  const r = [...out];
+  altCache.set(arti, r);
+  return r;
+}
+function gradeId(ans, e) {
+  const a = normT(ans);
+  if (!a) return 0;
+  const alts = idAlts(e.a);
+  if (alts.includes(a)) return 1;
+  if (alts.some((t) => near(a, t))) return 2;
+  const at = a.split(' ');
+  for (const t of alts) {
+    const tt = t.split(' ');
+    if (tt.length === at.length && tt.every((x, k) => near(at[k], x) || lev(idStem(at[k]), idStem(x), 1) <= 1)) return 2;
+  }
+  if (at.length === 1 && a.length >= 4) {
+    for (const t of alts) {
+      const tt = t.split(' ');
+      if (tt.length >= 3 && !FN.has(tt[0]) && (near(a, tt[0]) || lev(idStem(a), idStem(tt[0]), 1) <= 1)) return 2;
+    }
+  }
+  return 0;
+}
+const normEn = (s) => normT(s).replace(/^(to|a|an|the) /, '');
+const enStem = (w) => w.replace(/ies$/, 'y').replace(/(ing|ed|es|s|ly)$/, '');
+let sameArti = null;
+function others(e) {
+  if (!sameArti) {
+    sameArti = new Map();
+    for (const x of W) for (const t of idAlts(x.a)) { if (!sameArti.has(t)) sameArti.set(t, new Set()); sameArti.get(t).add(x.w); }
+  }
+  const out = new Set();
+  for (const t of idAlts(e.a)) for (const w of sameArti.get(t) || []) if (w !== e.w) out.add(w);
+  return [...out];
+}
+function gradeEn(ans, e) {
+  const a = normEn(ans);
+  if (!a) return [0];
+  const heads = [e.w, ...(e.f || [])].map(normEn);
+  if (heads.includes(a)) return [1];
+  for (const h of heads) {
+    if (near(a, h)) return [2];
+    const sa = enStem(a), sh = enStem(h);
+    if (sa.length >= 3 && a[0] === h[0] && lev(sa, sh, 1) <= 1) return [2];
+  }
+  const alt = [...String(e.s || '').split(',').map(normEn), ...others(e).map(normEn)].filter((x) => x && x.length > 1);
+  for (const x of alt) if (a === x || (x.length > 5 && lev(a, x, 1) <= 1)) return [3, x];
+  return [0];
+}
+
+// ---------- Sesi uji ----------
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function pickDir(w, mode) {
+  if (mode === 'e' || mode === 'i') return mode;
+  const r = S.w[w];
+  if (r && r.e === 1 && r.i !== 1) return 'i';
+  if (r && r.i === 1 && r.e !== 1) return 'e';
+  return Math.random() < 0.5 ? 'e' : 'i';
+}
+function newSession(key, words, mode, label, back) {
+  let items = [];
+  for (const w of words) {
+    if (mode === 'b') { items.push([w, 'e'], [w, 'i']); } else items.push([w, pickDir(w, mode)]);
+  }
+  shuffle(items);
+  if (mode === 'b') for (let k = 1; k < items.length; k++) if (items[k][0] === items[k - 1][0]) { const j = (k + 2) % items.length; [items[k], items[j]] = [items[j], items[k]]; }
+  S.s[key] = { items, pos: 0, res: [], mode, label, back, t: Date.now() };
+  save();
+}
+function session(key) {
+  const s = S.s[key];
+  if (!s || !Array.isArray(s.items)) return null;
+  s.items = s.items.filter((it) => Array.isArray(it) && BY.has(it[0]) && (it[1] === 'e' || it[1] === 'i'));
+  if (!Array.isArray(s.res)) s.res = [];
+  s.res = s.res.slice(0, s.items.length);
+  s.pos = Math.min(s.res.length, s.items.length);
+  return s;
+}
+const live = () => curTg && S.s[curTg.key];
+
+// ---------- Tampilan ----------
+const route = () => {
+  const h = location.hash.slice(1);
+  const m = h.match(/^(p|u|r|m)=([0-9A-Za-z]+)$/);
+  return m ? { k: m[1], v: m[2] } : { k: '' };
+};
+let phase = null; // 'ask' | 'shown'
+let curTg = null;
+
+function cover(extra) {
+  return `<header class="cover"><div class="cover-in"><div class="links"><a class="back" href="index.html">Latihan TOEFL</a><a class="back" href="kosakata.html">Daftar kosakata</a></div><h1>Paket Kosakata</h1>${extra || ''}</div></header>`;
+}
+const warn = () => storeOk ? '' : '<p class="warn">Progres tidak dapat disimpan di peramban ini. Uji tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
+const bar = (n, t) => `<div class="track" role="img" aria-label="${n} dari ${t}"><span style="width:${t ? Math.round(100 * n / t) : 0}%"></span></div>`;
+
+function viewHome(scrollTo) {
+  const total = W.length, got = W.filter((e) => isM(e.w)).length;
+  let html = cover() + `<main class="wrap">${warn()}<p class="sum">Dikuasai <b>${got}</b> dari ${total} kata</p>${bar(got, total)}`;
+  K.mocks.forEach((mk, mi) => {
+    const n = mi + 1, mg = mCount(mk.words), pk = PACKS.filter((p) => p.mock === mi);
+    const rs = session(`r${n}`);
+    html += `<section class="mock" id="m${n}"><h2>${esc(mk.title)}</h2><p class="ms">Kata di mock ini: <b>${mg}</b> dari ${mk.words.length} dikuasai</p>`;
+    html += `<div class="acts"><a class="btn" href="#r=${n}">${rs && rs.pos < rs.items.length ? `Lanjutkan uji kesiapan (${rs.pos}/${rs.items.length})` : 'Uji kesiapan'}</a><a class="btn" href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></div><ul class="packs">`;
+    for (const p of pk) {
+      const pg = mCount(p.words), ss = session(p.id), last = S.last[p.id];
+      const going = ss && ss.pos < ss.items.length;
+      const pass = pg / p.words.length >= 0.9;
+      html += `<li><div><h3>Paket ${esc(p.id)} <span>${p.words.length} kata</span></h3>${bar(pg, p.words.length)}<p class="pm">${pass ? '<span class="pass">Siap</span> · ' : ''}Dikuasai ${pg}/${p.words.length}${last ? ` · nilai terakhir ${last.ok}/${last.n}` : ''}</p></div><div class="acts"><a class="btn" href="#p=${esc(p.id)}">Hafalkan</a><a class="btn pri" href="#u=${esc(p.id)}">${going ? `Lanjutkan (${ss.pos}/${ss.items.length})` : 'Uji'}</a></div></li>`;
+    }
+    html += '</ul></section>';
+  });
+  html += `<details class="backup"><summary>Cadangan progres</summary><div class="acts"><button class="btn" data-act="export" type="button">Unduh cadangan</button><button class="btn" data-act="import" type="button">Pulihkan dari berkas</button><button class="btn" data-act="wipe" type="button">Hapus semua progres</button></div></details></main>`;
+  app.innerHTML = html;
+  if (scrollTo) { const el = document.getElementById(scrollTo); if (el) el.scrollIntoView(); } else window.scrollTo(0, 0);
+}
+
+function wordRow(e) {
+  const ex = e.c ? `<p class="cx" hidden>${e.c}${e.r ? `<span class="src">${esc(e.r)}</span>` : ''}</p>` : '';
+  return `<li><button class="hw" type="button" aria-expanded="false"><span class="wd">${esc(e.w)}</span><span class="pos">${esc(e.p)}</span>${isM(e.w) ? '<span class="mk">dikuasai</span>' : ''}</button><span class="ar">${esc(e.a)}</span><span class="sy">${esc(e.s)}</span>${ex}</li>`;
+}
+function viewLearn(p) {
+  const mk = K.mocks[p.mock];
+  const ws = p.words.map((i) => W[i]);
+  app.innerHTML = `<main class="wrap"><div class="top"><a class="btn sm" href="#m=${p.mock + 1}">Semua paket</a></div><div class="top"><h1>Paket ${esc(p.id)}</h1><a class="btn pri" href="#u=${esc(p.id)}">Uji paket ini</a><p class="meta">${esc(mk.title)} · ${ws.length} kata · dikuasai ${mCount(p.words)}</p></div><div class="tools"><label class="chk"><input type="checkbox" id="quiz">Sembunyikan arti</label></div><ul class="wl">${ws.map(wordRow).join('')}</ul><div class="acts"><a class="btn pri" href="#u=${esc(p.id)}">Uji paket ini</a></div></main>`;
+  window.scrollTo(0, 0);
+}
+
+function testTarget(r) {
+  if (r.k === 'u') {
+    const p = PBY.get(r.v);
+    if (!p) return null;
+    return { key: p.id, label: `Paket ${p.id}`, back: `#p=${p.id}`, words: p.words.map((i) => W[i].w), mock: p.mock, pack: p };
+  }
+  const n = parseInt(r.v, 10), mk = K.mocks[n - 1];
+  if (!mk) return null;
+  const ws = mk.words.map((i) => W[i].w);
+  const score = (w) => { const x = S.w[w]; return (isM(w) ? 2 : 0) - (x ? x.x : 0) * 0.1 + Math.random() * 0.5; };
+  return { key: `r${n}`, label: `Uji kesiapan ${mk.title}`, back: `#m=${n}`, words: ws.slice().sort((a, b) => score(a) - score(b)).slice(0, 50), mock: n - 1, ready: true };
+}
+
+function viewSetup(tg) {
+  const s = session(tg.key);
+  const going = s && s.pos < s.items.length;
+  const doneN = tg.words.filter(isM).length;
+  const n = tg.words.length;
+  app.innerHTML = `<main class="wrap"><div class="top"><a class="btn sm" href="${tg.back}">Kembali</a></div><div class="top"><h1>${esc(tg.label)}</h1><p class="meta">${n} kata${tg.ready ? ` dari ${esc(K.mocks[tg.mock].title)}, kata yang belum dikuasai didahulukan` : ''}</p></div>${warn()}
+  ${going ? `<div class="acts" style="margin:12px 0 6px"><a class="btn pri" href="#${tg.ready ? 'r' : 'u'}=${esc(tg.ready ? tg.mock + 1 : tg.key)}" data-act="resume">Lanjutkan (${s.pos}/${s.items.length})</a></div>` : ''}
+  <form id="setup"><fieldset><legend>Arah soal</legend><div class="opts">
+  <label><input type="radio" name="dir" value="a" checked>Acak, utamakan arah yang belum dikuasai</label>
+  <label><input type="radio" name="dir" value="e">Inggris ke Indonesia</label>
+  <label><input type="radio" name="dir" value="i">Indonesia ke Inggris</label>
+  <label><input type="radio" name="dir" value="b">Keduanya (setiap kata muncul dua kali)</label></div></fieldset>
+  ${doneN && !tg.ready ? `<label class="chk"><input type="checkbox" name="skip" checked>Lewati ${doneN} kata yang sudah dikuasai</label>` : ''}
+  <div class="acts" style="margin-top:14px"><button class="btn ${going ? '' : 'pri'}" type="submit">${going ? 'Mulai ulang' : 'Mulai uji'}</button></div></form></main>`;
+  window.scrollTo(0, 0);
+  const f = document.getElementById('setup');
+  const res = f.querySelector('[data-act=resume]');
+  if (res) res.addEventListener('click', (e) => { e.preventDefault(); S.s[tg.key].started = true; save(); render(); });
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const mode = f.dir.value;
+    const skip = f.skip && f.skip.checked;
+    let ws = tg.words.filter((w) => !(skip && isM(w)));
+    if (!ws.length) ws = tg.words;
+    newSession(tg.key, ws, mode, tg.label, tg.back);
+    S.s[tg.key].started = true;
+    save();
+    render();
+  });
+}
+
+function prompt(e, d) {
+  return d === 'e'
+    ? `<p class="qd">Tulis artinya dalam bahasa Indonesia</p><p class="qw" lang="en">${esc(e.w)}<span class="pos">${esc(e.p)}</span></p>`
+    : `<p class="qd">Tulis kata bahasa Inggrisnya</p><p class="qw id">${esc(e.a)}<span class="pos">${esc(e.p)}</span></p>`;
+}
+function viewQuestion(tg, s) {
+  const [w, d] = s.items[s.pos];
+  const e = BY.get(w);
+  phase = 'ask';
+  app.innerHTML = `<main class="wrap"><div class="qz"><div class="qbar"><a class="btn sm" href="${tg.back}" data-act="leave">Keluar</a><b>${esc(tg.label)}</b><span class="cnt">${s.pos + 1}/${s.items.length}</span></div>${bar(s.pos, s.items.length)}
+  ${prompt(e, d)}
+  <form class="af" id="af" autocomplete="off"><label class="sr" for="ans">Jawaban</label><input id="ans" name="ans" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" lang="${d === 'e' ? 'id' : 'en'}"><button class="btn pri" id="go" type="submit">Periksa</button></form>
+  <div class="qa" id="qa"><button class="btn sm" type="button" data-act="hint">Petunjuk</button><button class="btn sm" type="button" data-act="idk">Tidak tahu</button></div><p class="hint" id="hint" hidden></p>
+  <div class="fb" id="fb" hidden aria-live="polite"></div></div></main>`;
+  const inp = document.getElementById('ans');
+  inp.focus({ preventScroll: true });
+}
+function keyText(e, d) {
+  return d === 'e' ? `<p class="key id">${esc(e.a)}</p>` : `<p class="key" lang="en">${esc(e.w)}</p>`;
+}
+function answer(tg, s, given, idk) {
+  if (phase !== 'ask') return;
+  const [w, d] = s.items[s.pos];
+  const e = BY.get(w);
+  let code, syn;
+  if (idk) code = -1;
+  else if (d === 'e') code = gradeId(given, e);
+  else [code, syn] = gradeEn(given, e);
+  phase = 'shown';
+  s.res[s.pos] = [code > 0 ? 1 : 0, String(given || '').slice(0, 80), code];
+  const r = rec(w);
+  r[d] = code > 0 ? 1 : 0;
+  if (code > 0) r.c++; else r.x++;
+  save();
+  const inp = document.getElementById('ans');
+  inp.readOnly = true;
+  document.getElementById('go').textContent = 'Lanjut';
+  document.getElementById('qa').hidden = true;
+  const fb = document.getElementById('fb');
+  const verdict = code === 1 ? '<p class="verdict ok">Benar</p>'
+    : code === 2 ? '<p class="verdict ok">Benar, dengan sedikit salah ketik atau bentuk kata berbeda</p>'
+    : code === 3 ? `<p class="verdict ok">Benar sebagai sinonim. Kata yang dicari:</p>`
+    : code === -1 ? '<p class="verdict no">Jawabannya:</p>'
+    : '<p class="verdict no">Belum tepat. Jawabannya:</p>';
+  const yours = code === 0 ? `<p class="yours">Jawaban Anda: <s>${esc(given)}</s></p>` : '';
+  const showKey = code !== 1 || d === 'i';
+  const extra = d === 'e' ? (e.s ? `<p class="mut">Sinonim: ${esc(e.s)}</p>` : '') : `<p class="mut">${esc(e.p)} · ${esc(e.a)}${e.s ? ` · sinonim: ${esc(e.s)}` : ''}</p>`;
+  const ex = e.c ? `<p class="ex">${e.c}${e.r ? `<span class="src">${esc(e.r)}</span>` : ''}</p>` : '';
+  fb.innerHTML = `${verdict}${showKey ? keyText(e, d) : ''}${yours}${extra}${ex}${code === 0 ? '<div class="acts"><button class="btn sm" type="button" data-act="override">Jawaban saya benar</button></div>' : ''}`;
+  fb.hidden = false;
+  inp.focus({ preventScroll: true });
+  fb.scrollIntoView({ block: 'nearest' });
+}
+function override(s) {
+  const [w, d] = s.items[s.pos];
+  const res = s.res[s.pos];
+  if (!res || res[0]) return;
+  res[0] = 1; res[2] = 4;
+  const r = rec(w);
+  r[d] = 1; r.x = Math.max(0, r.x - 1); r.c++;
+  save();
+  const fb = document.getElementById('fb');
+  fb.querySelector('.verdict').className = 'verdict ok';
+  fb.querySelector('.verdict').textContent = 'Ditandai benar. Jawabannya:';
+  const o = fb.querySelector('[data-act=override]');
+  if (o) o.closest('.acts').remove();
+  const y = fb.querySelector('.yours');
+  if (y) y.innerHTML = `Jawaban Anda: ${esc(res[1])}`;
+}
+function viewResult(tg, s) {
+  const n = s.items.length, ok = s.res.filter((r) => r && r[0]).length;
+  S.last[tg.key] = { ok, n, t: Date.now() };
+  save();
+  const wrong = s.items.map((it, k) => [it, s.res[k]]).filter(([, r]) => !r || !r[0]);
+  const list = wrong.map(([[w, d], r]) => { const e = BY.get(w); return `<li><b lang="en">${esc(e.w)}</b> <span class="pos">${esc(e.p)}</span> · ${esc(e.a)}${r && r[1] ? `<span class="yours">${d === 'e' ? 'Inggris ke Indonesia' : 'Indonesia ke Inggris'}, jawaban Anda: <s>${esc(r[1])}</s></span>` : `<span class="yours">${d === 'e' ? 'Inggris ke Indonesia' : 'Indonesia ke Inggris'}, tidak dijawab</span>`}</li>`; }).join('');
+  const mk = K.mocks[tg.mock];
+  let ready = '';
+  if (tg.pack) {
+    const pg = mCount(tg.pack.words);
+    if (pg / tg.pack.words.length >= 0.9) {
+      const rest = PACKS.filter((p) => p.mock === tg.mock && p.id !== tg.pack.id && mCount(p.words) / p.words.length < 0.9);
+      ready = rest.length
+        ? `<p class="ready">Paket ${esc(tg.pack.id)} sudah dikuasai. Lanjutkan ke Paket ${esc(rest[0].id)} sebelum mengerjakan ${esc(mk.title)}.</p>`
+        : `<p class="ready">Semua paket untuk ${esc(mk.title)} sudah dikuasai. <a href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></p>`;
+    }
+  } else if (tg.ready && ok / n >= 0.9) ready = `<p class="ready">Kosakata siap. <a href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></p>`;
+  app.innerHTML = `<main class="wrap"><div class="top"><a class="btn sm" href="${tg.back}">Kembali</a></div><div class="top"><h1>${esc(tg.label)}</h1></div>
+  <p class="score">${ok}<small> / ${n}</small></p>${bar(ok, n)}${ready}
+  <div class="acts" style="margin:16px 0">${wrong.length ? `<button class="btn pri" type="button" data-act="retry">Ulangi yang salah (${wrong.length})</button>` : ''}<button class="btn" type="button" data-act="again">Uji lagi</button><a class="btn" href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></div>
+  ${wrong.length ? `<h2 style="font:700 20px var(--sans);margin:24px 0 0">Yang perlu diulang</h2><ul class="res-l">${list}</ul>` : ''}</main>`;
+  window.scrollTo(0, 0);
+}
+
+function render() {
+  const r = route();
+  phase = null;
+  if (r.k === 'p' && PBY.has(r.v)) return viewLearn(PBY.get(r.v));
+  if (r.k === 'u' || r.k === 'r') {
+    const tg = testTarget(r);
+    if (!tg) { history.replaceState(null, '', location.pathname); return viewHome(); }
+    curTg = tg;
+    const s = session(tg.key);
+    if (!s || !s.started) return viewSetup(tg);
+    if (s.pos >= s.items.length) return viewResult(tg, s);
+    return viewQuestion(tg, s);
+  }
+  if (r.k === 'm') return viewHome(`m${r.v}`);
+  return viewHome();
+}
+
+// ---------- Peristiwa ----------
+app.addEventListener('submit', (e) => {
+  if (e.target.id !== 'af') return;
+  e.preventDefault();
+  const s = live();
+  if (!s) return;
+  if (phase === 'ask') {
+    const v = document.getElementById('ans').value;
+    if (!v.trim()) {
+      const inp = document.getElementById('ans');
+      inp.placeholder = 'Ketik jawaban atau pilih Tidak tahu';
+      inp.focus();
+      return;
+    }
+    answer(curTg, s, v, false);
+  } else if (phase === 'shown') {
+    s.pos++;
+    save();
+    render();
+  }
+});
+app.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-act]');
+  const hw = e.target.closest('.hw');
+  if (hw) {
+    const li = hw.closest('li'), open = !li.classList.contains('open');
+    li.classList.toggle('open', open);
+    hw.setAttribute('aria-expanded', String(open));
+    const cx = li.querySelector('.cx');
+    if (cx) cx.hidden = !open;
+    return;
+  }
+  if (!b) return;
+  const act = b.dataset.act;
+  const s = live();
+  if (act === 'leave' && s) { s.started = false; save(); return; }
+  if (act === 'idk' && s) answer(curTg, s, '', true);
+  else if (act === 'override' && s) override(s);
+  else if (act === 'hint' && s && phase === 'ask') {
+    const [w, d] = s.items[s.pos];
+    const e = BY.get(w);
+    const target = d === 'e' ? idAlts(e.a)[0] || e.a : e.w;
+    const h = document.getElementById('hint');
+    h.textContent = target.split(' ').map((t) => t[0] + ' _'.repeat(Math.max(0, t.length - 1))).join('   ');
+    h.hidden = false;
+    document.getElementById('ans').focus();
+  } else if (act === 'retry' && s) {
+    const items = s.items.filter((it, k) => !s.res[k] || !s.res[k][0]);
+    S.s[curTg.key] = { items: shuffle(items), pos: 0, res: [], mode: s.mode, label: s.label, back: s.back, t: Date.now(), started: true };
+    save(); render();
+  } else if (act === 'again') {
+    delete S.s[curTg.key];
+    save(); render();
+  } else if (act === 'export') {
+    const blob = new Blob([JSON.stringify(S)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `progres-kosakata-${new Date().toISOString().slice(0, 10)}.json`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  } else if (act === 'import') document.getElementById('imp').click();
+  else if (act === 'wipe') {
+    const dlg = document.getElementById('dlg');
+    document.getElementById('dlgT').textContent = 'Hapus semua progres paket kosakata? Tindakan ini tidak dapat dibatalkan.';
+    if (dlg.showModal) dlg.showModal();
+    else if (confirm(document.getElementById('dlgT').textContent)) { S = { v: 1, w: {}, s: {}, last: {} }; save(); render(); }
+  }
+});
+document.getElementById('dlgNo').addEventListener('click', () => document.getElementById('dlg').close());
+document.getElementById('dlgOk').addEventListener('click', () => { document.getElementById('dlg').close(); S = { v: 1, w: {}, s: {}, last: {} }; save(); render(); });
+document.getElementById('imp').addEventListener('change', (e) => {
+  const f = e.target.files && e.target.files[0];
+  e.target.value = '';
+  if (!f) return;
+  f.text().then((t) => {
+    const x = JSON.parse(t);
+    if (!valid(x)) throw new Error('format');
+    S = { v: 1, w: x.w, s: x.s && typeof x.s === 'object' ? x.s : {}, last: x.last && typeof x.last === 'object' ? x.last : {} };
+    save(); render();
+  }).catch(() => alert('Berkas cadangan tidak dapat dibaca.'));
+});
+app.addEventListener('change', (e) => { if (e.target.id === 'quiz') document.body.classList.toggle('quiz', e.target.checked); });
+addEventListener('hashchange', render);
+addEventListener('storage', (e) => { if (e.key === KEY && phase !== 'ask' && phase !== 'shown') { load(); render(); } });
+
+load();
+render();
+})();
+</script>
+</body>
+</html>

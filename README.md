@@ -1,6 +1,6 @@
 # Latihan TOEFL
 
-Halaman `materi.html` memuat kisi-kisi TOEFL ITP yang disusun dari pola soal Mock Test 1–16 dan tes latihan resmi ETS, terjemahan buku panduan peserta TOEFL ITP, kiat belajar, contoh soal Level 1 dan Level 2 dengan pembahasan, serta kalkulator skor tes latihan. Halaman `kosakata.html` memuat kosakata dari 16 paket latihan beserta arti, sinonim, contoh kalimat, dan penanda hafalan.
+Halaman `materi.html` memuat kisi-kisi TOEFL ITP yang disusun dari pola soal Mock Test 1–16 dan tes latihan resmi ETS, terjemahan buku panduan peserta TOEFL ITP, kiat belajar, contoh soal Level 1 dan Level 2 dengan pembahasan, serta kalkulator skor tes latihan. Halaman `kosakata.html` memuat kosakata dari 16 paket latihan beserta arti, sinonim, dan contoh kalimat. Halaman `hafalan.html` membagi kosakata itu menjadi paket per Mock Test dan menguji hafalan dua arah dengan jawaban yang diketik. Data keduanya ada di `kosakata-data.js`.
 
 Situs ini memuat 16 paket latihan TOEFL ITP. Setiap paket berisi 40 soal Structure & Written Expression dan 50 soal Reading. Mode Latihan menampilkan pembahasan setelah soal dijawab. Mode Simulasi menggunakan batas waktu dan menampilkan hasil setelah pengumpulan.
 

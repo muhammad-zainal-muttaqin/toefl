@@ -45,6 +45,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .resume p{margin:0 0 10px}
 .test{padding-block:8px 24px}
 .test h2{margin:0;padding-top:20px;border-top:1.5px solid var(--edge);font:700 25px/1.2 var(--sans);font-stretch:92%}
+.kv{margin:6px 0 0;font-size:15px;color:var(--mut)}
+.kv a{color:var(--acc2);font-weight:600;text-underline-offset:3px}
+.test{scroll-margin-top:8px}
 .row{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,1fr) 440px;gap:12px 24px;align-items:center;padding-block:16px;border-top:1px solid var(--line)}
 .row .acts{justify-content:flex-end;flex-wrap:nowrap}
 .test h2+.row{border-top:0}
@@ -236,7 +239,12 @@ const strip = (res) => `<div class="strip" aria-hidden="true">${[...res].map((c)
 const answered = (r) => Object.keys(r.a || {}).length;
 
 function homeView() {
-  const tests = T.tests.map((t) => `<section class="test"><h2>${esc(t.title)}</h2>${t.sections.map((s) => secRow(SEC[s.id])).join('')}</section>`).join('');
+  let kv = {};
+  try { kv = JSON.parse(localStorage.getItem('toefl-hafalan-ringkas') || '{}') || {}; } catch {}
+  const tests = T.tests.map((t, i) => {
+    const k = Array.isArray(kv[t.id]) ? kv[t.id] : null;
+    return `<section class="test" id="${esc(t.id)}"><h2>${esc(t.title)}</h2><p class="kv"><a href="hafalan.html#m=${i + 1}">Paket kosakata ${esc(t.title)}</a>${k ? ` · ${k[0]} dari ${k[1]} kata dikuasai` : ''}</p>${t.sections.map((s) => secRow(SEC[s.id])).join('')}</section>`;
+  }).join('');
   const warn = storeOk ? '' : '<p class="warn">Riwayat tidak dapat disimpan di peramban ini. Latihan tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
   return `<header class="cover"><div class="band wrap"><h1 tabindex="-1">Latihan TOEFL</h1><div class="acts"><a class="btn" href="materi.html#kisi-kisi">Kisi-kisi</a><a class="btn" href="materi.html">Materi</a><a class="btn" href="kosakata.html">Kosakata</a></div></div></header><main class="band wrap">${warn}${tests}</main>`;
 }
@@ -752,8 +760,11 @@ const start = (data) => {
   }
   if (store.active && !store.runs[store.active]) store.active = null;
   if (store.last && !SEC[store.last.sec]) store.last = null;
-  if (activeRun()) view = { name: 'run' };
+  const hashId = decodeURIComponent(location.hash.slice(1));
+  const toTest = hashId && T.tests.some((t) => t.id === hashId);
+  if (activeRun() && !toTest) view = { name: 'run' };
   render();
+  if (toTest) { const el = document.getElementById(hashId); if (el) el.scrollIntoView(); }
 };
 hot && hot.ready ? hot.ready(start) : start(hot && hot.data);
 })();
