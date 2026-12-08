@@ -1,8 +1,13 @@
 # Status Latihan TOEFL
 
-Repo ini memuat 15 paket. Paket HOTS tampil sebagai Mock Test 1; urutan paket lain diacak melalui `ORDER` di `tools/build-data.mjs`. Nomor Mock pada catatan di bawah merujuk ke id internal (`m1`, `m2`, dan seterusnya). Tiap paket memiliki 40 soal Structure & Written Expression dan 50 soal Reading. Semua soal memiliki pembahasan. Tiap soal Structure & Written Expression juga memiliki lima contoh latihan.
+Repo ini memuat 16 paket. Paket HOTS tampil sebagai Mock Test 1; urutan paket lain ditetapkan melalui `ORDER` di `tools/build-data.mjs`. Nomor Mock pada catatan di bawah merujuk ke id internal (`m1`, `m2`, dan seterusnya). Tiap paket memiliki 40 soal Structure & Written Expression dan 50 soal Reading. Semua soal memiliki pembahasan. Tiap soal Structure & Written Expression juga memiliki lima contoh latihan.
 
 Situs terbit di [Claude Artifact](https://claude.ai/artifact/Ve934LfKez6HrpQLkXZFgR) dan [GitHub Pages](https://muhammad-zainal-muttaqin.github.io/toefl/).
+
+## Penambahan 2026-12-08
+
+- Paket baru (`m21`, tampil sebagai Mock Test 16) dimasukkan dari bahan Try Out 33326 (Structure & Written Expression 40 soal, Reading 5 bacaan / 50 soal) lengkap dengan pembahasan dan 5 contoh latihan per soal grammar (200 contoh latihan).
+- Rujukan baris (`in line X`) pada soal Reading disesuaikan ke nomor paragraf (`in paragraph Y`) agar cocok dengan tampilan dan sorotan aplikasi web. Salah ketik sumber (`Oklahama` → `Oklahoma` pada Written Expression 30) diperbaiki.
 
 ## Penggantian paket mudah
 
