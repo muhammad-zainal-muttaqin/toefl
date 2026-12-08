@@ -7,17 +7,15 @@
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Schibsted+Grotesk:wght@400..800&display=swap">
 <style>
-/* VOICE everyday study tool, calm and exact (ENERGY 1, RHYTHM 1, MOTION 1)
-   IDEA a test booklet and answer sheet on a study desk: warm paper, graphite ink, blue-pencil marks
-   PICTURE the question itself in booklet serif, oval answer bubbles, and the answer-sheet grid
-   COLOUR warm paper and near-black ink shared with materi.html, one muted ink-blue accent, sage only for correct, terracotta only for wrong
-   TYPE Archivo, narrow, for form labels and numbers; Literata for questions, passages and explanations, shared with materi.html
-   LAYOUT laptop: passage beside question (Reading) or question beside sheet (Structure); phone: stacked */
-:root{color-scheme:light dark;--bg:light-dark(#f5f2ed,#1e1d1b);--card:light-dark(#fffcf0,#262522);--ink:light-dark(#1c1b19,#edeae4);--mut:light-dark(#5e5a53,#a8a39a);--acc:light-dark(#3b5b7d,#9cb8d8);--acc2:light-dark(#2c4664,#b9cde4);--on:light-dark(#fff,#16181b);--tint:light-dark(#e9e4da,#302e2a);--ok:light-dark(#2d6b4f,#8cc7a6);--okt:light-dark(#e3eee6,#1f3027);--no:light-dark(#9c4a33,#e3a48e);--not:light-dark(#f5e6df,#3a2620);--line:light-dark(#e2dcd0,#36342f);--edge:light-dark(#c4bcae,#4d4a44);--sans:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Literata',Georgia,'Times New Roman',serif}
+/* Same palette and type as kosakata.html and hafalan.html: cool study desk, white sheets, blue-pen accent,
+   red for wrong, green for correct. Schibsted Grotesk for interface and numbers, Newsreader for questions and passages.
+   Laptop: passage beside question (Reading) or question beside sheet (Structure); phone: stacked. */
+:root{color-scheme:light dark;--bg:light-dark(#e8edf3,#18202b);--card:light-dark(#ffffff,#212b38);--ink:light-dark(#18212d,#e9eef5);--mut:light-dark(#566273,#a6b2c2);--acc:light-dark(#2b50c8,#a3b6ff);--acc2:light-dark(#1d3a9c,#c9d4ff);--on:light-dark(#ffffff,#0f1626);--tint:light-dark(#dde4ee,#27323f);--ok:light-dark(#1a7a4f,#74d6a6);--okt:light-dark(#e1f1e9,#173328);--no:light-dark(#c7323f,#ff8f94);--not:light-dark(#fbe7e8,#3d2128);--line:light-dark(#d3dbe6,#334155);--edge:light-dark(#b6c2d2,#46566d);--hl:#ffe14d;--hlt:#1f1b00;--sans:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Newsreader',Georgia,'Times New Roman',serif}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
+.site{background:var(--bg);border-bottom:1px solid var(--line)}.site-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:10px max(4vw,16px)}.brand{margin-right:auto;font:800 19px/1 var(--sans);letter-spacing:-.01em;color:var(--ink);text-decoration:none}.snav{display:flex;flex-wrap:wrap;gap:2px 16px}.snav a{display:inline-flex;align-items:center;min-height:40px;font:600 15px var(--sans);color:var(--mut);text-decoration:none}.snav a:hover{color:var(--ink)}.snav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -3px var(--hl)}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
@@ -26,8 +24,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 [tabindex="-1"]:focus{outline:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.wrap{max-width:1240px;margin-inline:auto}
-.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:1120px;margin-inline:auto}
+.band{padding:clamp(24px,4vw,40px) max(4vw,16px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px/1.2 var(--sans);white-space:nowrap;text-decoration:none}
 .btn:hover{background:var(--tint)}
 .btn:active{transform:translateY(1px)}
@@ -38,13 +36,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
 .mut{color:var(--mut)}
 .ov{display:inline-grid;place-items:center;flex:none;width:34px;height:24px;border:1.5px solid var(--acc);border-radius:50%;color:var(--acc);font:700 13px/1 var(--sans);background:none;padding:0}
-.cover{background:var(--tint);color:var(--ink)}
+.cover{color:var(--ink)}
 .cover .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
-.cover h1{margin:0;font:700 clamp(38px,6vw,56px)/1.05 var(--sans);font-stretch:88%;letter-spacing:-.015em;color:var(--acc2)}
-.resume{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:14px 16px;max-width:520px}
+.cover h1{margin:0;font:800 clamp(32px,5vw,48px)/1.05 var(--sans);letter-spacing:-.025em}
+.resume{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:14px 16px;max-width:520px}
 .resume p{margin:0 0 10px}
 .test{padding-block:8px 24px}
-.test h2{margin:0;padding-top:20px;border-top:1.5px solid var(--edge);font:700 25px/1.2 var(--sans);font-stretch:92%}
+.test h2{margin:0;padding-top:16px;border-top:2px solid var(--ink);font:800 26px/1.2 var(--sans);letter-spacing:-.015em}
 .kv{margin:6px 0 0;font-size:15px;color:var(--mut)}
 .kv a{color:var(--acc2);font-weight:600;text-underline-offset:3px}
 .test{scroll-margin-top:8px}
@@ -68,7 +66,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .run{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 48px;display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:start}
 .q{scroll-margin-top:72px}
 #qh{display:flex;align-items:baseline;gap:12px;margin:0 0 4px}
-.qn{font:700 42px/1 var(--sans);font-stretch:85%;color:var(--acc)}
+.qn{font:700 42px/1 var(--sans);color:var(--acc)}
 .pt{font:600 15px var(--sans);color:var(--mut)}
 .dir{margin:0 0 8px;max-width:65ch;font-size:15px;color:var(--mut)}
 .stem{margin:10px 0 22px;font:clamp(19px,2vw,21px)/1.6 var(--serif);max-width:62ch}
@@ -100,7 +98,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .opt.no .tx{text-decoration:line-through;text-decoration-thickness:2px}
 .tag{padding:2px 8px;border:1.5px solid currentColor;border-radius:4px;font:600 13px var(--sans);color:var(--mut);white-space:nowrap}
 .tag.ok{color:var(--ok)}
-.fb{margin-top:18px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:66ch;font:17px/1.65 var(--serif)}
+.fb{margin-top:18px;padding:14px 16px;border:1px solid var(--line);border-radius:6px;background:var(--card);max-width:66ch;font:17px/1.65 var(--serif)}
 .fb:empty{display:none}
 .fb p{margin:0 0 6px}
 .fb p:last-child{margin:0}
@@ -122,7 +120,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cell.on .ov{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .cell.on.ok .ov{background:var(--ok);border-color:var(--ok)}
 .cell.on.no .ov{background:var(--no);border-color:var(--no)}
-.psg{border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.psg{border:1px solid var(--line);border-radius:6px;background:var(--card)}
 .psg-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;border-bottom:1px solid var(--line)}
 .psg-h h2{margin:0;font:700 16px var(--sans)}
 .psg-body{position:relative;max-height:45svh;overflow:auto;padding:12px 20px 8px 46px;font:17px/1.7 var(--serif)}
@@ -166,9 +164,9 @@ mark{background:var(--tint);color:inherit;box-shadow:inset 0 -2px var(--acc);pad
 .xo.no .tx{text-decoration:line-through;text-decoration-thickness:2px}
 .more .xa{margin:10px 0 0;font-size:16px}
 .res-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:32px 56px;align-items:start}
-.res-top h1{margin:0 0 6px;font:800 clamp(32px,4.5vw,46px)/1.05 var(--sans);font-stretch:85%;letter-spacing:-.02em}
+.res-top h1{margin:0 0 6px;font:800 clamp(32px,4.5vw,46px)/1.05 var(--sans);letter-spacing:-.02em}
 .score{margin:18px 0 8px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
-.big{font:700 clamp(60px,10vw,100px)/.9 var(--sans);font-stretch:85%;color:var(--acc2);font-variant-numeric:tabular-nums}
+.big{font:700 clamp(60px,10vw,100px)/.9 var(--sans);color:var(--acc2)}
 .of{font:600 20px var(--sans);color:var(--mut)}
 .pr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin-block:12px;max-width:520px}
 .pr b{font-variant-numeric:tabular-nums}
@@ -181,8 +179,8 @@ mark{background:var(--tint);color:inherit;box-shadow:inset 0 -2px var(--acc);pad
 .wl .stem{margin:0 0 6px;font-size:18px}
 .wl p{margin:0 0 4px;font:17px/1.65 var(--serif)}
 .res-list h2{margin:36px 0 8px;font:700 22px/1.25 var(--sans)}
-dialog{max-width:min(420px,calc(100vw - 32px));padding:20px;border:1px solid var(--edge);border-radius:12px;background:var(--card);color:var(--ink)}
-dialog::backdrop{background:rgb(0 0 0/.45)}
+dialog{max-width:min(420px,calc(100vw - 32px));padding:20px;border:1px solid var(--edge);border-radius:6px;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgb(10 16 26/.5)}
 dialog p{margin:0 0 16px;font-size:17px}
 @media(min-width:960px){
 .run.sw{grid-template-columns:minmax(0,1fr) 300px;column-gap:56px}
@@ -246,7 +244,7 @@ function homeView() {
     return `<section class="test" id="${esc(t.id)}"><h2>${esc(t.title)}</h2><p class="kv"><a href="hafalan.html#m=${i + 1}">Paket kosakata ${esc(t.title)}</a>${Array.isArray(k) ? ` · ${Number(k[0]) || 0} dari ${Number(k[1]) || 0} kata dikuasai` : ''}</p>${t.sections.map((s) => secRow(SEC[s.id])).join('')}</section>`;
   }).join('');
   const warn = storeOk ? '' : '<p class="warn">Riwayat tidak dapat disimpan di peramban ini. Latihan tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
-  return `<header class="cover"><div class="band wrap"><h1 tabindex="-1">Latihan TOEFL</h1><div class="acts"><a class="btn" href="materi.html#kisi-kisi">Kisi-kisi</a><a class="btn" href="materi.html">Materi</a><a class="btn" href="kosakata.html">Kosakata</a><a class="btn" href="hafalan.html">Uji kosakata</a></div></div></header><main class="band wrap">${warn}${tests}</main>`;
+  return `<header class="site"><div class="site-in"><a class="brand" href="index.html">Latihan TOEFL</a><nav class="snav" aria-label="Halaman"><a href="materi.html">Materi</a><a href="materi.html#kisi-kisi">Kisi-kisi</a><a href="kosakata.html">Daftar kata</a><a href="hafalan.html">Uji kosakata</a></nav></div></header><header class="cover"><div class="band wrap"><h1 tabindex="-1">Mock test</h1></div></header><main class="band wrap" style="padding-top:0">${warn}${tests}</main>`;
 }
 
 function secRow(s) {
