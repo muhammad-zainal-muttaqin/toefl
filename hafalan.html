@@ -7,172 +7,180 @@
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Schibsted+Grotesk:wght@400..800&display=swap">
 <style>
-/* Same palette and type as materi.html and kosakata.html.
-   Packs follow the mock tests: pack N holds every glossary word that first appears in Mock Test N,
-   so finishing packs 1..N covers all glossary words of Mock Test N. The test is typed recall in both directions,
-   typo tolerant, with a manual override when the automatic check is too strict. */
-:root{color-scheme:light dark;--bg:light-dark(#f5f2ed,#1e1d1b);--card:light-dark(#fffcf0,#262522);--ink:light-dark(#1c1b19,#edeae4);--mut:light-dark(#5e5a53,#a8a39a);--acc:light-dark(#3b5b7d,#9cb8d8);--acc2:light-dark(#2c4664,#b9cde4);--on:light-dark(#fff,#16181b);--tint:light-dark(#e9e4da,#302e2a);--ok:light-dark(#2d6b4f,#8cc7a6);--okt:light-dark(#e3eee6,#1f3027);--no:light-dark(#9c4a33,#e3a48e);--not:light-dark(#f5e6df,#3a2620);--line:light-dark(#e2dcd0,#36342f);--edge:light-dark(#c4bcae,#4d4a44);--sans:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Literata',Georgia,'Times New Roman',serif}
+/* Study-desk vocabulary kit: index cards for drilling, learner's-dictionary entries for reading,
+   yellow highlighter marks a mastered word, red pen marks corrections. Schibsted Grotesk for interface and headwords,
+   Newsreader for Indonesian meanings and example sentences (dictionary examples set in italic). */
+:root{color-scheme:light dark;
+--desk:light-dark(#e8edf3,#18202b);--card:light-dark(#ffffff,#212b38);--ink:light-dark(#18212d,#e9eef5);
+--mut:light-dark(#566273,#a6b2c2);--line:light-dark(#d3dbe6,#334155);--rule:light-dark(#cbdaee,#2f415a);
+--pen:light-dark(#2b50c8,#a3b6ff);--pen2:light-dark(#1d3a9c,#c9d4ff);--red:light-dark(#c7323f,#ff8f94);
+--ok:light-dark(#1a7a4f,#74d6a6);--hl:#ffe14d;--hlt:#1f1b00;--on:light-dark(#ffffff,#0f1626);
+--sans:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Newsreader',Georgia,'Times New Roman',serif}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--serif);overflow-x:clip}
-h1,h2,h3,h4{font-family:var(--sans);text-wrap:balance;line-height:1.2}
-a{color:var(--acc2);text-decoration-thickness:1px;text-underline-offset:3px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;background:var(--desk);color:var(--ink);font:17px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3{text-wrap:balance;line-height:1.15;margin:0}
+a{color:var(--pen);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
-button,input{font:inherit;color:inherit}
-button,summary,a[href],label[for]{cursor:pointer}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+button,summary,a[href],label{cursor:pointer}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px/1.2 var(--sans);white-space:nowrap;text-decoration:none}
-.btn:hover{background:var(--tint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px/1.2 var(--sans);text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--pen)}
 .btn:active{transform:translateY(1px)}
-.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
-.btn.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
-
-.cover{background:var(--tint)}
-.cover-in{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,40px) max(5vw,16px) clamp(24px,4vw,40px)}
-.cover .back{display:inline-flex;align-items:center;min-height:44px;font:600 15px var(--sans)}
-.cover h1{margin:6px 0 0;font:700 clamp(36px,6vw,54px)/1.05 var(--sans);font-stretch:88%;letter-spacing:-.015em;color:var(--acc2)}
-
-.layout{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
-.toc-m{margin:20px 0 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-.toc-m summary{min-height:48px;padding:12px 16px;font:700 16px var(--sans)}
-.toc-m ol{margin:0;padding:0 16px 12px}
-.toc{display:none}
-.toc ol,.toc-m ol{list-style:none}
-.toc a,.toc-m a{display:flex;align-items:center;min-height:40px;padding:4px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font:500 15px/1.3 var(--sans)}
-.toc a:hover,.toc-m a:hover{background:var(--tint)}
-.toc a[aria-current=true]{background:var(--tint);color:var(--acc2);font-weight:700}
-
-article{max-width:44rem}
-section.ch{padding-top:40px;scroll-margin-top:8px}
-section.ch>h2{margin:0 0 18px;padding-top:22px;border-top:1.5px solid var(--edge);font:700 clamp(26px,3.4vw,32px)/1.15 var(--sans);font-stretch:92%}
-section.ch:first-child>h2{border-top:0;padding-top:0}
-h3{margin:34px 0 10px;font-size:21px;font-weight:700}
-h4{margin:26px 0 8px;font-size:17px;font-weight:700;color:var(--acc2)}
-article p{margin:0 0 14px;max-width:66ch}
-article ul,article ol.num{margin:0 0 16px;padding-left:1.3em;max-width:66ch}
-article li{margin-bottom:6px}
-article li::marker{color:var(--acc)}
-dl.terms{margin:0 0 16px;max-width:66ch}
-dl.terms dt{font:700 16px/1.4 var(--sans);margin-top:12px}
-dl.terms dd{margin:2px 0 0}
-.en{font-style:italic}
-code{font:600 .88em var(--sans);background:var(--tint);padding:1px 6px;border-radius:4px}
-.box{margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:66ch}
-.box p:last-child,.box ul:last-child{margin-bottom:0}
-.box h4{margin-top:0}
-
-.tbl{overflow-x:auto;margin:12px 0 22px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-table{width:100%;border-collapse:collapse;font:15px/1.4 var(--sans);font-variant-numeric:tabular-nums}
-caption{text-align:left;padding:12px 14px 4px;font:700 16px var(--sans)}
-th,td{padding:9px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
-thead th{border-top:0;color:var(--mut);font-weight:600;font-size:14px}
-tbody th{font-weight:600}
-td.r,th.r{text-align:right}
-tfoot td,tfoot th{font-weight:700;border-top:1.5px solid var(--edge)}
-
-footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font:14px/1.5 var(--sans);color:var(--mut)}
-footer p{max-width:1180px;margin:0 auto}
-
-
-.wrap{max-width:860px;margin:0 auto;padding:0 max(5vw,16px) 64px}
-.cover-in{max-width:860px}
-.cover .links{display:flex;flex-wrap:wrap;gap:4px 18px}
-.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on)}
-.btn.pri:hover{background:var(--acc2);border-color:var(--acc2)}
-.btn.sm{min-height:40px;padding:0 12px;font-size:14px}
-.acts{display:flex;flex-wrap:wrap;gap:8px}
+.btn.pri{background:var(--pen);border-color:var(--pen);color:var(--on)}
+.btn.pri:hover{background:var(--pen2);border-color:var(--pen2)}
+.tx{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--pen);font:600 15px var(--sans);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.tx:hover{text-decoration-thickness:2px}
+.bar{position:sticky;top:0;z-index:10;background:var(--desk);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:10px max(4vw,16px)}
+.brand{margin-right:auto;font:800 19px/1 var(--sans);letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;gap:2px 16px}
+.nav a{display:inline-flex;align-items:center;min-height:40px;font:600 15px var(--sans);color:var(--mut);text-decoration:none}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -3px var(--hl)}
+mark.hl,.hl{background:var(--hl);color:var(--hlt);border-radius:2px;padding:0 .15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.pos{font:italic 400 15px var(--serif);color:var(--mut)}
 .mut{color:var(--mut)}
-.warn{margin:16px 0 0;padding:10px 14px;border:1.5px solid var(--no);border-radius:8px;font:500 15px var(--sans)}
-.track{height:8px;border-radius:4px;background:var(--tint);overflow:hidden}
-.track span{display:block;height:100%;background:var(--ok)}
-.sum{margin:24px 0 8px;font:600 16px var(--sans)}
-.sum b{font-variant-numeric:tabular-nums}
-.mock{padding-top:28px;scroll-margin-top:8px}
-.mock h2{margin:0;padding-top:20px;border-top:1.5px solid var(--edge);font:700 24px/1.2 var(--sans);font-stretch:92%}
-.mock .ms{margin:6px 0 12px;font:500 15px var(--sans);color:var(--mut)}
-.mock .ms b{color:var(--ink);font-variant-numeric:tabular-nums}
-.packs{list-style:none;margin:12px 0 0;padding:0}
-.packs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
-.packs h3{margin:0;font:700 18px/1.3 var(--sans)}
-.packs h3 span{font-weight:500;font-size:15px;color:var(--mut)}
-.packs .pm{margin:4px 0 0;font:500 14px var(--sans);color:var(--mut)}
-.packs .track{margin-top:6px;max-width:320px}
-.pass{color:var(--ok);font-weight:700}
-.backup{margin:40px 0 0;border-top:1px solid var(--line)}
-.backup summary{display:flex;align-items:center;min-height:48px;font:700 16px var(--sans);color:var(--acc2)}
-.backup .acts{padding-bottom:8px}
-.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:16px 0 6px}
-.top h1{flex:1 1 auto;margin:0;font:700 clamp(26px,4vw,34px)/1.15 var(--sans);font-stretch:92%}
-.top .meta{width:100%;margin:0;font:500 15px var(--sans);color:var(--mut)}
-.tools{position:sticky;top:0;z-index:5;padding:10px 0;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
-.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:500 15px var(--sans);cursor:pointer}
-.chk input{width:20px;height:20px;accent-color:var(--acc);margin:0}
-.wl{list-style:none;margin:8px 0 26px;padding:0;border-top:1px solid var(--line)}
-.wl>li{display:grid;grid-template-columns:minmax(150px,13rem) minmax(0,1fr) minmax(0,1fr);gap:2px 18px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 48px}
-.hw{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;min-height:32px;padding:0;border:0;background:none;text-align:left;font:700 17px/1.35 var(--sans);color:var(--ink)}
-.hw:hover .wd{text-decoration:underline;text-underline-offset:3px}
-.pos{font:500 13px var(--sans);color:var(--mut)}
-.mk{font:600 11px/1.6 var(--sans);color:var(--ok);border:1px solid currentColor;border-radius:4px;padding:0 4px}
-.ar{font-size:16px;line-height:1.5}
-.sy{font:15px/1.5 var(--sans);color:var(--mut)}
-.cx{grid-column:1/-1;margin:4px 0 2px;padding:8px 12px;border-radius:6px;background:var(--card);font-size:16px;line-height:1.6}
-.cx .src{display:block;margin-top:2px;font:600 12px var(--sans);color:var(--mut)}
-.quiz .wl>li:not(.open) .ar,.quiz .wl>li:not(.open) .sy{color:transparent;background:var(--tint);border-radius:4px;user-select:none}
-fieldset{margin:18px 0;padding:0;border:0}
-legend{margin-bottom:6px;font:700 16px var(--sans)}
-.opts{display:grid;gap:4px}
-.opts label{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font:500 16px var(--sans);cursor:pointer}
-.opts input{width:20px;height:20px;margin:0;accent-color:var(--acc)}
-.opts label:has(input:checked){border-color:var(--acc);background:var(--tint)}
-.qz{max-width:640px;margin:0 auto;padding-top:14px}
-.qbar{display:flex;align-items:center;gap:12px}
-.qbar b{flex:1;font:700 16px var(--sans)}
-.qbar .cnt{font:700 16px var(--sans);font-variant-numeric:tabular-nums}
-.qz .track{margin:10px 0 0}
-.qd{margin:28px 0 6px;font:600 15px var(--sans);color:var(--mut)}
-.qw{margin:0 0 18px;font:700 clamp(30px,6vw,42px)/1.15 var(--sans);font-stretch:92%;overflow-wrap:anywhere}
-.qw.id{font:500 clamp(24px,4.6vw,32px)/1.3 var(--serif);font-stretch:100%}
-.qw .pos{font-size:15px;font-stretch:100%;vertical-align:middle;margin-left:8px}
-.af{display:flex;gap:8px}
-.af input{flex:1;min-width:0;min-height:52px;padding:8px 14px;border:2px solid var(--edge);border-radius:10px;background:var(--card);font:500 20px var(--sans)}
-.af input:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px var(--tint)}
-.af input[readonly]{background:var(--bg)}
-.af .btn{min-height:52px}
-.qa{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.hint{margin:10px 0 0;font:600 18px var(--sans);letter-spacing:.12em;color:var(--acc2)}
-.fb{margin-top:18px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-.fb[hidden]{display:none}
-.fb p{margin:0 0 6px}
-.fb p:last-child{margin:0}
-.verdict{font:700 18px/1.4 var(--sans)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.btn:active{transform:none}}
+@media(max-width:760px){.bar{position:static}}
+
+/* Packs follow the mock tests: pack N holds every glossary word that first appears in Mock Test N.
+   The drill screen is an index card: header above a red rule, answer area on a 28px blue ruling,
+   so every block inside the ruled area keeps a height that is a multiple of --lh. */
+.wrap{max-width:1040px;margin:0 auto;padding:28px max(4vw,16px) 72px}
+.narrow{max-width:680px}
+.warn{margin:0 0 20px;padding:10px 14px;border:1.5px solid var(--red);border-radius:6px;background:var(--card);font:500 15px/1.5 var(--sans)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.meter{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--pen)}
+.back{display:inline-flex;align-items:center;min-height:44px;margin:-8px 0 4px;font:600 15px var(--sans);color:var(--mut);text-decoration:none}
+.back:hover{color:var(--ink);text-decoration:underline}
+.ph{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:22px}
+.ph h1{font:800 clamp(32px,5vw,48px)/1.05 var(--sans);letter-spacing:-.025em}
+.ph .sub{margin:8px 0 0;font:500 16px var(--sans);color:var(--mut)}
+.ph .sub b{color:var(--ink)}
+/* home */
+.total{flex:0 1 340px}
+.total p{margin:0 0 8px;font:500 16px var(--sans);color:var(--mut);text-align:right}
+.total b{font:800 22px var(--sans);color:var(--ink)}
+.ic{position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px;box-shadow:0 1px 0 var(--line),0 10px 24px -14px rgb(24 33 45/.35)}
+.next{margin:0 0 44px;padding:20px 24px 22px}
+.next h2{padding-bottom:12px;border-bottom:2px solid var(--red);font:800 clamp(22px,3vw,28px)/1.15 var(--sans);letter-spacing:-.015em}
+.next p{margin:12px 0 16px;font:400 18px/1.5 var(--serif)}
+.mock{display:grid;grid-template-columns:200px minmax(0,1fr);gap:12px 28px;padding:22px 0;border-top:1px solid var(--line);scroll-margin-top:72px}
+.mock h2{font:800 21px/1.2 var(--sans);letter-spacing:-.01em}
+.mock .mm{margin:4px 0 6px;font:500 15px var(--sans);color:var(--mut)}
+.mock .ml{display:flex;flex-wrap:wrap;gap:0 16px}
+.mock .ml a{display:inline-flex;align-items:center;min-height:36px;font:600 15px var(--sans)}
+.tiles{list-style:none;margin:0;padding:0;display:grid;align-items:start;align-content:start;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:8px;padding:12px 14px 14px;border:1.5px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);text-decoration:none}
+.tile:hover{border-color:var(--pen)}
+.tile .tt{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.tile b{font:800 26px/1 var(--sans);letter-spacing:-.02em}
+.tile .tn{font:500 14px var(--sans);color:var(--mut)}
+.tile .ts{font:500 14px var(--sans);color:var(--mut)}
+.tile .ts.go{color:var(--pen);font-weight:700}
+.tile .ts .hl{font-weight:700}
+.backup{margin:36px 0 0;padding-top:6px;border-top:1px solid var(--line)}
+.backup summary{display:inline-flex;align-items:center;min-height:44px;font:600 15px var(--sans);color:var(--mut)}
+.backup summary:hover{color:var(--ink)}
+.backup .acts{padding:6px 0 4px}
+/* learn list: learner's-dictionary entries */
+.tools{position:sticky;top:61px;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;margin:0 -2px;padding:6px 2px;background:var(--desk);border-bottom:1px solid var(--line)}
+.chk{display:inline-flex;align-items:center;gap:10px;min-height:44px;font:600 15px var(--sans)}
+.chk input{width:20px;height:20px;margin:0;accent-color:var(--pen)}
+.wl{list-style:none;margin:0 0 28px;padding:0}
+.wl>li{display:grid;grid-template-columns:minmax(150px,15rem) minmax(0,1fr);gap:0 24px;padding:12px 0;border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 64px}
+.hw{display:inline-flex;flex-wrap:wrap;align-items:baseline;align-self:start;gap:0 8px;min-height:32px;padding:0;border:0;background:none;text-align:left;font:700 19px/1.35 var(--sans);letter-spacing:-.005em;color:var(--ink)}
+.hw:hover .wd{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.df{display:flex;flex-direction:column;gap:2px}
+.ar{font:400 18px/1.45 var(--serif)}
+.sy{font:400 15px/1.5 var(--sans);color:var(--mut)}
+.cx{grid-column:1/-1;margin:8px 0 2px;padding:10px 14px;border-left:3px solid var(--pen);background:var(--card);font:italic 400 17px/1.6 var(--serif)}
+.cx b{font-style:normal;font-weight:600}
+.cx .src{display:block;margin-top:4px;font:normal 500 13px var(--sans);color:var(--mut)}
+.quiz .wl>li:not(.open) .df>*{color:transparent;background:var(--line);border-radius:3px;user-select:none}
+/* setup */
+fieldset{margin:0 0 18px;padding:0;border:0}
+legend{margin-bottom:10px;font:700 17px var(--sans)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts label{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 14px;border:1.5px solid var(--line);border-radius:4px;background:var(--card);font:600 16px/1.3 var(--sans)}
+.opts input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--pen)}
+.opts label:has(input:checked){border-color:var(--pen);box-shadow:inset 0 0 0 1px var(--pen)}
+/* drill card */
+.qz{max-width:700px;margin:0 auto}
+.qtop{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.qtop .ql{flex:1;font:700 16px var(--sans)}
+.qtop .cnt{font:700 16px var(--sans);font-variant-numeric:tabular-nums}
+.qz .meter{margin-bottom:22px}
+.card{--lh:28px}
+.card .head{padding:18px 24px 16px;border-bottom:2px solid var(--red)}
+.dir{margin:0 0 6px;font:600 14px var(--sans);color:var(--mut)}
+.qw{margin:0;font:800 clamp(34px,7vw,54px)/1.08 var(--sans);letter-spacing:-.03em;overflow-wrap:anywhere}
+.qw.id{font:500 clamp(26px,5vw,36px)/1.25 var(--serif);letter-spacing:0}
+.qw .pos{margin-left:10px;font-size:17px;letter-spacing:0;vertical-align:middle}
+.card .body{padding:var(--lh) 24px var(--lh);background:repeating-linear-gradient(to bottom,transparent 0 calc(var(--lh) - 1px),var(--rule) calc(var(--lh) - 1px) var(--lh));background-position:0 calc(var(--lh) - 1px)}
+.af{display:flex;gap:10px;height:calc(var(--lh)*2)}
+.af input{flex:1;min-width:0;height:100%;padding:8px 2px 4px;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:transparent;font:500 24px/1.2 var(--sans)}
+.af input:focus{outline:none;border-bottom-color:var(--pen);box-shadow:0 2px 0 var(--pen)}
+.af input::placeholder{color:var(--mut);font-size:17px}
+.af .btn{height:100%;min-width:116px}
+.qa{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;min-height:calc(var(--lh)*2)}
+.qa[hidden]{display:none}
+.hint{margin:0;min-height:var(--lh);font:700 20px/var(--lh) var(--sans);letter-spacing:.14em;color:var(--pen)}
+.hint:empty{display:none}
+.fb:empty{display:none}
+.fb p{margin:0;font:400 17px/var(--lh) var(--sans)}
+.verdict{font-weight:800!important}
 .verdict.ok{color:var(--ok)}
-.verdict.no{color:var(--no)}
-.fb .key{font:700 19px/1.4 var(--sans)}
-.fb .key.id{font:600 18px/1.5 var(--serif)}
-.fb .yours s{color:var(--no);text-decoration-thickness:2px}
-.fb .ex{font-size:16px;line-height:1.6}
-.fb .src{display:block;font:600 12px var(--sans);color:var(--mut)}
-.fb .acts{margin-top:12px}
-.score{margin:20px 0 4px;font:700 clamp(54px,10vw,84px)/1 var(--sans);font-stretch:85%;color:var(--acc2);font-variant-numeric:tabular-nums}
-.score small{font-size:.35em;color:var(--mut)}
-.res-l{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--line)}
-.res-l li{padding:10px 0;border-bottom:1px solid var(--line)}
-.res-l b{font:700 17px var(--sans)}
-.res-l .yours{display:block;font:15px var(--sans);color:var(--mut)}
-.res-l .yours s{color:var(--no)}
-.ready{margin:16px 0;padding:12px 16px;border:1.5px solid var(--ok);border-radius:10px;background:var(--okt);font:600 16px/1.5 var(--sans)}
-dialog{max-width:min(420px,calc(100vw - 32px));padding:20px;border:1px solid var(--edge);border-radius:12px;background:var(--card);color:var(--ink)}
-dialog::backdrop{background:rgb(0 0 0/.45)}
-dialog p{margin:0 0 16px}
-@media(max-width:760px){.wl>li{grid-template-columns:minmax(0,1fr);padding:10px 0}.packs li{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:620px){body{font-size:17px}.af{flex-wrap:wrap}.af .btn{flex:1 1 100%}}
-@media(prefers-reduced-motion:reduce){.btn:active{transform:none}}
+.verdict.no{color:var(--red)}
+.fb .key{font:800 26px/calc(var(--lh)*2) var(--sans);letter-spacing:-.01em;color:var(--pen)}
+.fb .key.id{font:500 23px/calc(var(--lh)*1.5) var(--serif);letter-spacing:0;padding:calc(var(--lh)*.25) 0}
+.fb .yours s{color:var(--red);text-decoration-thickness:2px}
+.fb .ex{font:italic 400 17px/var(--lh) var(--serif)}
+.fb .ex b{font-style:normal;font-weight:600}
+.fb .src{display:block;font:normal 500 13px/var(--lh) var(--sans);color:var(--mut)}
+.fb .acts{min-height:calc(var(--lh)*2)}
+/* result */
+.score{display:flex;align-items:center;gap:22px;margin:8px 0 26px;font:500 20px var(--sans);color:var(--mut)}
+.ring{display:inline-grid;place-items:center;min-width:132px;height:112px;padding:0 22px;border:3px solid var(--red);border-radius:50%;transform:rotate(-4deg);color:var(--red);font:800 54px/1 var(--sans);letter-spacing:-.03em}
+.ready{margin:0 0 22px;font:600 18px/1.6 var(--sans)}
+.ready a{font-weight:700}
+.rl{list-style:none;margin:10px 0 0;padding:0}
+.rl li{display:grid;grid-template-columns:minmax(140px,14rem) minmax(0,1fr);gap:0 24px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rl .wd{font:700 19px/1.35 var(--sans)}
+.rl .yours{font:500 15px/1.5 var(--sans);color:var(--mut)}
+.rl .yours s{color:var(--red)}
+h2.sec{margin:34px 0 4px;font:800 22px var(--sans);letter-spacing:-.01em}
+dialog{max-width:min(440px,calc(100vw - 32px));padding:22px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgb(10 16 26/.5)}
+dialog p{margin:0 0 18px;font:500 17px/1.5 var(--sans)}
+@media(max-width:760px){
+.mock{grid-template-columns:minmax(0,1fr);gap:10px}
+.mock .ml{flex-direction:row;flex-wrap:wrap;gap:0 18px}
+.wl>li,.rl li{grid-template-columns:minmax(0,1fr);gap:2px 0}
+.total{flex-basis:100%}.total p{text-align:left}
+}
+@media(max-width:560px){
+.wrap{padding-top:18px}
+.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts{grid-template-columns:minmax(0,1fr)}
+.card .head,.card .body{padding-left:16px;padding-right:16px}
+.af{flex-wrap:wrap;height:auto}
+.af input{flex-basis:100%;height:calc(var(--lh)*2)}
+.af .btn{flex:1 1 100%;height:calc(var(--lh)*2)}
+.next{padding:16px 16px 18px}
+.ring{min-width:108px;height:92px;font-size:44px}
+}
+@media(prefers-reduced-motion:no-preference){.fb>*{animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
 </style>
 </head>
 <body>
+<header class="bar"><div class="bar-in"><a class="brand" href="hafalan.html">Kosakata TOEFL</a><nav class="nav" aria-label="Halaman"><a href="index.html">Latihan</a><a href="kosakata.html">Daftar kata</a><a href="hafalan.html" aria-current="page">Uji paket</a></nav></div></header>
 <div id="app"><main class="wrap"><p>Memuat paket kosakata...</p></main></div>
 <dialog id="dlg" aria-labelledby="dlgT"><p id="dlgT"></p><div class="acts"><button class="btn" id="dlgNo" type="button">Batal</button><button class="btn pri" id="dlgOk" type="button">Hapus</button></div></dialog>
 <input type="file" id="imp" accept="application/json,.json" hidden>
@@ -186,24 +194,33 @@ if (!K || !Array.isArray(K.words)) { app.innerHTML = '<main class="wrap"><p clas
 const W = K.words, BY = new Map(W.map((e) => [e.w, e]));
 const PACKS = K.packs, PBY = new Map(PACKS.map((p) => [p.id, p]));
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const cap = (s) => s ? s[0].toUpperCase() + s.slice(1) : s;
+const fmt = (n) => Number(n).toLocaleString('id-ID');
 
 // ---------- Penyimpanan ----------
 const KEY = 'toefl-hafalan-v1', SUM = 'toefl-hafalan-ringkas';
-let S = { v: 1, w: {}, s: {}, last: {} };
+const fresh = () => ({ v: 1, w: {}, s: {}, last: {} });
+let S = fresh();
 let storeOk = true;
-function valid(x) { return x && typeof x === 'object' && x.v === 1 && x.w && typeof x.w === 'object'; }
+const isObj = (x) => !!x && typeof x === 'object' && !Array.isArray(x);
+const bit = (v) => v === 0 || v === 1 ? v : null;
+const cnt = (v) => Number.isFinite(+v) && +v >= 0 ? Math.floor(+v) : 0;
+// Rebuild a stored or imported state field by field, so a damaged or hand-edited file cannot break the app.
+function clean(x) {
+  if (!isObj(x) || x.v !== 1 || !isObj(x.w)) return null;
+  const out = fresh();
+  for (const [k, r] of Object.entries(x.w)) if (BY.has(k) && isObj(r)) out.w[k] = { e: bit(r.e), i: bit(r.i), c: cnt(r.c), x: cnt(r.x) };
+  if (isObj(x.s)) for (const [k, s] of Object.entries(x.s)) if (isObj(s) && Array.isArray(s.items)) out.s[k] = s;
+  if (isObj(x.last)) for (const [k, l] of Object.entries(x.last)) if (isObj(l)) out.last[k] = { ok: cnt(l.ok), n: cnt(l.n), t: cnt(l.t) };
+  return out;
+}
 function load() {
-  try {
-    const x = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (valid(x)) S = { v: 1, w: x.w, s: x.s && typeof x.s === 'object' ? x.s : {}, last: x.last && typeof x.last === 'object' ? x.last : {} };
-  } catch { storeOk = false; }
+  try { const x = clean(JSON.parse(localStorage.getItem(KEY) || 'null')); if (x) S = x; } catch { storeOk = false; }
 }
 function save() {
   try {
     localStorage.setItem(KEY, JSON.stringify(S));
     const sum = {};
-    K.mocks.forEach((m) => { sum[m.id] = [m.words.filter((i) => isM(W[i].w)).length, m.words.length]; });
+    K.mocks.forEach((m) => { sum[m.id] = [mCount(m.words), m.words.length]; });
     localStorage.setItem(SUM, JSON.stringify(sum));
     storeOk = true;
   } catch { storeOk = false; }
@@ -211,6 +228,7 @@ function save() {
 const rec = (w) => S.w[w] || (S.w[w] = { e: null, i: null, c: 0, x: 0 });
 const isM = (w) => { const r = S.w[w]; return !!r && (r.e === 1 || r.i === 1) && r.e !== 0 && r.i !== 0; };
 const mCount = (idx) => idx.filter((i) => isM(W[i].w)).length;
+const isReady = (p) => mCount(p.words) / p.words.length >= 0.9;
 
 // ---------- Penilaian ----------
 function normT(s) {
@@ -235,9 +253,10 @@ function lev(a, b, max) {
   }
   return p[b.length];
 }
-const tol = (n) => n <= 3 ? 0 : n <= 5 ? 1 : n <= 10 ? 2 : 3;
+const tol = (n) => n <= 4 ? 0 : n <= 9 ? 1 : 2;
 const near = (a, b) => lev(a, b, tol(b.length)) <= tol(b.length);
 const FN = new Set(['yang', 'secara', 'dengan', 'untuk', 'dari', 'ke', 'di', 'dan', 'atau', 'sangat', 'lebih', 'agar', 'sebagai', 'bersifat', 'hal', 'sesuatu', 'orang', 'suatu', 'akan', 'telah', 'sudah', 'tidak', 'bukan', 'belum', 'pada', 'dalam', 'oleh']);
+const LEAD = /^(secara|sangat|amat|yang|bersifat|dengan|untuk) /;
 function idStem(w) {
   let s = w;
   if (s.length > 5) s = s.replace(/(lah|kah|nya)$/, '');
@@ -245,6 +264,7 @@ function idStem(w) {
   const m = s.match(/^(meng|meny|mem|men|me|peng|peny|pem|pen|pe|di|ter|ber|per|ke|se)(.{3,})$/);
   return m ? m[2] : s;
 }
+const stemNear = (a, b) => { const x = idStem(a), y = idStem(b); return x.length >= 4 && y.length >= 4 && lev(x, y, 1) <= 1; };
 const altCache = new Map();
 function idAlts(arti) {
   if (altCache.has(arti)) return altCache.get(arti);
@@ -263,49 +283,79 @@ function idAlts(arti) {
   altCache.set(arti, r);
   return r;
 }
-function gradeId(ans, e) {
-  const a = normT(ans);
-  if (!a) return 0;
+let owners = null; // Indonesian meaning -> words that carry it
+function altOwners() {
+  if (!owners) {
+    owners = new Map();
+    for (const x of W) for (const t of idAlts(x.a)) { if (!owners.has(t)) owners.set(t, new Set()); owners.get(t).add(x.w); }
+  }
+  return owners;
+}
+function gradeIdOne(a, e) {
   const alts = idAlts(e.a);
   if (alts.includes(a)) return 1;
+  const own = altOwners().get(a);
+  if (own && !own.has(e.w)) return 0; // the exact meaning of another word is not a typo
   if (alts.some((t) => near(a, t))) return 2;
   const at = a.split(' ');
   for (const t of alts) {
     const tt = t.split(' ');
-    if (tt.length === at.length && tt.every((x, k) => near(at[k], x) || lev(idStem(at[k]), idStem(x), 1) <= 1)) return 2;
+    if (tt.length === at.length && tt.every((x, k) => near(at[k], x) || stemNear(at[k], x))) return 2;
   }
   if (at.length === 1 && a.length >= 4) {
     for (const t of alts) {
       const tt = t.split(' ');
-      if (tt.length >= 3 && !FN.has(tt[0]) && (near(a, tt[0]) || lev(idStem(a), idStem(tt[0]), 1) <= 1)) return 2;
+      if (tt.length >= 3 && !FN.has(tt[0]) && (near(a, tt[0]) || stemNear(a, tt[0]))) return 2;
     }
   }
   return 0;
 }
+// Accept "x, y", "x atau y" and a leading "secara/sangat/yang" on the learner's side as well.
+function gradeId(ans, e) {
+  const whole = normT(ans);
+  if (!whole) return 0;
+  let best = 0;
+  const parts = [whole, ...String(ans).split(/[;,/]| atau | dan /i).map(normT)];
+  for (const p of parts) {
+    if (!p) continue;
+    for (const v of new Set([p, p.replace(LEAD, '')])) {
+      const g = gradeIdOne(v, e);
+      if (g === 1) return 1;
+      if (g > best) best = g;
+    }
+  }
+  return best;
+}
 const normEn = (s) => normT(s).replace(/^(to|a|an|the) /, '');
 const enStem = (w) => w.replace(/ies$/, 'y').replace(/(ing|ed|es|s|ly)$/, '');
-let sameArti = null;
 function others(e) {
-  if (!sameArti) {
-    sameArti = new Map();
-    for (const x of W) for (const t of idAlts(x.a)) { if (!sameArti.has(t)) sameArti.set(t, new Set()); sameArti.get(t).add(x.w); }
-  }
   const out = new Set();
-  for (const t of idAlts(e.a)) for (const w of sameArti.get(t) || []) if (w !== e.w) out.add(w);
+  for (const t of idAlts(e.a)) for (const w of altOwners().get(t) || []) if (w !== e.w) out.add(w);
   return [...out];
+}
+let heads = null; // English headword or form -> words that own it
+function headOwners() {
+  if (!heads) {
+    heads = new Map();
+    for (const x of W) for (const h of [x.w, ...(x.f || [])]) { const k = normEn(h); if (!heads.has(k)) heads.set(k, new Set()); heads.get(k).add(x.w); }
+  }
+  return heads;
 }
 function gradeEn(ans, e) {
   const a = normEn(ans);
   if (!a) return [0];
-  const heads = [e.w, ...(e.f || [])].map(normEn);
-  if (heads.includes(a)) return [1];
-  for (const h of heads) {
+  const hs = [e.w, ...(e.f || [])].map(normEn);
+  if (hs.includes(a)) return [1];
+  const syn = String(e.s || '').split(',').map(normEn).filter((x) => x && x.length > 1);
+  if (syn.includes(a) || others(e).map(normEn).includes(a)) return [3, a];
+  const own = headOwners().get(a);
+  if (own && !own.has(e.w)) return [0]; // affect for effect, principle for principal
+  for (const h of hs) {
     if (near(a, h)) return [2];
     const sa = enStem(a), sh = enStem(h);
-    if (sa.length >= 3 && a[0] === h[0] && lev(sa, sh, 1) <= 1) return [2];
+    if (sa.length >= 4 && a[0] === h[0] && lev(sa, sh, 1) <= 1) return [2];
   }
-  const alt = [...String(e.s || '').split(',').map(normEn), ...others(e).map(normEn)].filter((x) => x && x.length > 1);
-  for (const x of alt) if (a === x || (x.length > 5 && lev(a, x, 1) <= 1)) return [3, x];
+  for (const x of syn) if (x.length > 5 && lev(a, x, 1) <= 1) return [3, x];
   return [0];
 }
 
@@ -318,71 +368,105 @@ function pickDir(w, mode) {
   if (r && r.i === 1 && r.e !== 1) return 'e';
   return Math.random() < 0.5 ? 'e' : 'i';
 }
-function newSession(key, words, mode, label, back) {
+function newSession(key, words, mode) {
   let items = [];
   for (const w of words) {
-    if (mode === 'b') { items.push([w, 'e'], [w, 'i']); } else items.push([w, pickDir(w, mode)]);
+    if (mode === 'b') items.push([w, 'e'], [w, 'i']); else items.push([w, pickDir(w, mode)]);
   }
   shuffle(items);
   if (mode === 'b') for (let k = 1; k < items.length; k++) if (items[k][0] === items[k - 1][0]) { const j = (k + 2) % items.length; [items[k], items[j]] = [items[j], items[k]]; }
-  S.s[key] = { items, pos: 0, res: [], mode, label, back, t: Date.now() };
+  S.s[key] = { items, res: [], mode, t: Date.now(), started: true };
   save();
 }
 function session(key) {
   const s = S.s[key];
   if (!s || !Array.isArray(s.items)) return null;
-  s.items = s.items.filter((it) => Array.isArray(it) && BY.has(it[0]) && (it[1] === 'e' || it[1] === 'i'));
-  if (!Array.isArray(s.res)) s.res = [];
-  s.res = s.res.slice(0, s.items.length);
-  s.pos = Math.min(s.res.length, s.items.length);
+  const res = Array.isArray(s.res) ? s.res : [];
+  // Drop items whose word left the data together with their answers, so answers stay aligned with questions.
+  const keep = s.items.map((it, k) => [it, res[k]]).filter(([it]) => Array.isArray(it) && BY.has(it[0]) && (it[1] === 'e' || it[1] === 'i'));
+  s.items = keep.map((x) => x[0]);
+  const r = [];
+  for (const [, x] of keep) { if (!Array.isArray(x)) break; r.push(x); }
+  s.res = r;
+  s.pos = r.length;
   return s;
 }
-const live = () => curTg && S.s[curTg.key];
+const going = (s) => !!s && s.started && s.pos < s.items.length;
+const tally = (s) => {
+  const ok = s.res.filter((r) => r && r[0]).length;
+  return s.orig ? { ok: s.orig.ok + ok, n: s.orig.n } : { ok, n: s.items.length };
+};
 
 // ---------- Tampilan ----------
 const route = () => {
-  const h = location.hash.slice(1);
-  const m = h.match(/^(p|u|r|m)=([0-9A-Za-z]+)$/);
+  const m = location.hash.slice(1).match(/^(p|u|r|m)=([0-9A-Za-z]+)$/);
   return m ? { k: m[1], v: m[2] } : { k: '' };
 };
 let phase = null; // 'ask' | 'shown'
+let shownAt = 0;
 let curTg = null;
+let curView = '';
+let homeY = 0;
+let quizOn = false;
+const live = () => curTg && S.s[curTg.key];
+const warn = () => storeOk ? '' : '<p class="warn" role="alert">Progres tidak dapat disimpan di peramban ini. Uji tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
+const meter = (n, t, label) => `<span class="meter" role="img" aria-label="${esc(label || `${n} dari ${t}`)}"><i style="width:${t ? Math.round(100 * n / t) : 0}%"></i></span>`;
+const mockOf = (p) => K.mocks[p.mock];
 
-function cover(extra) {
-  return `<header class="cover"><div class="cover-in"><div class="links"><a class="back" href="index.html">Latihan TOEFL</a><a class="back" href="kosakata.html">Daftar kosakata</a></div><h1>Paket Kosakata</h1>${extra || ''}</div></header>`;
+function nextPack() {
+  let best = null;
+  for (const p of PACKS) { const s = session(p.id); if (going(s) && (!best || (s.t || 0) > (best.s.t || 0))) best = { p, s }; }
+  if (best) return best;
+  const p = PACKS.find((x) => !isReady(x));
+  return p ? { p } : null;
 }
-const warn = () => storeOk ? '' : '<p class="warn">Progres tidak dapat disimpan di peramban ini. Uji tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
-const bar = (n, t) => `<div class="track" role="img" aria-label="${n} dari ${t}"><span style="width:${t ? Math.round(100 * n / t) : 0}%"></span></div>`;
-
-function viewHome(scrollTo) {
-  const total = W.length, got = W.filter((e) => isM(e.w)).length;
-  let html = cover() + `<main class="wrap">${warn()}<p class="sum">Dikuasai <b>${got}</b> dari ${total} kata</p>${bar(got, total)}`;
+function viewHome(target) {
+  curView = 'home';
+  const got = W.filter((e) => isM(e.w)).length;
+  let html = `<main class="wrap">${warn()}<div class="ph"><h1>Paket hafalan</h1><div class="total"><p><b>${fmt(got)}</b> dari ${fmt(W.length)} kata dikuasai</p>${meter(got, W.length)}</div></div>`;
+  const nx = nextPack();
+  if (nx) {
+    const p = nx.p, mk = mockOf(p), s = nx.s;
+    html += s
+      ? `<section class="next ic"><h2>Lanjutkan Paket ${esc(p.id)}</h2><p>${esc(mk.title)}. Soal ${s.pos} dari ${s.items.length} sudah dijawab.</p><div class="acts"><a class="btn pri" href="#u=${esc(p.id)}">Lanjutkan uji</a><a class="btn" href="#p=${esc(p.id)}">Lihat daftar kata</a></div></section>`
+      : `<section class="next ic"><h2>Berikutnya: Paket ${esc(p.id)}</h2><p>${esc(mk.title)}, ${p.words.length} kata, ${mCount(p.words)} sudah dikuasai.</p><div class="acts"><a class="btn pri" href="#p=${esc(p.id)}">Hafalkan</a><a class="btn" href="#u=${esc(p.id)}">Uji paket</a></div></section>`;
+  } else html += '<section class="next ic"><h2>Semua paket sudah dikuasai</h2><p>Ulangi uji kesiapan sebelum mengerjakan setiap mock test.</p></section>';
   K.mocks.forEach((mk, mi) => {
-    const n = mi + 1, mg = mCount(mk.words), pk = PACKS.filter((p) => p.mock === mi);
-    const rs = session(`r${n}`);
-    html += `<section class="mock" id="m${n}"><h2>${esc(mk.title)}</h2><p class="ms">Kata di mock ini: <b>${mg}</b> dari ${mk.words.length} dikuasai</p>`;
-    html += `<div class="acts"><a class="btn" href="#r=${n}">${rs && rs.pos < rs.items.length ? `Lanjutkan uji kesiapan (${rs.pos}/${rs.items.length})` : 'Uji kesiapan'}</a><a class="btn" href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></div><ul class="packs">`;
-    for (const p of pk) {
-      const pg = mCount(p.words), ss = session(p.id), last = S.last[p.id];
-      const going = ss && ss.pos < ss.items.length;
-      const pass = pg / p.words.length >= 0.9;
-      html += `<li><div><h3>Paket ${esc(p.id)} <span>${p.words.length} kata</span></h3>${bar(pg, p.words.length)}<p class="pm">${pass ? '<span class="pass">Siap</span> · ' : ''}Dikuasai ${pg}/${p.words.length}${last ? ` · nilai terakhir ${last.ok}/${last.n}` : ''}</p></div><div class="acts"><a class="btn" href="#p=${esc(p.id)}">Hafalkan</a><a class="btn pri" href="#u=${esc(p.id)}">${going ? `Lanjutkan (${ss.pos}/${ss.items.length})` : 'Uji'}</a></div></li>`;
+    const n = mi + 1, rs = session(`r${n}`);
+    html += `<section class="mock" id="m${n}"><div><h2>${esc(mk.title)}</h2><p class="mm">${mCount(mk.words)} dari ${mk.words.length} kata</p><div class="ml"><a href="#r=${n}">${going(rs) ? `Lanjutkan uji kesiapan (${rs.pos}/${rs.items.length})` : 'Uji kesiapan'}</a><a href="index.html#${esc(mk.id)}">Kerjakan mock test</a></div></div><ul class="tiles">`;
+    for (const p of PACKS.filter((x) => x.mock === mi)) {
+      const g = mCount(p.words), s = session(p.id), last = S.last[p.id];
+      const st = going(s) ? `<span class="ts go">Uji ${s.pos}/${s.items.length}</span>`
+        : isReady(p) ? '<span class="ts"><span class="hl">Siap</span></span>'
+        : `<span class="ts">${g} dikuasai${last ? `, nilai ${cnt(last.ok)}/${cnt(last.n)}` : ''}</span>`;
+      html += `<li><a class="tile" href="#p=${esc(p.id)}"><span class="tt"><b>${esc(p.id)}</b><span class="tn">${p.words.length} kata</span></span>${meter(g, p.words.length, `${g} dari ${p.words.length} kata dikuasai`)}${st}</a></li>`;
     }
     html += '</ul></section>';
   });
   html += `<details class="backup"><summary>Cadangan progres</summary><div class="acts"><button class="btn" data-act="export" type="button">Unduh cadangan</button><button class="btn" data-act="import" type="button">Pulihkan dari berkas</button><button class="btn" data-act="wipe" type="button">Hapus semua progres</button></div></details></main>`;
   app.innerHTML = html;
-  if (scrollTo) { const el = document.getElementById(scrollTo); if (el) el.scrollIntoView(); } else window.scrollTo(0, 0);
+  const el = target && document.getElementById(target);
+  if (el) el.scrollIntoView(); else window.scrollTo(0, homeY);
 }
 
 function wordRow(e) {
+  const wd = isM(e.w) ? `<mark class="hl wd">${esc(e.w)}</mark><span class="sr">, dikuasai</span>` : `<span class="wd">${esc(e.w)}</span>`;
   const ex = e.c ? `<p class="cx" hidden>${e.c}${e.r ? `<span class="src">${esc(e.r)}</span>` : ''}</p>` : '';
-  return `<li><button class="hw" type="button" aria-expanded="false"><span class="wd">${esc(e.w)}</span><span class="pos">${esc(e.p)}</span>${isM(e.w) ? '<span class="mk">dikuasai</span>' : ''}</button><span class="ar">${esc(e.a)}</span><span class="sy">${esc(e.s)}</span>${ex}</li>`;
+  return `<li><button class="hw" type="button" aria-expanded="false" lang="en">${wd}<span class="pos">${esc(e.p)}</span></button><div class="df"><span class="ar">${esc(e.a)}</span>${e.s ? `<span class="sy" lang="en">${esc(e.s)}</span>` : ''}</div>${ex}</li>`;
+}
+function testButtons(p) {
+  const s = session(p.id);
+  return going(s)
+    ? `<a class="btn pri" href="#u=${esc(p.id)}">Lanjutkan uji (${s.pos}/${s.items.length})</a><button class="tx" type="button" data-act="restart" data-key="${esc(p.id)}">Mulai ulang</button>`
+    : `<a class="btn pri" href="#u=${esc(p.id)}">Uji paket ini</a>`;
 }
 function viewLearn(p) {
-  const mk = K.mocks[p.mock];
-  const ws = p.words.map((i) => W[i]);
-  app.innerHTML = `<main class="wrap"><div class="top"><a class="btn sm" href="#m=${p.mock + 1}">Semua paket</a></div><div class="top"><h1>Paket ${esc(p.id)}</h1><a class="btn pri" href="#u=${esc(p.id)}">Uji paket ini</a><p class="meta">${esc(mk.title)} · ${ws.length} kata · dikuasai ${mCount(p.words)}</p></div><div class="tools"><label class="chk"><input type="checkbox" id="quiz">Sembunyikan arti</label></div><ul class="wl">${ws.map(wordRow).join('')}</ul><div class="acts"><a class="btn pri" href="#u=${esc(p.id)}">Uji paket ini</a></div></main>`;
+  curView = 'learn';
+  const mk = mockOf(p), g = mCount(p.words);
+  app.innerHTML = `<main class="wrap"><a class="back" href="#m=${p.mock + 1}">Semua paket</a><div class="ph"><div><h1>Paket ${esc(p.id)}</h1><p class="sub">${esc(mk.title)}, ${p.words.length} kata, <mark class="hl">${g} dikuasai</mark></p></div><div class="acts">${testButtons(p)}</div></div>
+  <div class="tools"><label class="chk"><input type="checkbox" id="quiz"${quizOn ? ' checked' : ''}>Sembunyikan arti</label></div>
+  <ul class="wl">${p.words.map((i) => wordRow(W[i])).join('')}</ul><div class="acts">${testButtons(p)}</div></main>`;
+  document.body.classList.toggle('quiz', quizOn);
   window.scrollTo(0, 0);
 }
 
@@ -400,52 +484,44 @@ function testTarget(r) {
 }
 
 function viewSetup(tg) {
-  const s = session(tg.key);
-  const going = s && s.pos < s.items.length;
-  const doneN = tg.words.filter(isM).length;
-  const n = tg.words.length;
-  app.innerHTML = `<main class="wrap"><div class="top"><a class="btn sm" href="${tg.back}">Kembali</a></div><div class="top"><h1>${esc(tg.label)}</h1><p class="meta">${n} kata${tg.ready ? ` dari ${esc(K.mocks[tg.mock].title)}, kata yang belum dikuasai didahulukan` : ''}</p></div>${warn()}
-  ${going ? `<div class="acts" style="margin:12px 0 6px"><a class="btn pri" href="#${tg.ready ? 'r' : 'u'}=${esc(tg.ready ? tg.mock + 1 : tg.key)}" data-act="resume">Lanjutkan (${s.pos}/${s.items.length})</a></div>` : ''}
+  curView = 'setup';
+  const doneN = tg.words.filter(isM).length, n = tg.words.length;
+  app.innerHTML = `<main class="wrap narrow"><a class="back" href="${tg.back}">Kembali</a>${warn()}<div class="ph"><div><h1>${esc(tg.label)}</h1><p class="sub">${n} kata${tg.ready ? ', yang belum dikuasai didahulukan' : ''}</p></div></div>
   <form id="setup"><fieldset><legend>Arah soal</legend><div class="opts">
-  <label><input type="radio" name="dir" value="a" checked>Acak, utamakan arah yang belum dikuasai</label>
+  <label><input type="radio" name="dir" value="a" checked>Acak</label>
   <label><input type="radio" name="dir" value="e">Inggris ke Indonesia</label>
   <label><input type="radio" name="dir" value="i">Indonesia ke Inggris</label>
-  <label><input type="radio" name="dir" value="b">Keduanya (setiap kata muncul dua kali)</label></div></fieldset>
-  ${doneN && !tg.ready ? `<label class="chk"><input type="checkbox" name="skip" checked>Lewati ${doneN} kata yang sudah dikuasai</label>` : ''}
-  <div class="acts" style="margin-top:14px"><button class="btn ${going ? '' : 'pri'}" type="submit">${going ? 'Mulai ulang' : 'Mulai uji'}</button></div></form></main>`;
+  <label><input type="radio" name="dir" value="b">Dua arah, setiap kata dua kali</label></div></fieldset>
+  ${doneN && !tg.ready && doneN < n ? `<p><label class="chk"><input type="checkbox" name="skip" checked>Lewati ${doneN} kata yang sudah dikuasai</label></p>` : ''}
+  <div class="acts"><button class="btn pri" type="submit">Mulai uji</button></div></form></main>`;
   window.scrollTo(0, 0);
   const f = document.getElementById('setup');
-  const res = f.querySelector('[data-act=resume]');
-  if (res) res.addEventListener('click', (e) => { e.preventDefault(); S.s[tg.key].started = true; save(); render(); });
   f.addEventListener('submit', (e) => {
     e.preventDefault();
-    const mode = f.dir.value;
     const skip = f.skip && f.skip.checked;
     let ws = tg.words.filter((w) => !(skip && isM(w)));
     if (!ws.length) ws = tg.words;
-    newSession(tg.key, ws, mode, tg.label, tg.back);
-    S.s[tg.key].started = true;
-    save();
+    newSession(tg.key, ws, f.dir.value);
     render();
   });
 }
 
 function prompt(e, d) {
   return d === 'e'
-    ? `<p class="qd">Tulis artinya dalam bahasa Indonesia</p><p class="qw" lang="en">${esc(e.w)}<span class="pos">${esc(e.p)}</span></p>`
-    : `<p class="qd">Tulis kata bahasa Inggrisnya</p><p class="qw id">${esc(e.a)}<span class="pos">${esc(e.p)}</span></p>`;
+    ? `<p class="dir">Tulis artinya dalam bahasa Indonesia</p><p class="qw" lang="en" id="qw">${esc(e.w)}<span class="pos">${esc(e.p)}</span></p>`
+    : `<p class="dir">Tulis kata bahasa Inggrisnya</p><p class="qw id" id="qw">${esc(e.a)}<span class="pos">${esc(e.p)}</span></p>`;
 }
 function viewQuestion(tg, s) {
+  curView = 'question';
   const [w, d] = s.items[s.pos];
   const e = BY.get(w);
   phase = 'ask';
-  app.innerHTML = `<main class="wrap"><div class="qz"><div class="qbar"><a class="btn sm" href="${tg.back}" data-act="leave">Keluar</a><b>${esc(tg.label)}</b><span class="cnt">${s.pos + 1}/${s.items.length}</span></div>${bar(s.pos, s.items.length)}
-  ${prompt(e, d)}
-  <form class="af" id="af" autocomplete="off"><label class="sr" for="ans">Jawaban</label><input id="ans" name="ans" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" lang="${d === 'e' ? 'id' : 'en'}"><button class="btn pri" id="go" type="submit">Periksa</button></form>
-  <div class="qa" id="qa"><button class="btn sm" type="button" data-act="hint">Petunjuk</button><button class="btn sm" type="button" data-act="idk">Tidak tahu</button></div><p class="hint" id="hint" hidden></p>
-  <div class="fb" id="fb" hidden aria-live="polite"></div></div></main>`;
-  const inp = document.getElementById('ans');
-  inp.focus({ preventScroll: true });
+  app.innerHTML = `<main class="wrap"><div class="qz">${warn()}<div class="qtop"><a class="tx" href="${tg.back}">Keluar</a><span class="ql">${esc(tg.label)}</span><span class="cnt" aria-label="Soal ${s.pos + 1} dari ${s.items.length}">${s.pos + 1} / ${s.items.length}</span></div>${meter(s.pos, s.items.length)}
+  <section class="card ic" aria-labelledby="qw"><div class="head">${prompt(e, d)}</div><div class="body">
+  <form class="af" id="af" autocomplete="off"><label class="sr" for="ans">${d === 'e' ? 'Arti dalam bahasa Indonesia' : 'Kata bahasa Inggris'}</label><input id="ans" name="ans" type="text" aria-describedby="qw" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" lang="${d === 'e' ? 'id' : 'en'}" placeholder="Ketik jawaban"><button class="btn pri" id="go" type="submit">Periksa</button></form>
+  <div class="qa" id="qa"><button class="tx" type="button" data-act="hint">Petunjuk</button><button class="tx" type="button" data-act="idk">Tidak tahu</button></div>
+  <p class="hint" id="hint" role="status"></p><div class="fb" id="fb" role="status" aria-live="polite"></div></div></section></div></main>`;
+  document.getElementById('ans').focus({ preventScroll: true });
 }
 function keyText(e, d) {
   return d === 'e' ? `<p class="key id">${esc(e.a)}</p>` : `<p class="key" lang="en">${esc(e.w)}</p>`;
@@ -454,12 +530,14 @@ function answer(tg, s, given, idk) {
   if (phase !== 'ask') return;
   const [w, d] = s.items[s.pos];
   const e = BY.get(w);
-  let code, syn;
+  let code;
   if (idk) code = -1;
   else if (d === 'e') code = gradeId(given, e);
-  else [code, syn] = gradeEn(given, e);
+  else [code] = gradeEn(given, e);
   phase = 'shown';
+  shownAt = Date.now();
   s.res[s.pos] = [code > 0 ? 1 : 0, String(given || '').slice(0, 80), code];
+  s.t = Date.now();
   const r = rec(w);
   r[d] = code > 0 ? 1 : 0;
   if (code > 0) r.c++; else r.x++;
@@ -468,20 +546,19 @@ function answer(tg, s, given, idk) {
   inp.readOnly = true;
   document.getElementById('go').textContent = 'Lanjut';
   document.getElementById('qa').hidden = true;
-  const fb = document.getElementById('fb');
+  document.getElementById('hint').textContent = '';
   const verdict = code === 1 ? '<p class="verdict ok">Benar</p>'
-    : code === 2 ? '<p class="verdict ok">Benar, dengan sedikit salah ketik atau bentuk kata berbeda</p>'
-    : code === 3 ? `<p class="verdict ok">Benar sebagai sinonim. Kata yang dicari:</p>`
+    : code === 2 ? '<p class="verdict ok">Benar, dengan sedikit salah ketik atau bentuk kata lain</p>'
+    : code === 3 ? '<p class="verdict ok">Benar sebagai sinonim. Kata yang dicari:</p>'
     : code === -1 ? '<p class="verdict no">Jawabannya:</p>'
     : '<p class="verdict no">Belum tepat. Jawabannya:</p>';
   const yours = code === 0 ? `<p class="yours">Jawaban Anda: <s>${esc(given)}</s></p>` : '';
   const showKey = code !== 1 || d === 'i';
-  const extra = d === 'e' ? (e.s ? `<p class="mut">Sinonim: ${esc(e.s)}</p>` : '') : `<p class="mut">${esc(e.p)} · ${esc(e.a)}${e.s ? ` · sinonim: ${esc(e.s)}` : ''}</p>`;
-  const ex = e.c ? `<p class="ex">${e.c}${e.r ? `<span class="src">${esc(e.r)}</span>` : ''}</p>` : '';
-  fb.innerHTML = `${verdict}${showKey ? keyText(e, d) : ''}${yours}${extra}${ex}${code === 0 ? '<div class="acts"><button class="btn sm" type="button" data-act="override">Jawaban saya benar</button></div>' : ''}`;
-  fb.hidden = false;
+  const extra = d === 'e' ? (e.s ? `<p class="mut" lang="en">Sinonim: ${esc(e.s)}</p>` : '') : `<p class="mut">${esc(e.a)}${e.s ? `. Sinonim: <span lang="en">${esc(e.s)}</span>` : ''}</p>`;
+  const ex = e.c ? `<p class="ex" lang="en">${e.c}${e.r ? `<span class="src" lang="id">${esc(e.r)}</span>` : ''}</p>` : '';
+  document.getElementById('fb').innerHTML = `${verdict}${showKey ? keyText(e, d) : ''}${yours}${extra}${ex}${code === 0 ? '<div class="acts"><button class="tx" type="button" data-act="override">Jawaban saya benar</button></div>' : ''}`;
   inp.focus({ preventScroll: true });
-  fb.scrollIntoView({ block: 'nearest' });
+  document.getElementById('fb').scrollIntoView({ block: 'nearest' });
 }
 function override(s) {
   const [w, d] = s.items[s.pos];
@@ -492,40 +569,48 @@ function override(s) {
   r[d] = 1; r.x = Math.max(0, r.x - 1); r.c++;
   save();
   const fb = document.getElementById('fb');
-  fb.querySelector('.verdict').className = 'verdict ok';
-  fb.querySelector('.verdict').textContent = 'Ditandai benar. Jawabannya:';
+  const v = fb.querySelector('.verdict');
+  v.className = 'verdict ok';
+  v.textContent = 'Ditandai benar. Jawabannya:';
   const o = fb.querySelector('[data-act=override]');
   if (o) o.closest('.acts').remove();
   const y = fb.querySelector('.yours');
-  if (y) y.innerHTML = `Jawaban Anda: ${esc(res[1])}`;
+  if (y) y.textContent = `Jawaban Anda: ${res[1]}`;
+  document.getElementById('ans').focus({ preventScroll: true });
 }
 function viewResult(tg, s) {
-  const n = s.items.length, ok = s.res.filter((r) => r && r[0]).length;
+  curView = 'result';
+  const { ok, n } = tally(s);
   S.last[tg.key] = { ok, n, t: Date.now() };
   save();
   const wrong = s.items.map((it, k) => [it, s.res[k]]).filter(([, r]) => !r || !r[0]);
-  const list = wrong.map(([[w, d], r]) => { const e = BY.get(w); return `<li><b lang="en">${esc(e.w)}</b> <span class="pos">${esc(e.p)}</span> · ${esc(e.a)}${r && r[1] ? `<span class="yours">${d === 'e' ? 'Inggris ke Indonesia' : 'Indonesia ke Inggris'}, jawaban Anda: <s>${esc(r[1])}</s></span>` : `<span class="yours">${d === 'e' ? 'Inggris ke Indonesia' : 'Indonesia ke Inggris'}, tidak dijawab</span>`}</li>`; }).join('');
+  const dirName = (d) => d === 'e' ? 'Inggris ke Indonesia' : 'Indonesia ke Inggris';
+  const list = wrong.map(([[w, d], r]) => {
+    const e = BY.get(w);
+    return `<li><span><span class="wd" lang="en">${esc(e.w)}</span> <span class="pos">${esc(e.p)}</span></span><div class="df"><span class="ar">${esc(e.a)}</span><span class="yours">${dirName(d)}, ${r && r[1] ? `jawaban Anda: <s>${esc(r[1])}</s>` : 'tidak dijawab'}</span></div></li>`;
+  }).join('');
   const mk = K.mocks[tg.mock];
   let ready = '';
   if (tg.pack) {
-    const pg = mCount(tg.pack.words);
-    if (pg / tg.pack.words.length >= 0.9) {
-      const rest = PACKS.filter((p) => p.mock === tg.mock && p.id !== tg.pack.id && mCount(p.words) / p.words.length < 0.9);
+    if (isReady(tg.pack)) {
+      const rest = PACKS.filter((p) => p.mock === tg.mock && p.id !== tg.pack.id && !isReady(p));
       ready = rest.length
-        ? `<p class="ready">Paket ${esc(tg.pack.id)} sudah dikuasai. Lanjutkan ke Paket ${esc(rest[0].id)} sebelum mengerjakan ${esc(mk.title)}.</p>`
-        : `<p class="ready">Semua paket untuk ${esc(mk.title)} sudah dikuasai. <a href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></p>`;
+        ? `<p class="ready"><mark class="hl">Paket ${esc(tg.pack.id)} sudah dikuasai.</mark> Lanjutkan ke <a href="#p=${esc(rest[0].id)}">Paket ${esc(rest[0].id)}</a> sebelum mengerjakan ${esc(mk.title)}.</p>`
+        : `<p class="ready"><mark class="hl">Semua paket untuk ${esc(mk.title)} sudah dikuasai.</mark> <a href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></p>`;
     }
-  } else if (tg.ready && ok / n >= 0.9) ready = `<p class="ready">Kosakata siap. <a href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></p>`;
-  app.innerHTML = `<main class="wrap"><div class="top"><a class="btn sm" href="${tg.back}">Kembali</a></div><div class="top"><h1>${esc(tg.label)}</h1></div>
-  <p class="score">${ok}<small> / ${n}</small></p>${bar(ok, n)}${ready}
-  <div class="acts" style="margin:16px 0">${wrong.length ? `<button class="btn pri" type="button" data-act="retry">Ulangi yang salah (${wrong.length})</button>` : ''}<button class="btn" type="button" data-act="again">Uji lagi</button><a class="btn" href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></div>
-  ${wrong.length ? `<h2 style="font:700 20px var(--sans);margin:24px 0 0">Yang perlu diulang</h2><ul class="res-l">${list}</ul>` : ''}</main>`;
+  } else if (tg.ready && ok / n >= 0.9) ready = `<p class="ready"><mark class="hl">Kosakata siap.</mark> <a href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a></p>`;
+  app.innerHTML = `<main class="wrap narrow"><a class="back" href="${tg.back}">Kembali</a>${warn()}<div class="ph"><h1>Hasil ${esc(tg.label)}</h1></div>
+  <p class="score"><span class="ring">${ok}</span><span>dari ${n} benar</span></p>${ready}
+  <div class="acts">${wrong.length ? `<button class="btn pri" type="button" data-act="retry">Ulangi yang salah (${wrong.length})</button>` : ''}<button class="btn${wrong.length ? '' : ' pri'}" type="button" data-act="again">Uji lagi</button>${ready.includes('index.html') ? '' : `<a class="tx" href="index.html#${esc(mk.id)}">Kerjakan ${esc(mk.title)}</a>`}</div>
+  ${wrong.length ? `<h2 class="sec">Yang perlu diulang</h2><ul class="rl">${list}</ul>` : ''}</main>`;
   window.scrollTo(0, 0);
 }
 
 function render() {
+  if (curView === 'home') homeY = window.scrollY;
   const r = route();
   phase = null;
+  document.body.classList.remove('quiz');
   if (r.k === 'p' && PBY.has(r.v)) return viewLearn(PBY.get(r.v));
   if (r.k === 'u' || r.k === 'r') {
     const tg = testTarget(r);
@@ -547,22 +632,25 @@ app.addEventListener('submit', (e) => {
   const s = live();
   if (!s) return;
   if (phase === 'ask') {
-    const v = document.getElementById('ans').value;
-    if (!v.trim()) {
-      const inp = document.getElementById('ans');
-      inp.placeholder = 'Ketik jawaban atau pilih Tidak tahu';
-      inp.focus();
-      return;
-    }
-    answer(curTg, s, v, false);
+    const inp = document.getElementById('ans');
+    if (!inp.value.trim()) { inp.placeholder = 'Ketik jawaban atau pilih Tidak tahu'; inp.focus(); return; }
+    answer(curTg, s, inp.value, false);
   } else if (phase === 'shown') {
+    if (Date.now() - shownAt < 350) return; // a double Enter or double tap must not skip the answer key
     s.pos++;
     save();
     render();
   }
 });
+function ask(text, okLabel, onOk) {
+  const dlg = document.getElementById('dlg');
+  document.getElementById('dlgT').textContent = text;
+  const ok = document.getElementById('dlgOk');
+  ok.textContent = okLabel;
+  ok.onclick = () => { dlg.close(); onOk(); };
+  if (dlg.showModal) dlg.showModal(); else if (confirm(text)) onOk();
+}
 app.addEventListener('click', (e) => {
-  const b = e.target.closest('[data-act]');
   const hw = e.target.closest('.hw');
   if (hw) {
     const li = hw.closest('li'), open = !li.classList.contains('open');
@@ -572,27 +660,29 @@ app.addEventListener('click', (e) => {
     if (cx) cx.hidden = !open;
     return;
   }
+  const b = e.target.closest('[data-act]');
   if (!b) return;
   const act = b.dataset.act;
   const s = live();
-  if (act === 'leave' && s) { s.started = false; save(); return; }
   if (act === 'idk' && s) answer(curTg, s, '', true);
   else if (act === 'override' && s) override(s);
   else if (act === 'hint' && s && phase === 'ask') {
     const [w, d] = s.items[s.pos];
-    const e = BY.get(w);
-    const target = d === 'e' ? idAlts(e.a)[0] || e.a : e.w;
-    const h = document.getElementById('hint');
-    h.textContent = target.split(' ').map((t) => t[0] + ' _'.repeat(Math.max(0, t.length - 1))).join('   ');
-    h.hidden = false;
+    const en = BY.get(w);
+    const target = d === 'e' ? idAlts(en.a)[0] || en.a : en.w;
+    document.getElementById('hint').textContent = target.split(' ').map((t) => t[0] + ' _'.repeat(Math.max(0, t.length - 1))).join('   ');
     document.getElementById('ans').focus();
   } else if (act === 'retry' && s) {
     const items = s.items.filter((it, k) => !s.res[k] || !s.res[k][0]);
-    S.s[curTg.key] = { items: shuffle(items), pos: 0, res: [], mode: s.mode, label: s.label, back: s.back, t: Date.now(), started: true };
+    const t = tally(s);
+    S.s[curTg.key] = { items: shuffle(items), res: [], mode: s.mode, t: Date.now(), started: true, orig: { ok: t.ok, n: t.n } };
     save(); render();
-  } else if (act === 'again') {
+  } else if (act === 'again' && curTg) {
     delete S.s[curTg.key];
     save(); render();
+  } else if (act === 'restart') {
+    delete S.s[b.dataset.key];
+    save(); location.hash = `u=${b.dataset.key}`;
   } else if (act === 'export') {
     const blob = new Blob([JSON.stringify(S)], { type: 'application/json' });
     const a = document.createElement('a');
@@ -601,27 +691,20 @@ app.addEventListener('click', (e) => {
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   } else if (act === 'import') document.getElementById('imp').click();
-  else if (act === 'wipe') {
-    const dlg = document.getElementById('dlg');
-    document.getElementById('dlgT').textContent = 'Hapus semua progres paket kosakata? Tindakan ini tidak dapat dibatalkan.';
-    if (dlg.showModal) dlg.showModal();
-    else if (confirm(document.getElementById('dlgT').textContent)) { S = { v: 1, w: {}, s: {}, last: {} }; save(); render(); }
-  }
+  else if (act === 'wipe') ask('Hapus semua progres paket kosakata? Tindakan ini tidak dapat dibatalkan.', 'Hapus', () => { S = fresh(); save(); render(); });
 });
 document.getElementById('dlgNo').addEventListener('click', () => document.getElementById('dlg').close());
-document.getElementById('dlgOk').addEventListener('click', () => { document.getElementById('dlg').close(); S = { v: 1, w: {}, s: {}, last: {} }; save(); render(); });
 document.getElementById('imp').addEventListener('change', (e) => {
   const f = e.target.files && e.target.files[0];
   e.target.value = '';
   if (!f) return;
   f.text().then((t) => {
-    const x = JSON.parse(t);
-    if (!valid(x)) throw new Error('format');
-    S = { v: 1, w: x.w, s: x.s && typeof x.s === 'object' ? x.s : {}, last: x.last && typeof x.last === 'object' ? x.last : {} };
-    save(); render();
+    const x = clean(JSON.parse(t));
+    if (!x) throw new Error('format');
+    ask(`Ganti progres sekarang dengan isi berkas ini (${Object.keys(x.w).length} kata tercatat)?`, 'Pulihkan', () => { S = x; save(); render(); });
   }).catch(() => alert('Berkas cadangan tidak dapat dibaca.'));
 });
-app.addEventListener('change', (e) => { if (e.target.id === 'quiz') document.body.classList.toggle('quiz', e.target.checked); });
+app.addEventListener('change', (e) => { if (e.target.id === 'quiz') { quizOn = e.target.checked; document.body.classList.toggle('quiz', quizOn); } });
 addEventListener('hashchange', render);
 addEventListener('storage', (e) => { if (e.key === KEY && phase !== 'ask' && phase !== 'shown') { load(); render(); } });
 

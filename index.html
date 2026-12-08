@@ -243,7 +243,7 @@ function homeView() {
   try { kv = JSON.parse(localStorage.getItem('toefl-hafalan-ringkas') || '{}') || {}; } catch {}
   const tests = T.tests.map((t, i) => {
     const k = Array.isArray(kv[t.id]) ? kv[t.id] : null;
-    return `<section class="test" id="${esc(t.id)}"><h2>${esc(t.title)}</h2><p class="kv"><a href="hafalan.html#m=${i + 1}">Paket kosakata ${esc(t.title)}</a>${k ? ` · ${k[0]} dari ${k[1]} kata dikuasai` : ''}</p>${t.sections.map((s) => secRow(SEC[s.id])).join('')}</section>`;
+    return `<section class="test" id="${esc(t.id)}"><h2>${esc(t.title)}</h2><p class="kv"><a href="hafalan.html#m=${i + 1}">Paket kosakata ${esc(t.title)}</a>${Array.isArray(k) ? ` · ${Number(k[0]) || 0} dari ${Number(k[1]) || 0} kata dikuasai` : ''}</p>${t.sections.map((s) => secRow(SEC[s.id])).join('')}</section>`;
   }).join('');
   const warn = storeOk ? '' : '<p class="warn">Riwayat tidak dapat disimpan di peramban ini. Latihan tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
   return `<header class="cover"><div class="band wrap"><h1 tabindex="-1">Latihan TOEFL</h1><div class="acts"><a class="btn" href="materi.html#kisi-kisi">Kisi-kisi</a><a class="btn" href="materi.html">Materi</a><a class="btn" href="kosakata.html">Kosakata</a><a class="btn" href="hafalan.html">Uji kosakata</a></div></div></header><main class="band wrap">${warn}${tests}</main>`;
@@ -760,7 +760,8 @@ const start = (data) => {
   }
   if (store.active && !store.runs[store.active]) store.active = null;
   if (store.last && !SEC[store.last.sec]) store.last = null;
-  const hashId = decodeURIComponent(location.hash.slice(1));
+  let hashId = '';
+  try { hashId = decodeURIComponent(location.hash.slice(1)); } catch {}
   const toTest = hashId && T.tests.some((t) => t.id === hashId);
   if (activeRun() && !toTest) view = { name: 'run' };
   render();

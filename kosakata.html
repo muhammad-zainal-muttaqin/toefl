@@ -3,172 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kosakata TOEFL ITP</title>
+<title>Daftar Kosakata TOEFL ITP</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Schibsted+Grotesk:wght@400..800&display=swap">
 <style>
-/* Same voice, palette and type as materi.html; word lists are dense rows for memorising, with a self-test mode
-   that masks meanings until the word is tapped. Mastery badges come from the hafalan.html test results. */
-:root{color-scheme:light dark;--bg:light-dark(#f5f2ed,#1e1d1b);--card:light-dark(#fffcf0,#262522);--ink:light-dark(#1c1b19,#edeae4);--mut:light-dark(#5e5a53,#a8a39a);--acc:light-dark(#3b5b7d,#9cb8d8);--acc2:light-dark(#2c4664,#b9cde4);--on:light-dark(#fff,#16181b);--tint:light-dark(#e9e4da,#302e2a);--ok:light-dark(#2d6b4f,#8cc7a6);--okt:light-dark(#e3eee6,#1f3027);--no:light-dark(#9c4a33,#e3a48e);--not:light-dark(#f5e6df,#3a2620);--line:light-dark(#e2dcd0,#36342f);--edge:light-dark(#c4bcae,#4d4a44);--sans:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Literata',Georgia,'Times New Roman',serif}
+/* Study-desk vocabulary kit: index cards for drilling, learner's-dictionary entries for reading,
+   yellow highlighter marks a mastered word, red pen marks corrections. Schibsted Grotesk for interface and headwords,
+   Newsreader for Indonesian meanings and example sentences (dictionary examples set in italic). */
+:root{color-scheme:light dark;
+--desk:light-dark(#e8edf3,#18202b);--card:light-dark(#ffffff,#212b38);--ink:light-dark(#18212d,#e9eef5);
+--mut:light-dark(#566273,#a6b2c2);--line:light-dark(#d3dbe6,#334155);--rule:light-dark(#cbdaee,#2f415a);
+--pen:light-dark(#2b50c8,#a3b6ff);--pen2:light-dark(#1d3a9c,#c9d4ff);--red:light-dark(#c7323f,#ff8f94);
+--ok:light-dark(#1a7a4f,#74d6a6);--hl:#ffe14d;--hlt:#1f1b00;--on:light-dark(#ffffff,#0f1626);
+--sans:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Newsreader',Georgia,'Times New Roman',serif}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--serif);overflow-x:clip}
-h1,h2,h3,h4{font-family:var(--sans);text-wrap:balance;line-height:1.2}
-a{color:var(--acc2);text-decoration-thickness:1px;text-underline-offset:3px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;background:var(--desk);color:var(--ink);font:17px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3{text-wrap:balance;line-height:1.15;margin:0}
+a{color:var(--pen);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
-button,input{font:inherit;color:inherit}
-button,summary,a[href],label[for]{cursor:pointer}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+button,summary,a[href],label{cursor:pointer}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px/1.2 var(--sans);white-space:nowrap;text-decoration:none}
-.btn:hover{background:var(--tint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px/1.2 var(--sans);text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--pen)}
 .btn:active{transform:translateY(1px)}
-.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
-.btn.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.btn.pri{background:var(--pen);border-color:var(--pen);color:var(--on)}
+.btn.pri:hover{background:var(--pen2);border-color:var(--pen2)}
+.tx{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--pen);font:600 15px var(--sans);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.tx:hover{text-decoration-thickness:2px}
+.bar{position:sticky;top:0;z-index:10;background:var(--desk);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:10px max(4vw,16px)}
+.brand{margin-right:auto;font:800 19px/1 var(--sans);letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;gap:2px 16px}
+.nav a{display:inline-flex;align-items:center;min-height:40px;font:600 15px var(--sans);color:var(--mut);text-decoration:none}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -3px var(--hl)}
+mark.hl,.hl{background:var(--hl);color:var(--hlt);border-radius:2px;padding:0 .15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.pos{font:italic 400 15px var(--serif);color:var(--mut)}
+.mut{color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.btn:active{transform:none}}
+@media(max-width:760px){.bar{position:static}}
 
-.cover{background:var(--tint)}
-.cover-in{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,40px) max(5vw,16px) clamp(24px,4vw,40px)}
-.cover .back{display:inline-flex;align-items:center;min-height:44px;font:600 15px var(--sans)}
-.cover h1{margin:6px 0 0;font:700 clamp(36px,6vw,54px)/1.05 var(--sans);font-stretch:88%;letter-spacing:-.015em;color:var(--acc2)}
-
-.layout{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
-.toc-m{margin:20px 0 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-.toc-m summary{min-height:48px;padding:12px 16px;font:700 16px var(--sans)}
-.toc-m ol{margin:0;padding:0 16px 12px}
-.toc{display:none}
-.toc ol,.toc-m ol{list-style:none}
-.toc a,.toc-m a{display:flex;align-items:center;min-height:40px;padding:4px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font:500 15px/1.3 var(--sans)}
-.toc a:hover,.toc-m a:hover{background:var(--tint)}
-.toc a[aria-current=true]{background:var(--tint);color:var(--acc2);font-weight:700}
-
-article{max-width:44rem}
-section.ch{padding-top:40px;scroll-margin-top:8px}
-section.ch>h2{margin:0 0 18px;padding-top:22px;border-top:1.5px solid var(--edge);font:700 clamp(26px,3.4vw,32px)/1.15 var(--sans);font-stretch:92%}
-section.ch:first-child>h2{border-top:0;padding-top:0}
-h3{margin:34px 0 10px;font-size:21px;font-weight:700}
-h4{margin:26px 0 8px;font-size:17px;font-weight:700;color:var(--acc2)}
-article p{margin:0 0 14px;max-width:66ch}
-article ul,article ol.num{margin:0 0 16px;padding-left:1.3em;max-width:66ch}
-article li{margin-bottom:6px}
-article li::marker{color:var(--acc)}
-dl.terms{margin:0 0 16px;max-width:66ch}
-dl.terms dt{font:700 16px/1.4 var(--sans);margin-top:12px}
-dl.terms dd{margin:2px 0 0}
+/* Kosakata: learner's-dictionary page. Headwords bold sans, meanings in serif, examples in serif italic,
+   mastered headwords carry the same yellow highlighter as the test page. */
+.wrap{max-width:980px;margin:0 auto;padding:28px max(4vw,16px) 64px}
+.ph{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;margin-bottom:18px}
+.ph h1{font:800 clamp(32px,5vw,48px)/1.05 var(--sans);letter-spacing:-.025em}
+.ph p{margin:0;font:500 16px var(--sans);color:var(--mut)}
+.ph p b{color:var(--ink)}
+.tools{position:sticky;top:61px;z-index:5;margin:0 -2px;padding:8px 2px 0;background:var(--desk);border-bottom:1px solid var(--line)}
+.tools .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.srch{flex:1 1 240px;display:flex}
+.srch input{width:100%;min-height:46px;padding:6px 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);font:500 17px var(--sans)}
+.srch input:focus{outline:none;border-color:var(--pen);box-shadow:0 0 0 1px var(--pen)}
+.chk{display:inline-flex;align-items:center;gap:10px;min-height:44px;font:600 15px var(--sans);white-space:nowrap}
+.chk input{width:20px;height:20px;margin:0;accent-color:var(--pen)}
+.secnav{display:flex;gap:0 20px;margin-top:4px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.secnav a{flex:none;display:inline-flex;align-items:center;min-height:42px;font:600 15px var(--sans);color:var(--mut);text-decoration:none}
+.secnav a:hover{color:var(--ink)}
+.secnav a[aria-current=true]{color:var(--ink);box-shadow:inset 0 -3px var(--hl)}
+.ch{padding-top:40px;scroll-margin-top:130px}
+.ch>h2{padding-top:14px;border-top:2px solid var(--ink);font:800 clamp(24px,3.2vw,30px)/1.15 var(--sans);letter-spacing:-.02em}
+.ch h3{margin:30px 0 8px;font:700 20px/1.25 var(--sans);letter-spacing:-.01em;scroll-margin-top:130px}
+.ct{font:500 16px var(--sans);letter-spacing:0;color:var(--mut)}
 .en{font-style:italic}
-code{font:600 .88em var(--sans);background:var(--tint);padding:1px 6px;border-radius:4px}
-.box{margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:66ch}
-.box p:last-child,.box ul:last-child{margin-bottom:0}
-.box h4{margin-top:0}
-
-.tbl{overflow-x:auto;margin:12px 0 22px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-table{width:100%;border-collapse:collapse;font:15px/1.4 var(--sans);font-variant-numeric:tabular-nums}
-caption{text-align:left;padding:12px 14px 4px;font:700 16px var(--sans)}
-th,td{padding:9px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
-thead th{border-top:0;color:var(--mut);font-weight:600;font-size:14px}
-tbody th{font-weight:600}
-td.r,th.r{text-align:right}
-tfoot td,tfoot th{font-weight:700;border-top:1.5px solid var(--edge)}
-
-
-/* Kosakata */
-.tools{position:sticky;top:0;z-index:5;padding:12px 0 10px;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
-.tools .srch{flex:1 1 200px;display:flex}
-.tools input[type=search]{width:100%;min-height:44px;padding:6px 12px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card);font:500 16px var(--sans)}
-.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:500 15px var(--sans);cursor:pointer;white-space:nowrap}
-.chk input{width:20px;height:20px;accent-color:var(--acc);margin:0}
-.empty{font:500 15px var(--sans);color:var(--mut)}
-.wl{list-style:none;margin:8px 0 26px;padding:0;border-top:1px solid var(--line)}
-.wl>li{display:grid;grid-template-columns:minmax(150px,13rem) minmax(0,1fr) minmax(0,1fr);gap:2px 18px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 48px}
-.hw{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;min-height:32px;padding:0;border:0;background:none;text-align:left;font:700 17px/1.35 var(--sans);color:var(--ink)}
-.hw:hover .wd{text-decoration:underline;text-underline-offset:3px}
-.pos{font:500 13px var(--sans);color:var(--mut)}
-.dg,.mk{font:600 11px/1.6 var(--sans);border:1px solid currentColor;border-radius:4px;padding:0 4px}
-.dg{color:var(--acc)}
-.mk{color:var(--ok)}
-.ar{font-size:16px;line-height:1.5}
-.sy{font:15px/1.5 var(--sans);color:var(--mut)}
-.sy i{font-style:normal;color:var(--ink);font-weight:600}
-.cx{grid-column:1/-1;margin:4px 0 2px;padding:8px 12px;border-radius:6px;background:var(--card);font-size:16px;line-height:1.6}
-.cx .src{display:block;margin-top:2px;font:600 12px var(--sans);color:var(--mut)}
-.cx .ds{display:block;margin-top:2px;font:14px/1.5 var(--sans);color:var(--mut)}
-.quiz .wl>li:not(.open) .ar,.quiz .wl>li:not(.open) .sy{color:transparent;background:var(--tint);border-radius:4px;user-select:none}
+th.en,td.en,dt.en{font-style:normal}
+.empty{padding:14px 0;font:500 15px var(--sans);color:var(--mut)}
+.wl{list-style:none;margin:10px 0 0;padding:0}
+.wl>li{display:grid;grid-template-columns:minmax(150px,15rem) minmax(0,1fr);gap:0 24px;padding:12px 0;border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 64px}
+.hw{display:inline-flex;flex-wrap:wrap;align-items:baseline;align-self:start;gap:0 8px;min-height:32px;padding:0;border:0;background:none;text-align:left;font:700 19px/1.35 var(--sans);color:var(--ink)}
+.hw:hover .wd{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.dg{font:italic 500 14px var(--serif);color:var(--red)}
+.df{display:flex;flex-direction:column;gap:2px}
+.ar{font:400 18px/1.45 var(--serif)}
+.sy{font:400 15px/1.5 var(--sans);color:var(--mut)}
+.sy i{font-style:normal;font-weight:700;color:var(--ink)}
+.cx{grid-column:1/-1;margin:8px 0 2px;padding:10px 14px;border-left:3px solid var(--pen);background:var(--card);font:italic 400 17px/1.6 var(--serif)}
+.cx b{font-style:normal;font-weight:600}
+.cx .src{display:block;margin-top:4px;font:normal 500 13px var(--sans);color:var(--mut)}
+.cx .ds{display:block;margin-top:4px;font:normal 400 15px/1.5 var(--sans);color:var(--mut)}
+.quiz .wl>li:not(.open) .df>*{color:transparent;background:var(--line);border-radius:3px;user-select:none}
 .quiz .wl>li:not(.open) .sy i{color:transparent}
-.tchips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px;padding:0;list-style:none}
-.tchips a{display:inline-flex;align-items:center;min-height:36px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font:500 14px var(--sans)}
-.tchips a:hover{background:var(--tint)}
-.tchips span{margin-left:6px;color:var(--mut);font-variant-numeric:tabular-nums}
-h2 .ct,h3 .ct{font:500 15px var(--sans);color:var(--mut)}
-.basis-d{margin:18px 0 8px;border-top:1px solid var(--line)}
-.basis-d summary{display:flex;align-items:center;min-height:48px;font:700 16px var(--sans);color:var(--acc2)}
-.basis-d ul{font-size:16px}
-.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 20px;margin:10px 0 18px}
-.vgrid div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;padding:7px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
-.vgrid dt{font:700 16px var(--sans)}
-.vgrid dd{margin:0;color:var(--mut)}
-.vgrid .n{margin-left:auto;font:600 12px var(--sans);color:var(--mut)}
-.en{font-style:italic}
+.tchips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.tchips a{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 12px;border:1.5px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);text-decoration:none;font:600 14px var(--sans)}
+.tchips a:hover{border-color:var(--pen)}
+.tchips span{font-weight:500;color:var(--mut)}
+.tbl{margin:8px 0 0;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font:400 16px/1.45 var(--sans)}
+thead th{padding:8px 14px 8px 0;border-bottom:2px solid var(--ink);text-align:left;font:700 14px var(--sans);color:var(--mut)}
+tbody th,tbody td{padding:10px 14px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+tbody th{font:700 17px/1.4 var(--sans)}
 td .s{display:block;margin-top:2px;font-size:14px;color:var(--mut)}
-.tools+section.ch{padding-top:24px}
-.tools+section.ch>h2{border-top:0;padding-top:0}
+.r{text-align:right!important;white-space:nowrap}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:0 24px;margin:8px 0 0}
+.vgrid div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.vgrid dt{font:700 17px var(--sans)}
+.vgrid dd{margin:0;font:400 16px/1.45 var(--serif);color:var(--ink)}
+.vgrid dd s{color:var(--red)}
+.vgrid .n{margin-left:auto;font:500 13px var(--sans);color:var(--mut)}
+.basis{margin:36px 0 0;border-top:1px solid var(--line)}
+.basis summary{display:inline-flex;align-items:center;min-height:46px;font:600 15px var(--sans);color:var(--mut)}
+.basis summary:hover{color:var(--ink)}
+.basis ul{margin:4px 0 0;padding-left:20px;font:400 16px/1.6 var(--serif);max-width:68ch}
+.foot{max-width:980px;margin:0 auto;padding:20px max(4vw,16px) 40px;border-top:1px solid var(--line);font:500 14px var(--sans);color:var(--mut)}
 @media(max-width:760px){
-.wl>li{grid-template-columns:minmax(0,1fr);padding:10px 0}
-}
-@media(max-width:620px){body{font-size:17px}
+.tools{top:0}
+.wl>li{grid-template-columns:minmax(0,1fr);gap:2px 0}
 .tbl table,.tbl tbody,.tbl tr,.tbl th,.tbl td{display:block}
 .tbl thead{display:none}
-.tbl tr{padding:10px 14px;border-top:1px solid var(--line)}
-.tbl tbody tr:first-child{border-top:0}
-.tbl th,.tbl td{padding:0;border:0;text-align:left}
+.tbl tr{padding:10px 0;border-bottom:1px solid var(--line)}
+.tbl tbody th,.tbl tbody td{padding:0;border:0;text-align:left!important}
 .tbl td+td,.tbl th+td{margin-top:2px}
 .tbl td[data-label]::before{content:attr(data-label) ": ";font-weight:600;color:var(--mut)}
 .wf td:first-child{font-weight:700}
-}
-
-footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font:14px/1.5 var(--sans);color:var(--mut)}
-footer p{max-width:1180px;margin:0 auto}
-
-@media(min-width:1000px){
-.layout{grid-template-columns:240px minmax(0,1fr)}
-.toc-m{display:none}
-.toc{display:block;position:sticky;top:0;align-self:start;max-height:100dvh;overflow:auto;padding:36px 0 24px}
-.toc ol{margin:0;padding:0}
 }
 </style>
 </head>
 <body>
 
-<header class="cover">
-  <div class="cover-in">
-    <a class="back" href="index.html">Latihan TOEFL</a>
-    <h1>Kosakata TOEFL ITP</h1>
+<header class="bar"><div class="bar-in"><a class="brand" href="hafalan.html">Kosakata TOEFL</a><nav class="nav" aria-label="Halaman"><a href="index.html">Latihan</a><a href="kosakata.html" aria-current="page">Daftar kata</a><a href="hafalan.html">Uji paket</a></nav></div></header>
+<main class="wrap" id="doc">
+<div class="ph"><h1>Daftar kosakata</h1><p><b>2.566</b> kata dari 16 paket latihan</p></div>
+
+<div class="tools">
+  <div class="row" role="search">
+    <label class="srch"><span class="sr">Cari kata atau arti</span><input type="search" id="q" placeholder="Cari kata atau arti" autocomplete="off"></label>
+    <label class="chk"><input type="checkbox" id="quiz">Sembunyikan arti</label>
   </div>
-</header>
-
-<div class="layout">
-  <nav class="toc" aria-label="Daftar isi">
-    <ol id="tocList"></ol>
-  </nav>
-  <main>
-    <details class="toc-m">
-      <summary>Daftar isi</summary>
-      <ol id="tocListM"></ol>
-    </details>
-    <article id="doc">
-
-<div class="tools" role="search">
-  <label class="srch"><span class="sr">Cari kata atau arti</span><input type="search" id="q" placeholder="Cari kata atau arti" autocomplete="off"></label>
-  <label class="chk"><input type="checkbox" id="quiz">Sembunyikan arti</label>
-  <a class="btn" href="hafalan.html">Uji per paket</a>
+  <nav class="secnav" aria-label="Bagian" id="secnav"></nav>
 </div>
 
-<section class="ch" id="diuji">
-<h2>Kata yang pernah diuji</h2>
+<section class="ch" id="diuji" data-nav="Pernah diuji">
+<h2>Kata yang pernah diuji <span class="ct">143</span></h2>
 <ul class="wl" id="L-tested"></ul>
 </section>
 
-<section class="ch" id="pertanyaan">
+<section class="ch" id="pertanyaan" data-nav="Kata kunci soal">
 <h2>Kata kunci pada soal Reading</h2>
 <h3>Kata dalam pertanyaan</h3>
 <div class="tbl"><table class=""><thead><tr><th scope="col">Kata</th><th scope="col">Arti dan jenis soal</th><th scope="col" class="r">Soal</th></tr></thead><tbody><tr><th scope="row" class="en">according to the passage / paragraph</th><td>menurut bacaan / paragraf<span class="s">Detail: jawabannya tertulis jelas di bacaan, biasanya dengan kata yang berbeda.</span></td><td data-label="Jumlah soal" class="r">126</td></tr><tr><th scope="row" class="en">closest in meaning to</th><td>paling dekat maknanya dengan<span class="s">Vocabulary: pilih sinonim yang cocok dengan kalimat di bacaan, bukan arti kamus yang paling umum.</span></td><td data-label="Jumlah soal" class="r">120</td></tr><tr><th scope="row" class="en">mention / mentioned</th><td>menyebutkan / disebutkan<span class="s">Detail, atau fungsi retoris jika diawali &quot;Why does the author mention&quot;.</span></td><td data-label="Jumlah soal" class="r">104</td></tr><tr><th scope="row" class="en">infer / inferred</th><td>menyimpulkan / dapat disimpulkan<span class="s">Inference: jawabannya tidak tertulis langsung, tetapi pasti benar berdasarkan bacaan.</span></td><td data-label="Jumlah soal" class="r">100</td></tr><tr><th scope="row" class="en">why does the author</th><td>mengapa penulis<span class="s">Fungsi retoris: tujuan penulis menyebut suatu contoh atau fakta.</span></td><td data-label="Jumlah soal" class="r">74</td></tr><tr><th scope="row" class="en">refers to</th><td>merujuk pada<span class="s">Reference: cari nomina sebelum kata ganti yang cocok jumlah dan maknanya.</span></td><td data-label="Jumlah soal" class="r">65</td></tr><tr><th scope="row" class="en">EXCEPT / NOT</th><td>kecuali / tidak<span class="s">NOT/EXCEPT: tiga pilihan disebut di bacaan; jawabannya pilihan yang tidak disebut atau salah.</span></td><td data-label="Jumlah soal" class="r">64</td></tr><tr><th scope="row" class="en">mainly / primarily</th><td>terutama<span class="s">Main idea atau tujuan utama paragraf; pilihan yang terlalu sempit atau terlalu luas salah.</span></td><td data-label="Jumlah soal" class="r">57</td></tr><tr><th scope="row" class="en">describe / described</th><td>menggambarkan / digambarkan<span class="s">Detail atau organisasi bacaan.</span></td><td data-label="Jumlah soal" class="r">53</td></tr><tr><th scope="row" class="en">most likely</th><td>paling mungkin<span class="s">Inference: pilih yang paling didukung bacaan, bukan yang sekadar masuk akal.</span></td><td data-label="Jumlah soal" class="r">35</td></tr><tr><th scope="row" class="en">discuss / discussed</th><td>membahas / dibahas<span class="s">Topik bacaan atau isi paragraf sebelum dan sesudahnya.</span></td><td data-label="Jumlah soal" class="r">31</td></tr><tr><th scope="row" class="en">organization / organized</th><td>susunan / disusun<span class="s">Organisasi: urutan kronologis, sebab-akibat, perbandingan, atau masalah-solusi.</span></td><td data-label="Jumlah soal" class="r">21</td></tr><tr><th scope="row" class="en">main idea / main topic</th><td>gagasan / topik utama<span class="s">Main idea: pilihan harus mencakup seluruh bacaan.</span></td><td data-label="Jumlah soal" class="r">18</td></tr><tr><th scope="row" class="en">restates / essential information</th><td>menyatakan kembali / informasi pokok<span class="s">Parafrase kalimat: makna harus sama, termasuk hubungan sebab, syarat, dan pertentangan.</span></td><td data-label="Jumlah soal" class="r">18</td></tr><tr><th scope="row" class="en">best describes</th><td>paling tepat menggambarkan<span class="s">Main idea, organisasi, atau sikap penulis.</span></td><td data-label="Jumlah soal" class="r">17</td></tr><tr><th scope="row" class="en">purpose</th><td>tujuan<span class="s">Tujuan bacaan, paragraf, atau satu kalimat.</span></td><td data-label="Jumlah soal" class="r">16</td></tr><tr><th scope="row" class="en">statement</th><td>pernyataan<span class="s">Pilih pernyataan yang benar atau yang akan disetujui penulis.</span></td><td data-label="Jumlah soal" class="r">12</td></tr><tr><th scope="row" class="en">attitude / tone</th><td>sikap / nada<span class="s">Sikap penulis: perhatikan adjektiva dan adverbia penilaian di bacaan.</span></td><td data-label="Jumlah soal" class="r">10</td></tr><tr><th scope="row" class="en">suggest / imply</th><td>menyiratkan<span class="s">Inference: makna tersirat dari kalimat tertentu.</span></td><td data-label="Jumlah soal" class="r">10</td></tr><tr><th scope="row" class="en">title</th><td>judul<span class="s">Main idea dalam bentuk judul.</span></td><td data-label="Jumlah soal" class="r">9</td></tr><tr><th scope="row" class="en">support</th><td>mendukung<span class="s">Bukti mana yang menguatkan suatu klaim.</span></td><td data-label="Jumlah soal" class="r">7</td></tr><tr><th scope="row" class="en">agree</th><td>setuju<span class="s">Inference tentang pendapat penulis.</span></td><td data-label="Jumlah soal" class="r">5</td></tr><tr><th scope="row" class="en">preceding / following paragraph</th><td>paragraf sebelumnya / sesudahnya<span class="s">Lihat kalimat pertama atau terakhir bacaan.</span></td><td data-label="Jumlah soal" class="r">4</td></tr></tbody></table></div>
@@ -178,18 +152,18 @@ footer p{max-width:1180px;margin:0 auto}
 <div class="tbl"><table class=""><thead><tr><th scope="col">Kata</th><th scope="col">Arti</th><th scope="col">Nada</th><th scope="col" class="r">Muncul</th></tr></thead><tbody><tr><th scope="row" class="en">indifferent</th><td>acuh tak acuh</td><td data-label="Nada">netral-negatif</td><td data-label="Muncul" class="r">4</td></tr><tr><th scope="row" class="en">dismissive</th><td>meremehkan, menolak</td><td data-label="Nada">negatif</td><td data-label="Muncul" class="r">5</td></tr><tr><th scope="row" class="en">hostile</th><td>bermusuhan</td><td data-label="Nada">negatif</td><td data-label="Muncul" class="r">4</td></tr><tr><th scope="row" class="en">opposed</th><td>menentang</td><td data-label="Nada">negatif</td><td data-label="Muncul" class="r">7</td></tr><tr><th scope="row" class="en">mocking</th><td>mengejek</td><td data-label="Nada">negatif</td><td data-label="Muncul" class="r">2</td></tr><tr><th scope="row" class="en">distrustful</th><td>tidak percaya</td><td data-label="Nada">negatif</td><td data-label="Muncul" class="r">1</td></tr><tr><th scope="row" class="en">condemnation</th><td>kecaman</td><td data-label="Nada">negatif</td><td data-label="Muncul" class="r">1</td></tr><tr><th scope="row" class="en">critical</th><td>kritis, mengecam</td><td data-label="Nada">negatif</td><td data-label="Muncul" class="r">2</td></tr><tr><th scope="row" class="en">skeptical</th><td>ragu, skeptis</td><td data-label="Nada">netral-negatif</td><td data-label="Muncul" class="r">1</td></tr><tr><th scope="row" class="en">cautious</th><td>berhati-hati</td><td data-label="Nada">netral</td><td data-label="Muncul" class="r">3</td></tr><tr><th scope="row" class="en">balanced</th><td>berimbang</td><td data-label="Nada">netral</td><td data-label="Muncul" class="r">4</td></tr><tr><th scope="row" class="en">objective</th><td>objektif</td><td data-label="Nada">netral</td><td data-label="Muncul" class="r">1</td></tr><tr><th scope="row" class="en">qualified</th><td>bersyarat, terbatas</td><td data-label="Nada">netral</td><td data-label="Muncul" class="r">1</td></tr><tr><th scope="row" class="en">interested</th><td>tertarik</td><td data-label="Nada">netral-positif</td><td data-label="Muncul" class="r">2</td></tr><tr><th scope="row" class="en">appreciative</th><td>menghargai</td><td data-label="Nada">positif</td><td data-label="Muncul" class="r">2</td></tr><tr><th scope="row" class="en">optimistic</th><td>optimis</td><td data-label="Nada">positif</td><td data-label="Muncul" class="r">1</td></tr><tr><th scope="row" class="en">supportive</th><td>mendukung</td><td data-label="Nada">positif</td><td data-label="Muncul" class="r">2</td></tr><tr><th scope="row" class="en">admiring</th><td>mengagumi</td><td data-label="Nada">positif</td><td data-label="Muncul" class="r">1</td></tr><tr><th scope="row" class="en">enthusiastic</th><td>antusias</td><td data-label="Nada">positif</td><td data-label="Muncul" class="r">3</td></tr><tr><th scope="row" class="en">confident</th><td>yakin</td><td data-label="Nada">positif</td><td data-label="Muncul" class="r">4</td></tr><tr><th scope="row" class="en">uncritical</th><td>tanpa sikap kritis</td><td data-label="Nada">positif berlebihan</td><td data-label="Muncul" class="r">3</td></tr><tr><th scope="row" class="en">without reservation</th><td>tanpa keraguan</td><td data-label="Nada">positif berlebihan</td><td data-label="Muncul" class="r">1</td></tr></tbody></table></div>
 </section>
 
-<section class="ch" id="akademik">
-<h2>Kosakata akademik umum <span class="ct" id="c-umum">(1074)</span></h2>
+<section class="ch" id="akademik" data-nav="Akademik umum">
+<h2>Kosakata akademik umum <span class="ct">1.074</span></h2>
 <ul class="wl" id="L-0"></ul>
 </section>
 
-<section class="ch" id="topik">
-<h2>Istilah per topik bacaan <span class="ct">(1492)</span></h2>
+<section class="ch" id="topik" data-nav="Per topik">
+<h2>Istilah per topik bacaan <span class="ct">1.492</span></h2>
 <ul class="tchips"><li><a href="#t1">Biologi<span>301</span></a></li><li><a href="#t2">Ekologi dan lingkungan<span>102</span></a></li><li><a href="#t3">Geologi dan geografi<span>199</span></a></li><li><a href="#t4">Astronomi dan fisika<span>112</span></a></li><li><a href="#t5">Kimia dan bahan<span>97</span></a></li><li><a href="#t6">Tubuh dan kesehatan<span>50</span></a></li><li><a href="#t7">Sejarah dan masyarakat<span>169</span></a></li><li><a href="#t8">Ekonomi dan teknologi<span>178</span></a></li><li><a href="#t9">Seni dan sastra<span>110</span></a></li><li><a href="#t10">Musik<span>30</span></a></li><li><a href="#t11">Arsitektur<span>48</span></a></li><li><a href="#t12">Antropologi dan arkeologi<span>26</span></a></li><li><a href="#t13">Psikologi dan bahasa<span>70</span></a></li></ul>
 <div id="topics"></div>
 </section>
 
-<section class="ch" id="structure">
+<section class="ch" id="structure" data-nav="Structure">
 <h2>Kosakata Structure and Written Expression</h2>
 <h3>Kata penghubung</h3>
 <div class="tbl"><table class=""><thead><tr><th scope="col">Kata</th><th scope="col">Arti</th><th scope="col">Diikuti oleh</th></tr></thead><tbody><tr><th scope="row" class="en">because</th><td>karena<span class="s">Because of diikuti frasa nomina.</span></td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">although</th><td>meskipun<span class="s">Despite dan in spite of diikuti frasa nomina atau gerund.</span></td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">even though / though</th><td>meskipun</td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">despite / in spite of</th><td>meskipun, walaupun ada<span class="s">Tidak boleh diikuti klausa lengkap.</span></td><td data-label="Diikuti oleh">frasa nomina atau gerund</td></tr><tr><th scope="row" class="en">because of / due to</th><td>karena, akibat</td><td data-label="Diikuti oleh">frasa nomina</td></tr><tr><th scope="row" class="en">since</th><td>sejak; karena</td><td data-label="Diikuti oleh">klausa atau frasa waktu</td></tr><tr><th scope="row" class="en">while</th><td>sementara; meskipun</td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">whereas</th><td>sedangkan<span class="s">Menyatakan pertentangan dua fakta.</span></td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">once</th><td>begitu, setelah</td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">until / not until</th><td>sampai / baru setelah<span class="s">Not until di awal kalimat diikuti inversi: Not until 1950 did ...</span></td><td data-label="Diikuti oleh">klausa atau frasa waktu</td></tr><tr><th scope="row" class="en">only after / only when</th><td>baru setelah / hanya ketika<span class="s">Di awal kalimat diikuti inversi.</span></td><td data-label="Diikuti oleh">klausa atau frasa</td></tr><tr><th scope="row" class="en">by the time</th><td>pada saat (sesuatu terjadi)<span class="s">Klausa utama biasanya memakai past perfect atau future perfect.</span></td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">unless</th><td>kecuali jika</td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">so that</th><td>agar, supaya<span class="s">Biasanya diikuti can/could/may/might.</span></td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">in order to</th><td>untuk, agar</td><td data-label="Diikuti oleh">verb bentuk dasar</td></tr><tr><th scope="row" class="en">rather than</th><td>alih-alih, bukannya<span class="s">Kedua sisi harus paralel.</span></td><td data-label="Diikuti oleh">bentuk yang sejajar</td></tr><tr><th scope="row" class="en">whether</th><td>apakah; entah<span class="s">Whether ... or (not).</span></td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">not only ... but also</th><td>tidak hanya ... tetapi juga<span class="s">Not only di awal kalimat diikuti inversi.</span></td><td data-label="Diikuti oleh">bentuk yang sejajar</td></tr><tr><th scope="row" class="en">both ... and</th><td>baik ... maupun<span class="s">Tidak dipasangkan dengan or atau nor.</span></td><td data-label="Diikuti oleh">bentuk yang sejajar</td></tr><tr><th scope="row" class="en">either ... or</th><td>atau ... atau</td><td data-label="Diikuti oleh">bentuk yang sejajar</td></tr><tr><th scope="row" class="en">neither ... nor</th><td>tidak ... maupun<span class="s">Pasangan neither selalu nor, bukan or.</span></td><td data-label="Diikuti oleh">bentuk yang sejajar</td></tr><tr><th scope="row" class="en">as well as</th><td>serta, dan juga</td><td data-label="Diikuti oleh">bentuk yang sejajar</td></tr><tr><th scope="row" class="en">otherwise</th><td>jika tidak, sebaliknya</td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">yet</th><td>namun; belum</td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">consequently / therefore / thus</th><td>oleh karena itu<span class="s">Adverbia penghubung, bukan konjungsi; tidak dapat menggabungkan dua klausa hanya dengan koma.</span></td><td data-label="Diikuti oleh">klausa (setelah titik koma atau titik)</td></tr><tr><th scope="row" class="en">however / nevertheless</th><td>namun, meskipun demikian<span class="s">Adverbia penghubung.</span></td><td data-label="Diikuti oleh">klausa (setelah titik koma atau titik)</td></tr><tr><th scope="row" class="en">moreover / furthermore / in addition</th><td>selain itu<span class="s">In addition to diikuti frasa nomina atau gerund.</span></td><td data-label="Diikuti oleh">klausa</td></tr><tr><th scope="row" class="en">the more ... the more</th><td>makin ... makin<span class="s">Kedua bagian memakai the + bentuk komparatif.</span></td><td data-label="Diikuti oleh">dua klausa perbandingan</td></tr><tr><th scope="row" class="en">never / rarely / seldom / hardly / scarcely</th><td>tidak pernah / jarang / hampir tidak<span class="s">Seldom does it rain ...</span></td><td data-label="Diikuti oleh">inversi jika di awal kalimat</td></tr></tbody></table></div>
@@ -199,37 +173,37 @@ footer p{max-width:1180px;margin:0 auto}
 <div class="tbl"><table class="wf"><thead><tr><th scope="col">Noun</th><th scope="col">Verb</th><th scope="col">Adjective</th><th scope="col">Adverb</th><th scope="col">Arti</th></tr></thead><tbody><tr><td data-label="Noun" class="en">length</td><td data-label="Verb" class="en">lengthen</td><td data-label="Adjective" class="en">long</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">panjang</td></tr><tr><td data-label="Noun" class="en">growth</td><td data-label="Verb" class="en">grow</td><td data-label="Adjective" class="en">growing, grown</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">tumbuh</td></tr><tr><td data-label="Noun" class="en">explanation</td><td data-label="Verb" class="en">explain</td><td data-label="Adjective" class="en">explanatory</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">menjelaskan</td></tr><tr><td data-label="Noun" class="en">difference</td><td data-label="Verb" class="en">differ</td><td data-label="Adjective" class="en">different</td><td data-label="Adverb" class="en">differently</td><td data-label="Arti">berbeda</td></tr><tr><td data-label="Noun" class="en">development</td><td data-label="Verb" class="en">develop</td><td data-label="Adjective" class="en">developed, developing</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">berkembang</td></tr><tr><td data-label="Noun" class="en">production, product</td><td data-label="Verb" class="en">produce</td><td data-label="Adjective" class="en">productive</td><td data-label="Adverb" class="en">productively</td><td data-label="Arti">menghasilkan</td></tr><tr><td data-label="Noun" class="en">–</td><td data-label="Verb" class="en">slow</td><td data-label="Adjective" class="en">slow</td><td data-label="Adverb" class="en">slowly</td><td data-label="Arti">lambat</td></tr><tr><td data-label="Noun" class="en">structure</td><td data-label="Verb" class="en">structure</td><td data-label="Adjective" class="en">structural</td><td data-label="Adverb" class="en">structurally</td><td data-label="Arti">struktur</td></tr><tr><td data-label="Noun" class="en">ability</td><td data-label="Verb" class="en">enable</td><td data-label="Adjective" class="en">able</td><td data-label="Adverb" class="en">ably</td><td data-label="Arti">mampu</td></tr><tr><td data-label="Noun" class="en">height</td><td data-label="Verb" class="en">heighten</td><td data-label="Adjective" class="en">high</td><td data-label="Adverb" class="en">highly</td><td data-label="Arti">tinggi</td></tr><tr><td data-label="Noun" class="en">relation, relative</td><td data-label="Verb" class="en">relate</td><td data-label="Adjective" class="en">relative</td><td data-label="Adverb" class="en">relatively</td><td data-label="Arti">hubungan; relatif</td></tr><tr><td data-label="Noun" class="en">width</td><td data-label="Verb" class="en">widen</td><td data-label="Adjective" class="en">wide</td><td data-label="Adverb" class="en">widely</td><td data-label="Arti">lebar, luas</td></tr><tr><td data-label="Noun" class="en">influence</td><td data-label="Verb" class="en">influence</td><td data-label="Adjective" class="en">influential</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">pengaruh</td></tr><tr><td data-label="Noun" class="en">depth</td><td data-label="Verb" class="en">deepen</td><td data-label="Adjective" class="en">deep</td><td data-label="Adverb" class="en">deeply</td><td data-label="Arti">dalam</td></tr><tr><td data-label="Noun" class="en">exception</td><td data-label="Verb" class="en">except</td><td data-label="Adjective" class="en">exceptional</td><td data-label="Adverb" class="en">exceptionally</td><td data-label="Arti">kecuali; luar biasa</td></tr><tr><td data-label="Noun" class="en">history, historian</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">historical, historic</td><td data-label="Adverb" class="en">historically</td><td data-label="Arti">sejarah</td></tr><tr><td data-label="Noun" class="en">success</td><td data-label="Verb" class="en">succeed</td><td data-label="Adjective" class="en">successful</td><td data-label="Adverb" class="en">successfully</td><td data-label="Arti">berhasil</td></tr><tr><td data-label="Noun" class="en">possibility</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">possible</td><td data-label="Adverb" class="en">possibly</td><td data-label="Arti">mungkin</td></tr><tr><td data-label="Noun" class="en">similarity</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">similar</td><td data-label="Adverb" class="en">similarly</td><td data-label="Arti">mirip</td></tr><tr><td data-label="Noun" class="en">–</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">usual</td><td data-label="Adverb" class="en">usually</td><td data-label="Arti">biasa</td></tr><tr><td data-label="Noun" class="en">–</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">gradual</td><td data-label="Adverb" class="en">gradually</td><td data-label="Arti">bertahap</td></tr><tr><td data-label="Noun" class="en">remark</td><td data-label="Verb" class="en">remark</td><td data-label="Adjective" class="en">remarkable</td><td data-label="Adverb" class="en">remarkably</td><td data-label="Arti">luar biasa</td></tr><tr><td data-label="Noun" class="en">origin, originality</td><td data-label="Verb" class="en">originate</td><td data-label="Adjective" class="en">original</td><td data-label="Adverb" class="en">originally</td><td data-label="Arti">asal; asli</td></tr><tr><td data-label="Noun" class="en">consideration</td><td data-label="Verb" class="en">consider</td><td data-label="Adjective" class="en">considerable</td><td data-label="Adverb" class="en">considerably</td><td data-label="Arti">cukup besar; mempertimbangkan</td></tr><tr><td data-label="Noun" class="en">preservation</td><td data-label="Verb" class="en">preserve</td><td data-label="Adjective" class="en">preserved</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">melestarikan</td></tr><tr><td data-label="Noun" class="en">science, scientist</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">scientific</td><td data-label="Adverb" class="en">scientifically</td><td data-label="Arti">ilmiah</td></tr><tr><td data-label="Noun" class="en">strength</td><td data-label="Verb" class="en">strengthen</td><td data-label="Adjective" class="en">strong</td><td data-label="Adverb" class="en">strongly</td><td data-label="Arti">kuat</td></tr><tr><td data-label="Noun" class="en">accuracy</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">accurate</td><td data-label="Adverb" class="en">accurately</td><td data-label="Arti">akurat</td></tr><tr><td data-label="Noun" class="en">importance</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">important</td><td data-label="Adverb" class="en">importantly</td><td data-label="Arti">penting</td></tr><tr><td data-label="Noun" class="en">repetition</td><td data-label="Verb" class="en">repeat</td><td data-label="Adjective" class="en">repeated</td><td data-label="Adverb" class="en">repeatedly</td><td data-label="Arti">berulang</td></tr><tr><td data-label="Noun" class="en">distinction</td><td data-label="Verb" class="en">distinguish</td><td data-label="Adjective" class="en">distinct, distinctive</td><td data-label="Adverb" class="en">distinctly</td><td data-label="Arti">berbeda, khas</td></tr><tr><td data-label="Noun" class="en">exposure</td><td data-label="Verb" class="en">expose</td><td data-label="Adjective" class="en">exposed</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">terpapar</td></tr><tr><td data-label="Noun" class="en">seriousness</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">serious</td><td data-label="Adverb" class="en">seriously</td><td data-label="Arti">serius</td></tr><tr><td data-label="Noun" class="en">variety, variation</td><td data-label="Verb" class="en">vary</td><td data-label="Adjective" class="en">various, variable</td><td data-label="Adverb" class="en">variously</td><td data-label="Arti">beragam</td></tr><tr><td data-label="Noun" class="en">independence</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">independent (of)</td><td data-label="Adverb" class="en">independently</td><td data-label="Arti">mandiri, bebas</td></tr><tr><td data-label="Noun" class="en">reliability</td><td data-label="Verb" class="en">rely</td><td data-label="Adjective" class="en">reliable</td><td data-label="Adverb" class="en">reliably</td><td data-label="Arti">andal</td></tr><tr><td data-label="Noun" class="en">extreme</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">extreme</td><td data-label="Adverb" class="en">extremely</td><td data-label="Arti">ekstrem, sangat</td></tr><tr><td data-label="Noun" class="en">season</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">seasonal</td><td data-label="Adverb" class="en">seasonally</td><td data-label="Arti">musim</td></tr><tr><td data-label="Noun" class="en">arrival</td><td data-label="Verb" class="en">arrive</td><td data-label="Adjective" class="en">–</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">tiba</td></tr><tr><td data-label="Noun" class="en">popularity</td><td data-label="Verb" class="en">popularize</td><td data-label="Adjective" class="en">popular</td><td data-label="Adverb" class="en">popularly</td><td data-label="Arti">populer</td></tr><tr><td data-label="Noun" class="en">visibility, vision</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">visible</td><td data-label="Adverb" class="en">visibly</td><td data-label="Arti">terlihat</td></tr><tr><td data-label="Noun" class="en">profit, profitability</td><td data-label="Verb" class="en">profit</td><td data-label="Adjective" class="en">profitable</td><td data-label="Adverb" class="en">profitably</td><td data-label="Arti">untung</td></tr><tr><td data-label="Noun" class="en">invention, inventor</td><td data-label="Verb" class="en">invent</td><td data-label="Adjective" class="en">inventive</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">menemukan (alat)</td></tr><tr><td data-label="Noun" class="en">constancy</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">constant</td><td data-label="Adverb" class="en">constantly</td><td data-label="Arti">tetap, terus-menerus</td></tr><tr><td data-label="Noun" class="en">necessity</td><td data-label="Verb" class="en">necessitate</td><td data-label="Adjective" class="en">necessary</td><td data-label="Adverb" class="en">necessarily</td><td data-label="Arti">perlu</td></tr><tr><td data-label="Noun" class="en">attention</td><td data-label="Verb" class="en">attend</td><td data-label="Adjective" class="en">attentive</td><td data-label="Adverb" class="en">attentively</td><td data-label="Arti">perhatian</td></tr><tr><td data-label="Noun" class="en">climate</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">climatic</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">iklim</td></tr><tr><td data-label="Noun" class="en">competition</td><td data-label="Verb" class="en">compete</td><td data-label="Adjective" class="en">competitive</td><td data-label="Adverb" class="en">competitively</td><td data-label="Arti">bersaing</td></tr><tr><td data-label="Noun" class="en">skill</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">skillful, skilled</td><td data-label="Adverb" class="en">skillfully</td><td data-label="Arti">terampil</td></tr><tr><td data-label="Noun" class="en">moisture</td><td data-label="Verb" class="en">moisten</td><td data-label="Adjective" class="en">moist</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">lembap</td></tr><tr><td data-label="Noun" class="en">existence</td><td data-label="Verb" class="en">exist</td><td data-label="Adjective" class="en">existing</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">ada</td></tr><tr><td data-label="Noun" class="en">significance</td><td data-label="Verb" class="en">signify</td><td data-label="Adjective" class="en">significant</td><td data-label="Adverb" class="en">significantly</td><td data-label="Arti">penting, berarti</td></tr><tr><td data-label="Noun" class="en">wealth</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">wealthy</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">kekayaan</td></tr><tr><td data-label="Noun" class="en">emphasis</td><td data-label="Verb" class="en">emphasize</td><td data-label="Adjective" class="en">emphatic</td><td data-label="Adverb" class="en">emphatically</td><td data-label="Arti">menekankan</td></tr><tr><td data-label="Noun" class="en">efficiency</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">efficient</td><td data-label="Adverb" class="en">efficiently</td><td data-label="Arti">efisien</td></tr><tr><td data-label="Noun" class="en">prediction</td><td data-label="Verb" class="en">predict</td><td data-label="Adjective" class="en">predictable</td><td data-label="Adverb" class="en">predictably</td><td data-label="Arti">meramalkan</td></tr><tr><td data-label="Noun" class="en">durability</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">durable</td><td data-label="Adverb" class="en">durably</td><td data-label="Arti">tahan lama</td></tr><tr><td data-label="Noun" class="en">decision</td><td data-label="Verb" class="en">decide</td><td data-label="Adjective" class="en">decisive</td><td data-label="Adverb" class="en">decisively</td><td data-label="Arti">memutuskan</td></tr><tr><td data-label="Noun" class="en">–</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">extraordinary</td><td data-label="Adverb" class="en">extraordinarily</td><td data-label="Arti">luar biasa</td></tr><tr><td data-label="Noun" class="en">destruction</td><td data-label="Verb" class="en">destroy</td><td data-label="Adjective" class="en">destructive</td><td data-label="Adverb" class="en">destructively</td><td data-label="Arti">merusak</td></tr><tr><td data-label="Noun" class="en">abundance</td><td data-label="Verb" class="en">abound</td><td data-label="Adjective" class="en">abundant</td><td data-label="Adverb" class="en">abundantly</td><td data-label="Arti">berlimpah</td></tr><tr><td data-label="Noun" class="en">–</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">temporary</td><td data-label="Adverb" class="en">temporarily</td><td data-label="Arti">sementara</td></tr><tr><td data-label="Noun" class="en">–</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">profound</td><td data-label="Adverb" class="en">profoundly</td><td data-label="Arti">mendalam</td></tr><tr><td data-label="Noun" class="en">comfort</td><td data-label="Verb" class="en">comfort</td><td data-label="Adjective" class="en">comfortable</td><td data-label="Adverb" class="en">comfortably</td><td data-label="Arti">nyaman</td></tr><tr><td data-label="Noun" class="en">generosity</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">generous</td><td data-label="Adverb" class="en">generously</td><td data-label="Arti">murah hati</td></tr><tr><td data-label="Noun" class="en">sufficiency</td><td data-label="Verb" class="en">suffice</td><td data-label="Adjective" class="en">sufficient</td><td data-label="Adverb" class="en">sufficiently</td><td data-label="Arti">cukup</td></tr><tr><td data-label="Noun" class="en">introduction</td><td data-label="Verb" class="en">introduce</td><td data-label="Adjective" class="en">introductory</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">memperkenalkan</td></tr><tr><td data-label="Noun" class="en">loyalty</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">loyal</td><td data-label="Adverb" class="en">loyally</td><td data-label="Arti">setia</td></tr><tr><td data-label="Noun" class="en">elegance</td><td data-label="Verb" class="en">–</td><td data-label="Adjective" class="en">elegant</td><td data-label="Adverb" class="en">elegantly</td><td data-label="Arti">anggun</td></tr><tr><td data-label="Noun" class="en">dedication</td><td data-label="Verb" class="en">dedicate</td><td data-label="Adjective" class="en">dedicated</td><td data-label="Adverb" class="en">–</td><td data-label="Arti">mengabdikan</td></tr></tbody></table></div>
 <h3>Kolokasi preposisi</h3>
 <dl class="vgrid"><div><dt class="en">according to</dt><dd>menurut</dd><span class="n">142×</span></div><div><dt class="en">refer to</dt><dd>merujuk pada</dd><span class="n">69×</span></div><div><dt class="en">depend on</dt><dd>bergantung pada; bukan <s>depended at, depend in</s></dd><span class="n">38×</span></div><div><dt class="en">known as</dt><dd>dikenal sebagai</dd><span class="n">38×</span></div><div><dt class="en">based on</dt><dd>berdasarkan</dd><span class="n">30×</span></div><div><dt class="en">contribute to</dt><dd>berkontribusi pada</dd><span class="n">18×</span></div><div><dt class="en">because of</dt><dd>karena</dd><span class="n">16×</span></div><div><dt class="en">account for</dt><dd>menjelaskan; merupakan (bagian)</dd><span class="n">13×</span></div><div><dt class="en">similar to</dt><dd>mirip dengan; bukan <s>similar with</s></dd><span class="n">12×</span></div><div><dt class="en">differ from</dt><dd>berbeda dari</dd><span class="n">11×</span></div><div><dt class="en">search for</dt><dd>mencari</dd><span class="n">11×</span></div><div><dt class="en">effect on</dt><dd>pengaruh terhadap</dd><span class="n">10×</span></div><div><dt class="en">belong to</dt><dd>milik; termasuk</dd><span class="n">9×</span></div><div><dt class="en">consist of</dt><dd>terdiri atas; bukan <s>consists from</s></dd><span class="n">9×</span></div><div><dt class="en">result from</dt><dd>diakibatkan oleh</dd><span class="n">9×</span></div><div><dt class="en">capable of</dt><dd>mampu; bukan <s>capable to</s></dd><span class="n">8×</span></div><div><dt class="en">exposed to</dt><dd>terpapar</dd><span class="n">8×</span></div><div><dt class="en">feed on</dt><dd>memakan</dd><span class="n">8×</span></div><div><dt class="en">instead of</dt><dd>alih-alih</dd><span class="n">8×</span></div><div><dt class="en">rely on</dt><dd>mengandalkan</dd><span class="n">8×</span></div><div><dt class="en">associated with</dt><dd>berhubungan dengan</dd><span class="n">6×</span></div><div><dt class="en">protect from</dt><dd>melindungi dari</dd><span class="n">6×</span></div><div><dt class="en">recover from</dt><dd>pulih dari</dd><span class="n">6×</span></div><div><dt class="en">respond to</dt><dd>menanggapi</dd><span class="n">6×</span></div><div><dt class="en">responsible for</dt><dd>bertanggung jawab atas; penyebab</dd><span class="n">6×</span></div><div><dt class="en">compared with</dt><dd>dibandingkan dengan</dd><span class="n">5×</span></div><div><dt class="en">covered with</dt><dd>tertutup oleh</dd><span class="n">5×</span></div><div><dt class="en">focus on</dt><dd>berfokus pada</dd><span class="n">5×</span></div><div><dt class="en">in favor of</dt><dd>mendukung</dd><span class="n">5×</span></div><div><dt class="en">known for</dt><dd>terkenal karena</dd><span class="n">5×</span></div><div><dt class="en">benefit from</dt><dd>mendapat manfaat dari</dd><span class="n">4×</span></div><div><dt class="en">composed of</dt><dd>tersusun atas</dd><span class="n">4×</span></div><div><dt class="en">cope with</dt><dd>mengatasi</dd><span class="n">4×</span></div><div><dt class="en">emerge from</dt><dd>muncul dari</dd><span class="n">4×</span></div><div><dt class="en">independent of</dt><dd>tidak bergantung pada; bukan <s>independence from</s></dd><span class="n">4×</span></div><div><dt class="en">interested in</dt><dd>tertarik pada</dd><span class="n">4×</span></div><div><dt class="en">involved in</dt><dd>terlibat dalam</dd><span class="n">4×</span></div><div><dt class="en">lack of</dt><dd>kekurangan</dd><span class="n">4×</span></div><div><dt class="en">resistant to</dt><dd>tahan terhadap</dd><span class="n">4×</span></div><div><dt class="en">sensitive to</dt><dd>peka terhadap</dd><span class="n">4×</span></div><div><dt class="en">access to</dt><dd>akses ke</dd><span class="n">3×</span></div><div><dt class="en">attributed to</dt><dd>dikaitkan dengan, dianggap berasal dari</dd><span class="n">3×</span></div><div><dt class="en">devoted to</dt><dd>diabdikan untuk</dd><span class="n">3×</span></div><div><dt class="en">divided into</dt><dd>dibagi menjadi</dd><span class="n">3×</span></div><div><dt class="en">in contrast to</dt><dd>berbeda dengan</dd><span class="n">3×</span></div><div><dt class="en">in response to</dt><dd>sebagai tanggapan atas</dd><span class="n">3×</span></div><div><dt class="en">influence on</dt><dd>pengaruh terhadap</dd><span class="n">3×</span></div><div><dt class="en">succeed in</dt><dd>berhasil dalam</dd><span class="n">3×</span></div><div><dt class="en">superior to</dt><dd>lebih unggul daripada</dd><span class="n">3×</span></div><div><dt class="en">adapted to</dt><dd>menyesuaikan diri dengan</dd><span class="n">2×</span></div><div><dt class="en">aware of</dt><dd>sadar akan</dd><span class="n">2×</span></div><div><dt class="en">compared to</dt><dd>dibandingkan dengan</dd><span class="n">2×</span></div><div><dt class="en">convert into</dt><dd>mengubah menjadi</dd><span class="n">2×</span></div><div><dt class="en">deal with</dt><dd>menangani</dd><span class="n">2×</span></div><div><dt class="en">different from</dt><dd>berbeda dari</dd><span class="n">2×</span></div><div><dt class="en">filled with</dt><dd>diisi dengan</dd><span class="n">2×</span></div><div><dt class="en">impact on</dt><dd>dampak terhadap</dd><span class="n">2×</span></div><div><dt class="en">regardless of</dt><dd>terlepas dari</dd><span class="n">2×</span></div><div><dt class="en">result in</dt><dd>mengakibatkan</dd><span class="n">2×</span></div><div><dt class="en">rich in</dt><dd>kaya akan</dd><span class="n">2×</span></div><div><dt class="en">take advantage of</dt><dd>memanfaatkan</dd><span class="n">2×</span></div><div><dt class="en">transform into</dt><dd>berubah menjadi</dd><span class="n">2×</span></div><div><dt class="en">apply to</dt><dd>berlaku untuk</dd><span class="n">1×</span></div><div><dt class="en">approach to</dt><dd>pendekatan terhadap</dd><span class="n">1×</span></div><div><dt class="en">consistent with</dt><dd>sesuai dengan; bukan <s>consistent to</s></dd><span class="n">1×</span></div><div><dt class="en">derived from</dt><dd>berasal dari</dd><span class="n">1×</span></div><div><dt class="en">distinguish from</dt><dd>membedakan dari</dd><span class="n">1×</span></div><div><dt class="en">engage in</dt><dd>melakukan, terlibat dalam</dd><span class="n">1×</span></div><div><dt class="en">in addition to</dt><dd>selain</dd><span class="n">1×</span></div><div><dt class="en">in charge of</dt><dd>bertanggung jawab atas</dd><span class="n">1×</span></div><div><dt class="en">insist on</dt><dd>bersikeras</dd><span class="n">1×</span></div><div><dt class="en">prior to</dt><dd>sebelum</dd><span class="n">1×</span></div><div><dt class="en">indifferent to</dt><dd>acuh terhadap; bukan <s>indifferent with</s></dd><span class="n">0×</span></div></dl>
-<details class="basis-d">
+</section>
+
+<details class="basis">
 <summary>Dasar data</summary>
 <ul>
 <li>Semua kata diambil dari 16 paket di situs ini: 800 soal Reading beserta bacaannya dan 640 soal Structure and Written Expression. Kata yang pernah diuji juga mencakup 31 soal kosakata dari dua tes latihan resmi ETS.</li>
 <li>Kosakata akademik dan istilah topik adalah kata yang jarang dipakai dalam bahasa Inggris sehari-hari menurut data frekuensi <span class="en">wordfreq</span>, dan muncul di sedikitnya dua paket atau termasuk istilah khusus bacaan. Daftar diurutkan menurut jumlah paket yang memuat kata itu, dengan kata tingkat A2 di akhir.</li>
-<li>Arti, sinonim, tingkat CEFR, dan topik disusun oleh AI berdasarkan kalimat contoh dari bank soal, lalu diperiksa secara acak. Contoh kalimat Structure ditampilkan dalam bentuk yang sudah benar.</li>
+<li>Arti, sinonim, tingkat CEFR, dan topik disusun oleh AI berdasarkan kalimat contoh dari bank soal, lalu diperiksa ulang. Contoh kalimat Structure ditampilkan dalam bentuk yang sudah benar.</li>
 <li>Angka pada tabel Reading menunjukkan jumlah soal atau pilihan jawaban yang memuat kata itu. Angka pada tabel Structure menunjukkan jumlah perbaikan Written Expression, dan angka pada kolokasi menunjukkan jumlah kemunculan di seluruh bank soal.</li>
+<li>Kata bertanda stabilo kuning sudah dikuasai menurut hasil uji di halaman Uji paket.</li>
 </ul>
 </details>
-</section>
-
-    </article>
-  </main>
-</div>
-<footer><p>Kosakata disusun dari bank soal Latihan TOEFL dan tes latihan resmi ETS.</p></footer>
+</main>
+<footer class="foot">Kosakata disusun dari bank soal Latihan TOEFL dan tes latihan resmi ETS.</footer>
 
 <script src="kosakata-data.js"></script>
 <script>
 (function () {
 const D = window.KOSAKATA;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-let mastered = new Set();
+const mastered = new Set();
 try {
   const st = JSON.parse(localStorage.getItem('toefl-hafalan-v1') || '{}');
-  for (const [w, r] of Object.entries(st.w || {})) if (r && (r.e === 1 || r.i === 1) && r.e !== 0 && r.i !== 0) mastered.add(w);
+  for (const [w, r] of Object.entries((st && st.w) || {})) if (r && (r.e === 1 || r.i === 1) && r.e !== 0 && r.i !== 0) mastered.add(w);
 } catch {}
-const row = (head, arti, sin, ex) => `<li><button class="hw" type="button" aria-expanded="false">${head}</button><span class="ar">${arti}</span><span class="sy">${sin}</span>${ex}</li>`;
-const head = (w, p, tested) => `<span class="wd">${esc(w)}</span><span class="pos">${esc(p)}</span>${tested ? '<span class="dg">diuji</span>' : ''}${mastered.has(w) ? '<span class="mk">dikuasai</span>' : ''}`;
-const ctx = (c, r, extra) => c || r || extra ? `<p class="cx" hidden>${c || ''}${extra || ''}${r ? `<span class="src">${esc(r)}</span>` : ''}</p>` : '';
-const tRow = (e) => row(head(e.w, e.p, false), esc(e.a), `= <i>${esc(e.ans)}</i>${e.s ? `, ${esc(e.s)}` : ''}`, ctx(e.c, e.r, e.dis ? `<span class="ds">Pengecoh: ${esc(e.dis)}</span>` : ''));
-const wRow = (e) => row(head(e.w, e.p, e.d), esc(e.a), esc(e.s), ctx(e.c, e.r, ''));
+const row = (head, df, ex) => `<li><button class="hw" type="button" aria-expanded="false" lang="en">${head}</button><div class="df">${df}</div>${ex}</li>`;
+const head = (w, p, tested) => (mastered.has(w) ? `<mark class="hl wd">${esc(w)}</mark><span class="sr">, dikuasai</span>` : `<span class="wd">${esc(w)}</span>`)
+  + `<span class="pos">${esc(p)}</span>${tested ? '<span class="dg" lang="id">pernah diuji</span>' : ''}`;
+const ctx = (c, r, extra) => c || r || extra ? `<p class="cx" hidden lang="en">${c || ''}${extra || ''}${r ? `<span class="src" lang="id">${esc(r)}</span>` : ''}</p>` : '';
+const tRow = (e) => row(head(e.w, e.p, false), `<span class="ar">${esc(e.a)}</span><span class="sy" lang="en">= <i>${esc(e.ans)}</i>${e.s ? `, ${esc(e.s)}` : ''}</span>`, ctx(e.c, e.r, e.dis ? `<span class="ds" lang="id">Pengecoh: <span lang="en">${esc(e.dis)}</span></span>` : ''));
+const wRow = (e) => row(head(e.w, e.p, e.d), `<span class="ar">${esc(e.a)}</span>${e.s ? `<span class="sy" lang="en">${esc(e.s)}</span>` : ''}`, ctx(e.c, e.r, ''));
 
 const $ = (s) => document.getElementById(s);
 const lists = [{ el: $('L-tested'), src: D.tested, fn: tRow }, { el: $('L-0'), src: D.words.filter((e) => e.t === 0), fn: wRow }];
@@ -238,7 +212,7 @@ D.topics.forEach((name, i) => {
   if (!i) return;
   const src = D.words.filter((e) => e.t === i);
   if (!src.length) return;
-  tHtml += `<h3 id="t${i}">${esc(name[0].toUpperCase() + name.slice(1))} <span class="ct">(${src.length})</span></h3><ul class="wl" id="L-${i}"></ul>`;
+  tHtml += `<h3 id="t${i}">${esc(name[0].toUpperCase() + name.slice(1))} <span class="ct">${src.length}</span></h3><ul class="wl" id="L-${i}"></ul>`;
   lists.push({ src, fn: wRow, i });
 });
 $('topics').innerHTML = tHtml;
@@ -267,18 +241,19 @@ $('doc').addEventListener('click', (e) => {
 render();
 
 const chs = [...document.querySelectorAll('section.ch')];
-const tocHtml = chs.map((s) => `<li><a href="#${s.id}">${esc(s.querySelector('h2').firstChild.textContent.trim())}</a></li>`).join('');
-$('tocList').innerHTML = tocHtml;
-$('tocListM').innerHTML = tocHtml;
-$('tocListM').addEventListener('click', (e) => { if (e.target.closest('a')) e.currentTarget.closest('details').open = false; });
-const links = [...document.querySelectorAll('#tocList a')];
+$('secnav').innerHTML = chs.map((s) => `<a href="#${s.id}">${esc(s.dataset.nav)}</a>`).join('');
+const links = [...document.querySelectorAll('#secnav a')];
 if ('IntersectionObserver' in window) {
   const seen = new Map();
   const io = new IntersectionObserver((es) => {
     es.forEach((en) => seen.set(en.target.id, en.isIntersecting));
     const cur = chs.find((s) => seen.get(s.id));
-    if (cur) links.forEach((a) => a.setAttribute('aria-current', String(a.getAttribute('href') === `#${cur.id}`)));
-  }, { rootMargin: '0px 0px -70% 0px' });
+    if (cur) links.forEach((a) => {
+      const on = a.getAttribute('href') === `#${cur.id}`;
+      a.setAttribute('aria-current', String(on));
+      if (on && a.scrollIntoView && a.parentNode.scrollWidth > a.parentNode.clientWidth) a.parentNode.scrollLeft = a.offsetLeft - 16;
+    });
+  }, { rootMargin: '-140px 0px -60% 0px' });
   chs.forEach((s) => io.observe(s));
 }
 })();
