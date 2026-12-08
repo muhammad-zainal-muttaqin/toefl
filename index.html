@@ -256,9 +256,10 @@ function secRow(s) {
     : (prog ? '' : '<p class="mut">Belum dikerjakan</p>');
   const latLabel = rl ? `Latihan (${answered(rl)}/${rl.ns.length})` : 'Latihan';
   const simLabel = rs ? `Simulasi (${answered(rs)}/${rs.ns.length})` : `Simulasi ${s.minutes} menit`;
-  const resetBtn = rl || rs ? `<button class="btn" data-act="reset" data-sec="${s.id}">Reset progres</button>` : '';
+  const hasProg = !!(rl || rs || h.length);
+  const resetBtn = `<button class="btn" data-act="reset" data-sec="${s.id}"${hasProg ? '' : ' disabled'}>Reset</button>`;
   const again = store.last && store.last.sec === s.id ? `<button class="btn" data-act="result">Hasil terakhir</button>` : '';
-  return `<div class="row"><div><h3>${esc(s.title)}</h3><p class="meta">${s.items.length} soal, ${s.minutes} menit</p></div><div>${prog}${hist}</div><div class="acts"><button class="btn" data-act="start" data-sec="${s.id}" data-mode="latihan">${latLabel}</button><button class="btn pri" data-act="start" data-sec="${s.id}" data-mode="simulasi">${simLabel}</button>${resetBtn}${again}</div></div>`;
+  return `<div class="row"><div><h3>${esc(s.title)}</h3><p class="meta">${s.items.length} soal, ${s.minutes} menit</p></div><div>${prog}${hist}</div><div class="acts">${resetBtn}<button class="btn" data-act="start" data-sec="${s.id}" data-mode="latihan">${latLabel}</button><button class="btn pri" data-act="start" data-sec="${s.id}" data-mode="simulasi">${simLabel}</button>${again}</div></div>`;
 }
 
 
@@ -641,10 +642,12 @@ const ACT = {
   start: (b) => startRun(b.dataset.sec, b.dataset.mode),
   reset: (b) => {
     const sec = b.dataset.sec;
-    ask('Reset progres latihan dan simulasi pada bagian ini?', 'Reset progres', () => {
+    ask('Reset progres dan riwayat pada bagian ini?', 'Reset', () => {
       delete store.runs[runKey(sec, 'latihan')];
       delete store.runs[runKey(sec, 'simulasi')];
+      delete store.hist[sec];
       if (store.active && store.active.startsWith(`${sec}|`)) store.active = null;
+      if (store.last && store.last.sec === sec) store.last = null;
       clearExp(sec);
       save();
       render();
