@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materi TOEFL ITP</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap">
+<style>
+/* VOICE study handbook, calm and exact (ENERGY 1, RHYTHM 2, MOTION 1)
+   IDEA the official handbook reprinted as a warm paper reader: long Indonesian prose, English test items set like a booklet
+   COLOUR warm paper (#f5f2ed, after the Warm Paper and Flexoki reading palettes), near-black ink, the site's ink-blue accent,
+          sage only for correct, terracotta only for wrong
+   TYPE Literata (built for long screen reading in Google Play Books) for prose and test items; Archivo, narrow, for headings,
+          labels and numbers, shared with the practice site
+   MEASURE prose capped at 66ch, 18px, line-height 1.7 (45-75 characters per line guideline)
+   LAYOUT laptop: sticky contents column beside the reader; phone: contents in a collapsible block, single column */
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ed,#1e1d1b);--card:light-dark(#fffcf0,#262522);--ink:light-dark(#1c1b19,#edeae4);--mut:light-dark(#5e5a53,#a8a39a);--acc:light-dark(#3b5b7d,#9cb8d8);--acc2:light-dark(#2c4664,#b9cde4);--on:light-dark(#fff,#16181b);--tint:light-dark(#e9e4da,#302e2a);--ok:light-dark(#2d6b4f,#8cc7a6);--okt:light-dark(#e3eee6,#1f3027);--no:light-dark(#9c4a33,#e3a48e);--not:light-dark(#f5e6df,#3a2620);--line:light-dark(#e2dcd0,#36342f);--edge:light-dark(#c4bcae,#4d4a44);--sans:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Literata',Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--serif);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--sans);text-wrap:balance;line-height:1.2}
+a{color:var(--acc2);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}
+button,summary,a[href],label[for]{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--edge);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px/1.2 var(--sans);white-space:nowrap;text-decoration:none}
+.btn:hover{background:var(--tint)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
+
+.cover{background:var(--tint)}
+.cover-in{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,40px) max(5vw,16px) clamp(24px,4vw,40px)}
+.cover .back{display:inline-flex;align-items:center;min-height:44px;font:600 15px var(--sans)}
+.cover h1{margin:6px 0 0;font:700 clamp(36px,6vw,54px)/1.05 var(--sans);font-stretch:88%;letter-spacing:-.015em;color:var(--acc2)}
+
+.layout{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
+.toc-m{margin:20px 0 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.toc-m summary{min-height:48px;padding:12px 16px;font:700 16px var(--sans)}
+.toc-m ol{margin:0;padding:0 16px 12px}
+.toc{display:none}
+.toc ol,.toc-m ol{list-style:none}
+.toc a,.toc-m a{display:flex;align-items:center;min-height:40px;padding:4px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font:500 15px/1.3 var(--sans)}
+.toc a:hover,.toc-m a:hover{background:var(--tint)}
+.toc a[aria-current=true]{background:var(--tint);color:var(--acc2);font-weight:700}
+
+article{max-width:44rem}
+section.ch{padding-top:40px;scroll-margin-top:8px}
+section.ch>h2{margin:0 0 18px;padding-top:22px;border-top:1.5px solid var(--edge);font:700 clamp(26px,3.4vw,32px)/1.15 var(--sans);font-stretch:92%}
+section.ch:first-child>h2{border-top:0;padding-top:0}
+h3{margin:34px 0 10px;font-size:21px;font-weight:700}
+h4{margin:26px 0 8px;font-size:17px;font-weight:700;color:var(--acc2)}
+article p{margin:0 0 14px;max-width:66ch}
+article ul,article ol.num{margin:0 0 16px;padding-left:1.3em;max-width:66ch}
+article li{margin-bottom:6px}
+article li::marker{color:var(--acc)}
+dl.terms{margin:0 0 16px;max-width:66ch}
+dl.terms dt{font:700 16px/1.4 var(--sans);margin-top:12px}
+dl.terms dd{margin:2px 0 0}
+.en{font-style:italic}
+code{font:600 .88em var(--sans);background:var(--tint);padding:1px 6px;border-radius:4px}
+.box{margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:66ch}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.box h4{margin-top:0}
+
+.tbl{overflow-x:auto;margin:12px 0 22px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font:15px/1.4 var(--sans);font-variant-numeric:tabular-nums}
+caption{text-align:left;padding:12px 14px 4px;font:700 16px var(--sans)}
+th,td{padding:9px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{border-top:0;color:var(--mut);font-weight:600;font-size:14px}
+tbody th{font-weight:600}
+td.r,th.r{text-align:right}
+tfoot td,tfoot th{font-weight:700;border-top:1.5px solid var(--edge)}
+
+.bubbles{display:flex;gap:8px;align-items:center;margin:8px 0 14px}
+.ov{display:inline-grid;place-items:center;flex:none;width:34px;height:24px;border:1.5px solid var(--acc);border-radius:50%;color:var(--acc);font:700 13px/1 var(--sans);background:none;padding:0}
+.ov.fill{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+/* Soal contoh */
+.part{margin:28px 0 8px}
+.part-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.part-h h4{margin:0}
+.dir{font-size:16px;color:var(--mut)}
+.grp{margin:16px 0 24px;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.grp-h{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.grp-h b{flex:1 1 220px;font:700 16px/1.35 var(--sans)}
+.script{padding:4px 16px 12px;border-bottom:1px solid var(--line)}
+.script summary,.trans summary{display:flex;align-items:center;min-height:44px;font:600 15px var(--sans);color:var(--acc2)}
+.sl{margin:0 0 10px;font-size:16px;line-height:1.6}
+.sl .sp{display:block;font:700 13px var(--sans);color:var(--mut)}
+.sl .id{display:block;color:var(--mut)}
+.item{padding:16px;border-top:1px solid var(--line)}
+.grp-h+.item,.script+.item,.psg+.item{border-top:0}
+.qh{display:flex;align-items:baseline;gap:10px;margin:0 0 6px;font:700 14px var(--sans);color:var(--mut)}
+.qh .qn{font:700 22px/1 var(--sans);font-stretch:85%;color:var(--acc)}
+.qh .tagx{padding:1px 7px;border:1.5px solid currentColor;border-radius:4px;font-size:12px}
+.stem{margin:0 0 14px;font:19px/1.6 var(--serif)}
+.stem.we{line-height:2.5}
+.blank{display:inline-block;width:4.5em;border-bottom:2px solid var(--ink);vertical-align:-.15em}
+.u{display:inline-flex;flex-direction:column;align-items:center;line-height:1.25}
+.uw{border-bottom:2px solid var(--ink)}
+.ul{margin-top:3px;font:700 12px/1 var(--sans);color:var(--acc)}
+.uv{text-decoration:underline 2px;text-underline-offset:4px}
+.opts{border-bottom:1px solid var(--line)}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;width:100%;min-height:52px;padding:8px 10px;border:0;border-top:1px solid var(--line);background:none;text-align:left}
+.opt:hover{background:var(--tint)}
+.opt[aria-disabled=true]{cursor:default}
+.opt[aria-disabled=true]:hover{background:none}
+.opt .tx{font:18px/1.45 var(--serif)}
+.opt.key,.opt.key:hover{background:var(--okt)}
+.opt.key .ov{border-color:var(--ok);color:var(--ok)}
+.opt.sel .ov{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.opt.sel.key .ov{background:var(--ok);border-color:var(--ok)}
+.opt.sel.no{background:var(--not)}
+.opt.sel.no .ov{background:var(--no);border-color:var(--no)}
+.opt.sel.no .tx{text-decoration:line-through;text-decoration-thickness:2px}
+.mk{font:600 13px var(--sans);white-space:nowrap}
+.opt.key .mk{color:var(--ok)}
+.opt.no .mk{color:var(--no)}
+.fb{margin-top:14px;padding:12px 14px;border-radius:8px;background:var(--bg);font-size:17px}
+.fb[hidden]{display:none}
+.fb p{margin:0 0 8px}
+.fb p:last-child{margin:0}
+.verdict{font:700 16px/1.4 var(--sans)}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--no)}
+.fb .lbl{display:block;font:700 13px var(--sans);color:var(--mut)}
+.fb ol{margin:0;padding-left:1.4em;list-style:upper-alpha}
+.psg{padding:12px 16px 4px;border-bottom:1px solid var(--line)}
+.lines{margin:0 0 8px;padding:0 0 0 40px;font:17px/1.65 var(--serif)}
+.lines p{margin:0;max-width:none}
+.ln{display:block;position:relative}
+.ln:first-child{text-indent:1.5em}
+.ln[data-n]::before{content:attr(data-n);position:absolute;left:-40px;width:28px;text-align:right;text-indent:0;font:700 12px/2.3 var(--sans);color:var(--acc)}
+.trans{padding:0 0 8px}
+.trans p{font-size:16px;color:var(--mut)}
+.note{font-size:15px;color:var(--mut)}
+.warn{color:var(--no);font:600 15px var(--sans)}
+
+/* Kalkulator */
+.calc{margin:18px 0 24px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.calc h4{margin:0 0 12px}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fields label{display:block;font:600 14px/1.3 var(--sans);margin-bottom:6px}
+.fields input{width:100%;min-height:44px;padding:6px 10px;border:1.5px solid var(--edge);border-radius:8px;background:var(--bg);font:600 18px var(--sans);font-variant-numeric:tabular-nums}
+.fields input[aria-invalid=true]{border-color:var(--no)}
+.out{margin-top:14px;font:16px/1.5 var(--sans)}
+.out .big{display:block;font:700 clamp(34px,6vw,44px)/1.1 var(--sans);font-stretch:88%;color:var(--acc2);font-variant-numeric:tabular-nums}
+.out p{margin:0 0 6px}
+
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font:14px/1.5 var(--sans);color:var(--mut)}
+footer p{max-width:1180px;margin:0 auto}
+
+@media(min-width:1000px){
+.layout{grid-template-columns:240px minmax(0,1fr)}
+.toc-m{display:none}
+.toc{display:block;position:sticky;top:0;align-self:start;max-height:100dvh;overflow:auto;padding:36px 0 24px}
+.toc ol{margin:0;padding:0}
+}
+@media(max-width:620px){
+body{font-size:17px}
+.fields{grid-template-columns:minmax(0,1fr)}
+.stem{font-size:18px}
+.lines{padding-left:0}
+.lines p{margin-bottom:.7em;text-indent:1.2em}
+.ln{display:inline}
+.ln:first-child{text-indent:0}
+.ln[data-n]::before{position:static;display:inline-block;width:auto;margin:0 4px 0 2px;padding:0 4px;border-radius:3px;background:var(--tint);color:var(--acc2);font:700 11px/1.5 var(--sans);text-indent:0;vertical-align:.1em}
+.item,.grp-h,.psg,.script{padding-left:12px;padding-right:12px}
+}
+@media(prefers-reduced-motion:reduce){.btn:active{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="cover">
+  <div class="cover-in">
+    <a class="back" href="index.html">Latihan TOEFL</a>
+    <h1>Materi TOEFL ITP</h1>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Daftar isi">
+    <ol id="tocList"></ol>
+  </nav>
+  <main>
+    <details class="toc-m">
+      <summary>Daftar isi</summary>
+      <ol id="tocListM"></ol>
+    </details>
+    <article id="doc">
+
+<section class="ch" id="tentang">
+<h2>Tentang TOEFL ITP</h2>
+<p>TOEFL ITP adalah tes berbasis kertas yang seluruh isinya bersifat akademik. Tes ini mengukur kemahiran bahasa Inggris penutur nonasli. Semua soal berbentuk pilihan ganda dengan empat pilihan jawaban, dan tes mengukur tiga keterampilan berikut.</p>
+<dl class="terms">
+  <dt>Listening Comprehension</dt>
+  <dd>Kemampuan memahami bahasa Inggris lisan seperti yang digunakan di perguruan tinggi.</dd>
+  <dt>Structure and Written Expression</dt>
+  <dd>Kemampuan mengenali butir struktur dan tata bahasa tertentu dalam bahasa Inggris tulis baku.</dd>
+  <dt>Reading Comprehension</dt>
+  <dd>Kemampuan membaca dan memahami bacaan akademik berbahasa Inggris.</dd>
+</dl>
+<p>Tes yang Anda kerjakan dapat memuat soal yang tidak dihitung dalam skor. Soal tersebut dipakai ETS untuk menyetarakan skor antarpelaksanaan tes atau untuk menguji soal baru dalam kondisi tes yang sesungguhnya.</p>
+<p>Lembaga dapat memakai TOEFL ITP untuk mengetahui tingkat kemahiran peserta, menilai kemajuan pada akhir kursus, menempatkan peserta dalam program studi, menyeleksi peserta beasiswa, atau memenuhi syarat kelulusan. ETS tidak menetapkan batas lulus. Setiap lembaga menentukan sendiri skor yang dapat diterimanya.</p>
+<p>Skor TOEFL ITP hanya dilaporkan kepada lembaga penyelenggara dan berlaku selama dua tahun sejak tanggal tes. Kemahiran berbahasa dapat berubah banyak dalam waktu yang relatif singkat, sehingga skor yang berumur lebih dari dua tahun tidak dapat dilaporkan atau diverifikasi.</p>
+<p>TOEFL ITP tidak dapat menggantikan tes TOEFL resmi. Peserta yang memerlukan skor TOEFL untuk mendaftar ke perguruan tinggi berbahasa pengantar Inggris harus mengikuti tes TOEFL resmi. Informasinya tersedia di <a href="https://www.ets.org/toefl" target="_blank" rel="noopener">ets.org/toefl</a>.</p>
+
+<h3>Struktur tes</h3>
+<p>Buku panduan ini mencakup tes Level 1 dan Level 2. Instruktur atau lembaga Anda menentukan level yang akan Anda ikuti. Level 2 berisi soal yang lebih mudah dan lebih pendek. Paket latihan di situs ini mengikuti Level 1.</p>
+<div class="tbl">
+<table>
+<caption>Level 1</caption>
+<thead><tr><th scope="col">Bagian</th><th class="r" scope="col">Soal</th><th class="r" scope="col">Waktu</th><th class="r" scope="col">Skala skor</th></tr></thead>
+<tbody>
+<tr><th scope="row">Listening Comprehension</th><td class="r">50</td><td class="r">35 menit</td><td class="r">31–68</td></tr>
+<tr><th scope="row">Structure and Written Expression</th><td class="r">40</td><td class="r">25 menit</td><td class="r">31–68</td></tr>
+<tr><th scope="row">Reading Comprehension</th><td class="r">50</td><td class="r">55 menit</td><td class="r">31–67</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Total</th><td class="r">140</td><td class="r">115 menit</td><td class="r">310–677</td></tr></tfoot>
+</table>
+</div>
+<div class="tbl">
+<table>
+<caption>Level 2</caption>
+<thead><tr><th scope="col">Bagian</th><th class="r" scope="col">Soal</th><th class="r" scope="col">Waktu</th><th class="r" scope="col">Skala skor</th></tr></thead>
+<tbody>
+<tr><th scope="row">Listening Comprehension</th><td class="r">30</td><td class="r">22 menit</td><td class="r">20–50</td></tr>
+<tr><th scope="row">Structure and Written Expression</th><td class="r">25</td><td class="r">17 menit</td><td class="r">20–50</td></tr>
+<tr><th scope="row">Reading and Vocabulary</th><td class="r">40</td><td class="r">31 menit</td><td class="r">20–50</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Total</th><td class="r">95</td><td class="r">70 menit</td><td class="r">200–500</td></tr></tfoot>
+</table>
+</div>
+<p>Program TOEFL tidak mengelola, memberi izin, mendukung, atau merekomendasikan sekolah maupun bahan belajar yang mengaku dapat menyiapkan peserta dalam waktu singkat atau menjanjikan skor tinggi.</p>
+</section>
+
+<section class="ch" id="isi">
+<h2>Isi tiap bagian</h2>
+<h3>Section 1: Listening Comprehension</h3>
+<p>Rekaman pada bagian ini memuat kosakata dan ungkapan idiomatis yang khas dalam bahasa lisan serta konstruksi tata bahasa yang dipakai dalam tuturan. Soal menguji pemahaman Anda atas percakapan pendek, percakapan panjang, dan ceramah. Semua rekaman diputar satu kali dan tidak diulang.</p>
+<dl class="terms">
+  <dt>Part A</dt>
+  <dd>Percakapan pendek antara dua orang, masing-masing diikuti satu pertanyaan.</dd>
+  <dt>Part B</dt>
+  <dd>Percakapan yang lebih panjang, masing-masing diikuti beberapa pertanyaan.</dd>
+  <dt>Part C</dt>
+  <dd>Beberapa ceramah atau pembicaraan, masing-masing diikuti beberapa pertanyaan.</dd>
+</dl>
+<p>Pada Level 2, Part A berupa satu pernyataan singkat. Anda memilih kalimat yang maknanya paling dekat dengan pernyataan tersebut. Part B berisi percakapan pendek, dan Part C berisi pembicaraan serta percakapan yang lebih panjang.</p>
+
+<h3>Section 2: Structure and Written Expression</h3>
+<p>Bagian ini menguji pengetahuan Anda tentang unsur struktur dan tata bahasa dalam bahasa Inggris tulis baku. Topik kalimat beragam dan tidak menguntungkan mahasiswa bidang tertentu. Jika bertopik nasional, kalimat dapat merujuk pada sejarah, budaya, seni, atau sastra Amerika Serikat atau Kanada, tetapi pengetahuan tentang hal tersebut tidak diperlukan untuk menjawab.</p>
+<dl class="terms">
+  <dt>Structure</dt>
+  <dd>Kalimat rumpang. Pilih satu kata atau frasa yang paling tepat melengkapi kalimat.</dd>
+  <dt>Written Expression</dt>
+  <dd>Setiap kalimat memiliki empat bagian bergaris bawah yang ditandai (A), (B), (C), dan (D). Pilih satu bagian yang harus diubah agar kalimat menjadi benar.</dd>
+</dl>
+
+<h3>Section 3: Reading Comprehension</h3>
+<p>Bagian ini berisi bacaan pendek yang topik dan gayanya mirip dengan bacaan di perguruan tinggi. Setiap bacaan diikuti beberapa soal tentang informasi yang dinyatakan secara langsung atau tersirat. Bacaan memberi konteks yang cukup, sehingga Anda tidak memerlukan pengetahuan khusus tentang bidangnya. Jawablah semua soal berdasarkan isi bacaan.</p>
+<p>Soal kosakata juga muncul di bagian ini. Banyak kata bahasa Inggris memiliki lebih dari satu makna, sehingga soal tersebut menguji makna kata atau frasa sesuai konteks bacaan, bukan makna kamusnya yang paling umum.</p>
+<p>Pada Level 2, bagian ini juga memuat soal Vocabulary: setiap kalimat memiliki satu kata atau frasa bergaris bawah, dan Anda memilih padanan yang paling mempertahankan makna kalimat.</p>
+</section>
+
+<section class="ch" id="persiapan">
+<h2>Persiapan</h2>
+<p>TOEFL ITP tidak didasarkan pada isi kursus bahasa Inggris tertentu, tetapi pada kemahiran berbahasa Inggris Anda secara umum. Peningkatan kemahiran memerlukan waktu dan biasanya dicapai melalui gabungan latihan dan belajar.</p>
+<h3>Sebelum tes</h3>
+<ul>
+  <li>Kenali format tes dan cara mengisi lembar jawaban, sehingga perhatian Anda dapat tertuju pada soal. Pelajari petunjuk dan contoh soal pada halaman ini.</li>
+  <li>Gunakan bahasa Inggris sesering mungkin dan dengan berbagai cara. Bacalah buku teks atau bahan lain dari beragam bidang, misalnya sains, ilmu sosial, seni, dan bisnis, yang ditulis dengan gaya akademik.</li>
+  <li>Tonton film dan televisi, dengarkan radio dan podcast, serta simak rekaman kuliah atau presentasi untuk melatih kemampuan menyimak.</li>
+  <li>ETS menerbitkan bahan latihan resmi, yaitu <span class="en">TOEFL ITP Practice Tests</span> (berisi tes latihan lengkap, berkas audio, kunci jawaban, informasi skor, dan kiat) serta <span class="en">Official Guide to the TOEFL ITP Test</span> (berisi penjelasan semua jenis soal, soal latihan dengan pembahasan, dua tes lengkap, dan strategi belajar).</li>
+</ul>
+
+<h3>Mengerjakan tes latihan</h3>
+<p>Tes latihan memberi gambaran tentang jenis soal dan batas waktu tes sesungguhnya. Waktu setiap bagian dipakai untuk membaca petunjuk sekaligus menjawab soal. Setiap bagian diawali petunjuk khusus beserta contoh soal, jadi bacalah petunjuk itu sebelum mulai.</p>
+<p>Jawablah semua soal. Jika ragu, tebak sebaik mungkin lalu lanjutkan ke soal berikutnya, karena tidak ada pengurangan nilai untuk jawaban salah. Bekerjalah dengan cepat tetapi teliti, dan jangan terlalu lama pada satu soal. Jika Anda selesai sebelum waktu habis, periksa kembali bagian itu saja dan jangan beralih ke bagian berikutnya.</p>
+<div class="box">
+<h4>Perlengkapan tes latihan</h4>
+<ul>
+  <li>Waktu sekitar 2 jam tanpa gangguan.</li>
+  <li>Ruangan yang tenang.</li>
+  <li>Jam untuk mengatur waktu Section 2 (25 menit) dan Section 3 (55 menit). Waktu Section 1 diatur oleh rekaman.</li>
+  <li>Dua pensil hitam yang sudah diraut dan penghapus.</li>
+  <li>Perangkat audio yang sudah diuji.</li>
+  <li>Meja yang bersih dari bahan belajar.</li>
+</ul>
+</div>
+
+<h3>Kiat membaca</h3>
+<p>Bacalah secara teratur, terutama buku teks dan bahan lain dari berbagai bidang yang ditulis dengan gaya akademik. Bahan semacam ini banyak tersedia di internet, majalah, dan jurnal.</p>
+<h4>Membaca untuk menemukan informasi</h4>
+<ul>
+  <li>Pindai bacaan untuk menemukan dan menandai fakta penting, seperti tanggal, angka, atau istilah.</li>
+  <li>Berlatihlah sesering mungkin untuk meningkatkan kecepatan dan kelancaran membaca.</li>
+</ul>
+<h4>Membaca untuk memahami isi pokok</h4>
+<ul>
+  <li>Perkaya kosakata. Kartu kosakata (<span class="en">flashcard</span>) dapat membantu.</li>
+  <li>Latih membaca sekilas (<span class="en">skimming</span>) untuk menangkap gambaran umum dan ide pokok tanpa membaca setiap kata.</li>
+  <li>Setelah membaca sekilas, baca ulang dengan cermat, lalu tuliskan ide pokok, poin utama, dan fakta penting.</li>
+  <li>Pilih beberapa kata asing, tebak maknanya dari kalimat di sekitarnya, lalu periksa maknanya di kamus.</li>
+  <li>Garis bawahi semua kata ganti (<span class="en">he, him, they, them</span>, dan sebagainya), lalu tentukan nomina yang dirujuknya.</li>
+  <li>Latih menarik inferensi dan kesimpulan dari hal yang tersirat dalam bacaan secara keseluruhan.</li>
+</ul>
+
+<h3>Kiat menyimak</h3>
+<p>Sumber latihan menyimak yang disebut buku latihan antara lain <a href="https://www.npr.org" target="_blank" rel="noopener">NPR</a>, <a href="https://www.bbc.co.uk/sounds" target="_blank" rel="noopener">BBC Radio</a>, dan <a href="https://www.bbc.co.uk/learningenglish" target="_blank" rel="noopener">BBC Learning English</a>.</p>
+<h4>Menyimak untuk memahami isi pokok</h4>
+<ul>
+  <li>Perkaya kosakata bahasa Inggris.</li>
+  <li>Fokuslah pada isi dan alur tuturan, bukan pada gaya bicara pembicara.</li>
+  <li>Perkirakan apa yang akan dikatakan pembicara agar perhatian tetap terjaga.</li>
+  <li>Ajukan pertanyaan kepada diri sendiri, misalnya: ide pokok apa yang sedang disampaikan dosen?</li>
+  <li>Bagi selembar kertas menjadi tiga kolom: ide pokok, poin utama, dan rincian penting. Isi kolom tersebut selama menyimak, lalu tinjau kembali.</li>
+  <li>Simak sebagian ceramah, buat kerangka poin pentingnya, lalu tulis ringkasan singkat. Perpanjang bagian yang disimak secara bertahap.</li>
+</ul>
+<h4>Menyimak untuk memahami maksud pembicara</h4>
+<ul>
+  <li>Pikirkan tujuan setiap pembicara: apakah ia meminta maaf, mengeluh, atau memberi saran?</li>
+  <li>Perhatikan ragam bahasa (formal atau santai) dan suasana suara (tenang atau emosional). Nada suara sering menunjukkan maksud pembicara.</li>
+  <li>Perhatikan tingkat keyakinan pembicara terhadap informasi yang disampaikannya.</li>
+  <li>Tonton film atau acara komedi berbahasa Inggris dan perhatikan cara tekanan serta intonasi dipakai untuk menyampaikan makna.</li>
+</ul>
+<h4>Menyimak untuk menghubungkan informasi</h4>
+<ul>
+  <li>Perhatikan susunan ceramah. Dengarkan kata penanda pendahuluan, langkah atau gagasan utama, contoh, dan kesimpulan.</li>
+  <li>Kenali hubungan antargagasan, seperti sebab-akibat, perbandingan dan pertentangan, atau urutan proses.</li>
+  <li>Dengarkan kata yang menunjukkan hubungan antargagasan.</li>
+  <li>Hentikan rekaman di beberapa titik dan tebak informasi yang akan muncul berikutnya.</li>
+  <li>Buat kerangka informasi selama atau sesudah menyimak.</li>
+</ul>
+
+<h3>Kiat Structure and Written Expression</h3>
+<ul>
+  <li>Sisihkan waktu setiap hari untuk berkomunikasi hanya dalam bahasa Inggris.</li>
+  <li>Simak, baca, dan tulis dalam bahasa Inggris setiap kali ada kesempatan.</li>
+</ul>
+
+<h3>Strategi mengerjakan tes</h3>
+<ul>
+  <li>Ikuti petunjuk setiap bagian dengan cermat agar waktu tidak terbuang.</li>
+  <li>Tetap tenang. Pusatkan perhatian hanya pada soal yang sedang dikerjakan dan jangan memikirkan jawaban soal lain. Kebiasaan ini dapat dibentuk melalui latihan.</li>
+  <li>Jika sudah memikirkan satu soal dan tetap belum tahu jawabannya, singkirkan pilihan yang jelas salah, lalu pilih yang terbaik dari pilihan yang tersisa.</li>
+  <li>Atur kecepatan agar semua soal terjawab. Ketahui batas waktu setiap bagian dan bagi waktu untuk setiap soal agar tidak terburu-buru di akhir.</li>
+</ul>
+</section>
+
+<section class="ch" id="saat-tes">
+<h2>Saat tes berlangsung</h2>
+<ul>
+  <li>Bekerjalah dengan cepat dan teliti. Jangan terlalu lama pada satu soal.</li>
+  <li>Tandai jawaban pada lembar jawaban, bukan pada buku soal.</li>
+  <li>Tandai hanya satu jawaban untuk setiap soal. Soal dengan lebih dari satu tanda dihitung salah, walaupun salah satu tanda itu benar.</li>
+  <li>Nilai hanya diberikan untuk jawaban yang ditandai pada lingkaran di lembar jawaban. Skor didasarkan pada jumlah jawaban benar, dan tidak ada pengurangan nilai untuk tebakan.</li>
+  <li>Usahakan menjawab setiap soal sebaik mungkin.</li>
+  <li>Perhatikan waktu pada bagian Reading. Atur kecepatan, kerjakan dengan cepat, dan tinggalkan soal yang belum Anda ketahui jawabannya untuk dikerjakan kemudian.</li>
+  <li>Kertas buram tidak boleh dibawa ke ruang tes, dan lembar jawaban tidak boleh dipakai untuk mencatat.</li>
+</ul>
+<p>Buku panduan menyatakan bahwa catatan boleh dibuat pada bagian kosong buku soal selama Listening, tetapi petunjuk Part B dan Part C pada contoh soal melarang mencatat atau menulis di buku soal. Ikuti arahan pengawas pada hari tes.</p>
+<h3>Aturan waktu per bagian</h3>
+<p>Setiap bagian memiliki batas waktu, dan pengawas memberi tahu kapan setiap bagian dimulai dan diakhiri. Selama waktu suatu bagian berjalan, Anda hanya boleh membaca atau mengerjakan bagian tersebut. Jika selesai lebih awal, Anda tidak boleh beralih ke bagian berikutnya sebelum diperintahkan dan tidak boleh kembali ke bagian yang sudah dikerjakan. Pelanggaran aturan ini dianggap kecurangan, dan skor Anda akan dibatalkan.</p>
+</section>
+
+<section class="ch" id="lembar-jawaban">
+<h2>Lembar jawaban</h2>
+<h3>Cara menandai jawaban</h3>
+<p>Tanda pada lembar jawaban dibaca oleh mesin pemindai, dan mesin hanya dapat membaca satu tanda pada setiap baris empat lingkaran. Proses penilaian mesin diperiksa secara berkala, termasuk dengan menilai secara manual sebagian lembar jawaban dari setiap lembaga. Meskipun demikian, ketepatan pengisian tetap menjadi tanggung jawab Anda.</p>
+<ul>
+  <li>Gunakan pensil hitam yang cukup lunak (No. 2 atau HB).</li>
+  <li>Tandai lingkaran yang sesuai dengan jawaban pilihan Anda, pada baris yang nomornya sama dengan nomor soal. Koreksi tidak diizinkan setelah waktu habis.</li>
+  <li>Tandai hanya satu jawaban untuk setiap soal.</li>
+  <li>Hitamkan lingkaran sepenuhnya dengan tanda yang tebal dan gelap hingga huruf di dalamnya tidak terlihat. Tanda yang tipis atau sebagian dapat gagal terbaca mesin.</li>
+  <li>Hapus bersih setiap tanda yang tidak diinginkan. Untuk mengganti jawaban, hapus jawaban pertama sepenuhnya, lalu tandai jawaban baru.</li>
+</ul>
+<div class="box">
+<h4>Contoh</h4>
+<p class="en">The number of judges on the United States Supreme Court is determined by Congress, <span class="blank" aria-label="bagian kosong"></span> by the Constitution.</p>
+<p>(A) nevertheless &nbsp; (B) instead &nbsp; (C) despite &nbsp; (D) not</p>
+<p>Kalimat yang benar adalah <span class="en">“The number of judges on the United States Supreme Court is determined by Congress, not by the Constitution.”</span> (Jumlah hakim Mahkamah Agung Amerika Serikat ditentukan oleh Kongres, bukan oleh Konstitusi.) Jawabannya (D), jadi lingkaran D dihitamkan.</p>
+<div class="bubbles" role="img" aria-label="Lingkaran A, B, dan C kosong; lingkaran D dihitamkan penuh"><span class="ov" aria-hidden="true">A</span><span class="ov" aria-hidden="true">B</span><span class="ov" aria-hidden="true">C</span><span class="ov fill" aria-hidden="true">D</span></div>
+</div>
+
+<h3>Data identitas</h3>
+<p>Isilah bagian identitas dengan sangat teliti, karena data tersebut dicetak persis sama pada laporan skor yang dikirim kepada lembaga penyelenggara. Formulir pendaftaran (<span class="en">admission form</span>) memuat semua data yang diperlukan, kecuali area 6 sampai 10. Bawa formulir tersebut ke ruang tes, karena buku panduan tidak boleh dipakai saat mengisi lembar jawaban.</p>
+<ol class="num">
+  <li><b>NAME.</b> Tulis nama seperti pada 21 kotak pertama formulir pendaftaran, satu huruf per kotak: nama keluarga terlebih dahulu, satu kotak kosong, nama depan, satu kotak kosong, lalu nama tengah atau inisialnya. Di bawah setiap kotak, hitamkan lingkaran berisi huruf yang sama. Contoh dari buku panduan: Tomiko Saito menulis <code>SAITO</code>, satu kotak kosong, <code>TOMIKO</code>, satu kotak kosong, lalu inisial nama tengahnya.</li>
+  <li><b>STUDENT NUMBER.</b> Salin nomor induk dari lembaga, lalu hitamkan lingkaran angka yang sesuai. Kosongkan jika Anda tidak diberi nomor.</li>
+  <li><b>DATE OF BIRTH.</b> Salin tanggal lahir dengan urutan bulan, tanggal, tahun, lalu hitamkan lingkaran angkanya.</li>
+  <li><b>NATIVE COUNTRY CODE.</b> Kode negara asal. Kode Indonesia adalah <code>265</code>. Tulis <code>999</code> jika negara Anda tidak tercantum.</li>
+  <li><b>NATIVE LANGUAGE CODE.</b> Kode bahasa ibu, misalnya Indonesian <code>328</code>, Javanese <code>332</code>, Sundanese <code>364</code>, dan Malay <code>345</code>. Tulis <code>999</code> jika bahasa Anda tidak tercantum.</li>
+  <li><b>SEX.</b> Jenis kelamin.</li>
+  <li><b>Level.</b> Level 1 (TOEFL ITP) atau Level 2 (Pre-TOEFL).</li>
+  <li><b>PLACE OF TESTING.</b> Nama sekolah atau lembaga tempat tes.</li>
+  <li><b>BACKGROUND QUESTIONNAIRE RESPONSES.</b> Jawaban kuesioner latar belakang di bawah.</li>
+  <li><b>SIGNATURE AND DATE.</b> Salin pernyataan <span class="en">“I hereby affirm that I am the person whose name is given on this answer sheet.”</span> (Dengan ini saya menyatakan bahwa saya adalah orang yang namanya tertera pada lembar jawaban ini.) dengan tulisan tangan, bubuhkan tanda tangan seperti pada surat resmi, dan tulis tanggal hari itu dengan angka.</li>
+</ol>
+
+<h3>Kuesioner latar belakang</h3>
+<ol class="num">
+  <li>Sebelum hari ini, berapa kali Anda pernah mengikuti TOEFL ITP? (a) belum pernah; (b) satu kali; (c) dua kali atau lebih. Pertanyaan ini tidak memiliki pilihan D.</li>
+  <li>Alasan mengikuti TOEFL ITP: (a) menunjukkan kemahiran untuk penempatan dalam program bahasa Inggris; (b) menunjukkan kemahiran setelah menyelesaikan program bahasa Inggris sebagai bahasa asing; (c) mengikuti program jangka pendek nongelar di negara berbahasa Inggris; (d) mengikuti program bergelar di negara yang bahasa pengantar utamanya bukan bahasa Inggris; (e) mengikuti program gelar kerja sama internasional yang memuat pelatihan bahasa Inggris; (f) mengetahui tingkat kemahiran untuk keperluan pribadi; (g) beasiswa.</li>
+  <li>Jenjang pendidikan saat ini: (a) sekolah dasar; (b) sekolah menengah pertama; (c) sekolah menengah atas; (d) diploma dua tahun atau <span class="en">community college</span>; (e) sarjana empat tahun; (f) pascasarjana; (g) lainnya.</li>
+  <li>Lama belajar bahasa Inggris di sekolah menengah atau perguruan tinggi: (a) tidak pernah; (b) kurang dari 1 tahun; (c) 1 tahun atau lebih tetapi kurang dari 2 tahun; (d) 2 tahun atau lebih tetapi kurang dari 5 tahun; (e) 5 tahun atau lebih tetapi kurang dari 10 tahun; (f) 10 tahun atau lebih.</li>
+</ol>
+
+<h3>Formulir pendaftaran</h3>
+<ol class="num" style="list-style:upper-alpha">
+  <li>Jika lembaga memberi Anda nomor induk, tulis nomor itu pada kotak di pojok kiri atas formulir.</li>
+  <li>Tulis lokasi ruang tes, tanggal tes, dan waktu tes pada tempatnya, lalu centang tes yang akan Anda ikuti. Bagian ini mungkin sudah diisi oleh lembaga.</li>
+  <li>Pada area NAME, tulis nama Anda satu huruf per kotak: nama keluarga, satu kotak kosong, nama depan, satu kotak kosong, lalu nama tengah sebanyak kotak yang tersisa.</li>
+  <li>Pada area BIRTH DATE, isi setiap kotak dengan angka. Tulis angka nol di depan bulan atau tanggal yang hanya satu digit. Contohnya, 4 September 1985 ditulis <code>09 04 85</code>.</li>
+  <li>Pada area NATIVE COUNTRY CODE, salin kode negara asal Anda (Indonesia: <code>265</code>), atau <code>999</code> jika tidak tercantum. Nama beberapa negara mungkin sudah berubah sejak buku dicetak.</li>
+  <li>Pada area NATIVE LANGUAGE CODE, salin kode bahasa ibu Anda, atau <code>999</code> jika tidak tercantum.</li>
+  <li>Lengkapi bagian <span class="en">examination record form</span> tanpa melepasnya dan tanda tangani. Petugas akan melepas bagian ini saat Anda masuk ruang tes. Bagian ini tidak dikembalikan dan menjadi catatan lembaga atas tanda tangan serta alamat Anda pada hari tes.</li>
+</ol>
+</section>
+
+<section class="ch" id="hari-tes">
+<h2>Hari tes</h2>
+<h3>Barang yang dibawa</h3>
+<ul>
+  <li><b>Formulir pendaftaran</b> yang sudah diisi. Formulir yang belum lengkap dapat membuat Anda tertunda cukup lama.</li>
+  <li><b>Dokumen identitas.</b> Anda mungkin diminta menunjukkan identitas sebelum tes.</li>
+  <li><b>Pensil dan penghapus.</b> Bawa beberapa pensil hitam No. 2 atau HB yang sudah diraut serta penghapus bermutu baik yang dapat menghapus bersih. Pena, pensil berwarna, dan pensil bertinta cair tidak boleh dipakai. Pengawas tidak menyediakan pensil dan penghapus.</li>
+</ul>
+<h3>Prosedur dan tata tertib</h3>
+<p>Aturan berikut berlaku sejak Anda masuk ke lokasi tes hingga meninggalkannya.</p>
+<ul>
+  <li>Kenakan pakaian yang dapat menyesuaikan dengan suhu ruangan apa pun.</li>
+  <li>Teman atau keluarga yang mengantar tidak boleh menunggu di lokasi tes atau menghubungi Anda selama tes. Selain pengamat resmi ETS, pengunjung tidak boleh berada di ruang tes.</li>
+  <li>Anda mungkin diminta menunjukkan dokumen identitas yang sah.</li>
+  <li>Selain identitas, barang pribadi tidak boleh dibawa ke ruang tes, termasuk ponsel, jam tangan pintar, dan perangkat elektronik lain. Petugas akan menunjukkan tempat penyimpanannya, dan barang tersebut tidak dapat diakses selama tes. Lokasi tes tidak bertanggung jawab atas barang pribadi peserta.</li>
+  <li>Petugas menentukan tempat duduk Anda.</li>
+  <li>Peserta tidak diizinkan masuk setelah bahan tes dibagikan.</li>
+  <li>Kertas dalam bentuk apa pun tidak boleh dibawa ke ruang tes.</li>
+  <li>Tidak ada waktu istirahat terjadwal. Anda memerlukan izin pengawas untuk keluar ruangan, dan waktu yang hilang tidak diganti.</li>
+  <li>Di akhir tes, buku soal dan lembar jawaban dikembalikan kepada pengawas.</li>
+</ul>
+
+<h3>Dokumen identitas</h3>
+<p>Peserta dapat diminta menunjukkan identitas yang sah setiap kali datang ke lokasi tes. Petugas memeriksa nama pada identitas dengan nama pada formulir pendaftaran serta mencocokkan foto. Pastikan dokumen Anda masih berlaku dan tersedia pada hari tes. Jenis identitas yang diterima bergantung pada lokasi, tetapi setiap dokumen harus memenuhi semua syarat berikut:</p>
+<ul>
+  <li>dokumen asli, bukan fotokopi;</li>
+  <li>masih berlaku dan belum kedaluwarsa;</li>
+  <li>memuat nama lengkap yang sama persis dengan nama pada formulir pendaftaran;</li>
+  <li>memuat foto terbaru yang jelas sesuai dengan wajah peserta;</li>
+  <li>memuat tanda tangan peserta.</li>
+</ul>
+<h4>Identitas utama yang diterima</h4>
+<p>Dokumen berikut diutamakan untuk tes di negara kewarganegaraan peserta, dengan syarat memuat foto dan tanda tangan: paspor, kartu identitas nasional (misalnya KTP), surat izin mengemudi, kartu identitas negara bagian atau provinsi, dan kartu identitas militer.</p>
+<h4>Identitas pendukung</h4>
+<p>Identitas pendukung dapat diminta jika petugas meragukan identitas utama Anda, atau jika identitas utama tidak memuat nama lengkap, foto, atau tanda tangan. Identitas pendukung tidak dapat dipakai untuk menyelesaikan perbedaan nama: nama pada identitas utama harus sama persis dengan nama saat mendaftar, kecuali tanda aksen dan spasi. Jika Anda tidak memiliki identitas pendukung bertanda tangan, Anda dapat menunjukkan dua identitas terbitan pemerintah yang memuat foto dan nama yang sama dengan nama pendaftaran.</p>
+<ul>
+  <li>identitas terbitan pemerintah, termasuk yang tercantum sebagai identitas utama;</li>
+  <li>kartu pelajar atau kartu mahasiswa;</li>
+  <li>surat keterangan identitas dari lembaga pendidikan terakhir, di atas kop surat resmi, dengan foto yang ditempel (bukan dijepret). Jabatan, tanda tangan, dan stempel pejabat penerbit harus menimpa sebagian foto. Surat ini berlaku satu tahun sejak tanggal terbit.</li>
+</ul>
+<h4>Identitas yang tidak diterima</h4>
+<ul>
+  <li>dokumen fotokopi atau yang sudah kedaluwarsa;</li>
+  <li>dokumen dengan nama yang tidak sama persis dengan nama pendaftaran;</li>
+  <li>SIM internasional, kartu wajib militer, dan kartu pelajar internasional;</li>
+  <li>kartu kredit atau kartu debit;</li>
+  <li>surat atau dokumen buatan notaris;</li>
+  <li>akta kelahiran dan kartu jaminan sosial;</li>
+  <li>kartu karyawan dan identitas sementara apa pun;</li>
+  <li>kartu identitas diplomatik, konsulat, atau kedutaan.</li>
+</ul>
+
+<h3>Dikeluarkan dari ruang tes</h3>
+<p>Pengawas berwenang mengeluarkan Anda dari tes, atau skor Anda dapat dibatalkan, karena pelanggaran seperti berikut:</p>
+<ul>
+  <li>membawa buku soal atau lembar jawaban keluar ruangan;</li>
+  <li>mencoba mengerjakan tes untuk orang lain atau meminta orang lain mengerjakan tes untuk Anda;</li>
+  <li>memberi atau menerima bantuan selama tes;</li>
+  <li>tidak mengikuti arahan pengawas;</li>
+  <li>membaca atau mengerjakan suatu bagian pada waktu bagian lain, atau tetap mengerjakan setelah waktu habis;</li>
+  <li>membawa kamus, buku lain, catatan, atau alat perekam dan kamera ke ruang tes;</li>
+  <li>membuat keributan atau berperilaku tidak pantas;</li>
+  <li>menyalin soal atau jawaban;</li>
+  <li>berbuat curang dengan cara lain.</li>
+</ul>
+<p>Program TOEFL menerima keputusan atau rekomendasi pengawas mengenai perilaku peserta yang tidak dapat diterima.</p>
+</section>
+
+<section class="ch" id="contoh-1">
+<h2>Contoh soal Level 1</h2>
+<p>Soal di bawah berasal dari buku panduan resmi. Soal tetap dalam bahasa Inggris seperti pada tes. Pilih jawaban untuk melihat kunci, pembahasan, dan terjemahan. Soal bertanda Contoh adalah contoh yang sudah dijelaskan dalam buku panduan.</p>
+<p class="note" id="ttsNote">Rekaman asli tidak tersedia. Tombol Dengarkan memakai suara sintetis peramban.</p>
+<div id="level1"></div>
+</section>
+
+<section class="ch" id="contoh-2">
+<h2>Contoh soal Level 2</h2>
+<div id="level2"></div>
+</section>
+
+<section class="ch" id="skor">
+<h2>Skor</h2>
+<h3>Laporan skor</h3>
+<p>Lembaga penyelenggara menerima daftar nama dan skor semua peserta yang mengikuti tes pada waktu yang sama, beserta salinan laporan skor setiap peserta. Lembaga bertanggung jawab memberikan salinan laporan skor kepada Anda. Skor TOEFL ITP merupakan informasi pengukuran yang penyebarannya tunduk pada ketentuan buku panduan, dan skor tersebut bukan milik peserta.</p>
+
+<h3>Pembatalan skor</h3>
+<dl class="terms">
+  <dt>Atas permintaan peserta</dt>
+  <dd>Sampaikan kepada pengawas segera setelah tes selesai. Permintaan tidak dapat diajukan dengan cara lain atau pada waktu lain. Jika dibatalkan, skor tidak dilaporkan.</dd>
+  <dt>Oleh pengawas</dt>
+  <dd>Pengawas dapat meminta ETS tidak menilai lembar jawaban peserta yang tidak mengikuti arahan atau diduga curang.</dd>
+  <dt>Oleh ETS</dt>
+  <dd>Setelah tes, ETS dapat membatalkan skor jika keabsahannya diragukan.</dd>
+</dl>
+
+<h3>Cara skor dilaporkan</h3>
+<p>Skor terdiri atas tiga skor bagian dan satu skor total. Setiap jawaban benar bernilai sama dalam bagiannya, dan tidak ada pengurangan untuk jawaban salah. Jumlah jawaban benar disebut skor mentah (<span class="en">raw score</span>). Sebagian soal mungkin tidak dihitung.</p>
+<p>Skor mentah setiap bagian dikonversi secara statistik menjadi skor berskala (<span class="en">scaled score</span>). Pada Level 1, skor bagian berkisar 31 sampai 68 dan skor total 310 sampai 677. Pada Level 2, skor bagian berkisar 20 sampai 50 dan skor total 200 sampai 500; angka 50 dan 500 adalah skor tertinggi yang dapat dicapai. Skor berskala inilah yang tercantum pada laporan skor. Skor berskala bukan jumlah atau persentase jawaban benar.</p>
+<p>Proses konversi ini disebut penyetaraan skor (<span class="en">score equating</span>). Penyetaraan memastikan bahwa peserta dengan kemahiran yang sama memperoleh skor yang sama, berapa pun tingkat kesulitan edisi tes yang dikerjakan. Metodenya didasarkan pada teori respons butir (<span class="en">item response theory</span>). Karena itu, skor total 500 pada satu edisi menunjukkan tingkat kemahiran yang sama dengan skor 500 pada edisi lain.</p>
+<div class="box">
+<h4>Rumus skor total</h4>
+<p>Skor total = (jumlah skor berskala ketiga bagian × 10) ÷ 3</p>
+<p>Contoh dari buku panduan: 48 + 56 + 52 = 156, lalu (156 × 10) ÷ 3 = 520.</p>
+</div>
+<p>Skor tidak dapat sepenuhnya presisi. Skor seseorang dapat berubah secara kebetulan dari satu tes ke tes berikutnya walaupun kemahirannya tidak berubah. Galat baku pengukuran (<span class="en">standard error of measurement</span>) skor total TOEFL ITP sekitar 14 poin. Artinya, jika skor kemahiran sebenarnya seseorang adalah 560, peluangnya sekitar dua banding tiga bahwa skor yang ia peroleh berada di antara 546 dan 574.</p>
+<p>Setiap lembaga menentukan sendiri skor atau rentang skor yang dapat diterimanya, bergantung pada bidang dan jenjang studi. ETS tidak menetapkan skor lulus atau gagal. Jika Anda memiliki pertanyaan tentang penafsiran skor Anda, hubungi lembaga penyelenggara.</p>
+
+<h3>Menghitung skor tes latihan</h3>
+<p>Buku <span class="en">TOEFL ITP Practice Tests</span> menyediakan tabel konversi khusus untuk tes latihannya. Hitung jumlah jawaban benar di setiap bagian, cari rentang skor konversinya pada tabel, lalu jumlahkan batas bawah ketiga rentang dan batas atasnya secara terpisah. Kalikan kedua jumlah tersebut dengan 10/3 dan bulatkan ke bilangan bulat terdekat (desimal ,33 dibulatkan ke bawah, ,67 dibulatkan ke atas).</p>
+<p>Contoh dari buku latihan: jawaban benar 28, 30, dan 39 menghasilkan rentang 48–49, 56–58, dan 57–58. Jumlah batas bawah 161 dan jumlah batas atas 165, sehingga skor total berada pada rentang 537–550.</p>
+
+<form class="calc" id="calc" novalidate>
+<h4>Kalkulator skor tes latihan</h4>
+<div class="fields">
+  <div><label for="s1">Listening (0–50)</label><input id="s1" name="s1" type="number" inputmode="numeric" min="0" max="50" step="1" autocomplete="off"></div>
+  <div><label for="s2">Structure (0–40)</label><input id="s2" name="s2" type="number" inputmode="numeric" min="0" max="40" step="1" autocomplete="off"></div>
+  <div><label for="s3">Reading (0–50)</label><input id="s3" name="s3" type="number" inputmode="numeric" min="0" max="50" step="1" autocomplete="off"></div>
+</div>
+<div class="out" id="calcOut" aria-live="polite"></div>
+</form>
+
+<div class="tbl">
+<table>
+<caption>Tabel konversi skor tes latihan</caption>
+<thead><tr><th scope="col">Jawaban benar</th><th class="r" scope="col">Section 1</th><th class="r" scope="col">Section 2</th><th class="r" scope="col">Section 3</th></tr></thead>
+<tbody id="convBody"></tbody>
+</table>
+</div>
+<p class="note">Tabel Section 2 tidak memuat baris 39–40; kalkulator memakai baris tertinggi (63–68) untuk nilai tersebut.</p>
+<p>Hasil tes latihan dapat berbeda dengan hasil tes sesungguhnya, karena kondisi pengerjaannya berbeda.</p>
+</section>
+
+<section class="ch" id="kebijakan">
+<h2>Kebijakan penggunaan skor</h2>
+<p>Pedoman ini menjelaskan penggunaan skor TOEFL ITP yang tepat dan melindungi peserta dari keputusan tidak adil akibat penggunaan skor yang keliru. Program TOEFL ITP dan mitra resmi ETS di setiap negara wajib memberi tahu pengguna skor tentang penggunaan yang tepat serta menindaklanjuti dugaan penyalahgunaan.</p>
+<h3>Kebijakan</h3>
+<dl class="terms">
+  <dt>Kerahasiaan</dt>
+  <dd>Skor TOEFL ITP, baik skor perorangan maupun gabungan suatu lembaga, bersifat rahasia. Skor hanya dapat diungkapkan atas izin peserta, orang tua atau wali jika peserta belum dewasa, atau atas perintah proses hukum.</dd>
+  <dt>Penggunaan yang tepat</dt>
+  <dd>Setiap lembaga pengguna skor wajib memakai skor sesuai pedoman, memastikan semua orang yang memakai skor mengetahui pedoman tersebut, dan memperbaiki penyalahgunaan yang ditemukan.</dd>
+</dl>
+<h3>Pedoman</h3>
+<dl class="terms">
+  <dt>Gunakan beberapa kriteria</dt>
+  <dd>Keputusan apa pun sebaiknya didasarkan pada beberapa sumber informasi, misalnya jam pelajaran bahasa Inggris, nilai sekolah, dan rekomendasi guru. TOEFL ITP tidak mengukur kemampuan berbicara dan menulis.</dd>
+  <dt>Jaga kerahasiaan skor</dt>
+  <dd>Setiap orang yang memiliki akses ke skor harus menjaga kerahasiaannya, dan lembaga perlu menetapkan aturan untuk itu.</dd>
+</dl>
+<h3>Penggunaan yang dianjurkan</h3>
+<ol class="num">
+  <li>Penempatan dalam program bahasa Inggris intensif yang menuntut kemahiran bahasa Inggris akademik setingkat perguruan tinggi atau pascasarjana.</li>
+  <li>Pemantauan kemajuan dalam program bahasa Inggris akademik.</li>
+  <li>Kelulusan dari program bahasa Inggris dengan menunjukkan kemahiran menyimak dan membaca.</li>
+  <li>Program beasiswa, sebagai salah satu bukti kemahiran bahasa Inggris akademik.</li>
+  <li>Penerimaan dalam program jangka pendek nongelar di negara berbahasa Inggris, jika lembaga pengirim dan penerima sepakat memakai skor TOEFL ITP.</li>
+  <li>Penerimaan dalam program sarjana dan pascasarjana di negara yang bahasa pengantar utamanya bukan bahasa Inggris.</li>
+  <li>Penerimaan dan penempatan dalam program gelar kerja sama internasional yang memuat pelatihan bahasa Inggris.</li>
+</ol>
+<p>Penggunaan skor di luar daftar tersebut perlu dibicarakan lebih dahulu dengan ETS dan divalidasi oleh pengguna skor.</p>
+
+<h3>Komentar dan pertanyaan tentang soal</h3>
+<p>Soal TOEFL ITP disusun oleh spesialis bahasa dengan prosedur baku, ditinjau oleh beberapa staf ETS, dan isinya menjadi tanggung jawab TOEFL Committee of Examiners. Soal diujicobakan, dianalisis secara statistik, dan ditinjau agar bebas dari bias budaya.</p>
+<p>Jika Anda menduga ada kesalahan cetak atau cacat pada soal, hubungi TOEFL Institutional Services (<a href="mailto:ITP@ets.org">ITP@ets.org</a>) segera setelah tes. Sertakan nama tes, bagian tes, tanggal tes, lembaga penyelenggara, dan nomor soal jika memungkinkan. Keluhan tentang fasilitas atau petugas tes disampaikan paling lambat tiga hari setelah tes, dengan menyebutkan tanggal, lembaga, kota, dan negara. Komentar lain dapat disampaikan kepada pengawas saat tes atau melalui <a href="mailto:toeflitp@ets.org">toeflitp@ets.org</a>. Alamat ini tercantum dalam buku panduan edisi 2016.</p>
+</section>
+
+    </article>
+  </main>
+</div>
+<footer><p>Diterjemahkan dari TOEFL ITP Test Taker Handbook (ETS, 2016) dan TOEFL ITP Practice Tests Level 1 Volume 3 (ETS, 2020). TOEFL dan TOEFL ITP adalah merek dagang terdaftar ETS.</p></footer>
+
+<script>
+(function () {
+const L = ['A', 'B', 'C', 'D'];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const SP = { m: 'Pria', w: 'Wanita', n: 'Narator' };
+
+// Baris rekaman: [pembicara, teks Inggris, terjemahan]. Butir: q, qi, o, oi, k, w; ex = contoh dari buku panduan.
+const LEVEL1 = [
+  { title: 'Section 1: Listening Comprehension', parts: [
+    { title: 'Part A', dir: 'Anda akan mendengar percakapan pendek antara dua orang, lalu satu pertanyaan tentang percakapan itu. Percakapan dan pertanyaan tidak diulang. Setelah mendengar pertanyaan, baca empat pilihan jawaban di buku soal dan pilih jawaban terbaik.', groups: [
+      { s: [['w', 'I don’t like this painting very much.', 'Aku kurang suka lukisan ini.'], ['m', 'Neither do I.', 'Aku juga tidak.'], ['n', 'What does the man mean?', 'Apa maksud pria itu?']],
+        items: [{ ex: 1, q: 'What does the man mean?', qi: 'Apa maksud pria itu?', o: ['He doesn’t like the painting either.', 'He doesn’t know how to paint.', 'He doesn’t have any paintings.', 'He doesn’t know what to do.'], oi: ['Ia juga tidak menyukai lukisan itu.', 'Ia tidak tahu cara melukis.', 'Ia tidak punya lukisan.', 'Ia tidak tahu harus berbuat apa.'], k: 'A', w: 'Dari percakapan diketahui bahwa pria maupun wanita tidak menyukai lukisan itu. "Neither do I" berarti "saya juga tidak", sehingga jawaban terbaik adalah (A).' }] },
+      { s: [['m', 'Shall I lock up the computer lab now before I go home?', 'Perlukah aku mengunci laboratorium komputer sekarang sebelum pulang?'], ['w', 'Don’t bother. I’m not leaving for a while. I can check it on my way out.', 'Tidak usah. Aku belum akan pulang. Aku bisa memeriksanya saat keluar nanti.'], ['n', 'What will the woman probably do?', 'Apa yang mungkin akan dilakukan wanita itu?']],
+        items: [{ n: 1, q: 'What will the woman probably do?', qi: 'Apa yang mungkin akan dilakukan wanita itu?', o: ['Lock the computer lab later.', 'Leave with the man.', 'Buy a new lock for the computer lab.', 'Show the man where the lab is.'], oi: ['Mengunci laboratorium komputer nanti.', 'Pergi bersama pria itu.', 'Membeli kunci baru untuk laboratorium komputer.', 'Menunjukkan letak laboratorium kepada pria itu.'], k: 'A', w: 'Wanita itu akan memeriksa laboratorium saat ia keluar ("check it on my way out"). Artinya, ia sendiri yang akan menguncinya nanti.' }] },
+      { s: [['m', 'Do you mind if I turn the television off?', 'Kamu keberatan kalau televisinya kumatikan?'], ['w', 'Well, I’m in the middle of watching a program.', 'Hmm, aku sedang menonton sebuah acara.'], ['n', 'What does the woman imply?', 'Apa yang tersirat dari perkataan wanita itu?']],
+        items: [{ n: 2, q: 'What does the woman imply?', qi: 'Apa yang tersirat dari perkataan wanita itu?', o: ['The man should watch the program too.', 'The man should leave the television on.', 'The program will be over soon.', 'She’ll watch television later.'], oi: ['Pria itu sebaiknya ikut menonton acara itu.', 'Pria itu sebaiknya membiarkan televisi tetap menyala.', 'Acaranya akan segera selesai.', 'Ia akan menonton televisi nanti.'], k: 'B', w: 'Wanita itu tidak menjawab "ya" atau "tidak", tetapi menyatakan bahwa ia sedang menonton. Secara tersirat ia keberatan, jadi televisi sebaiknya tetap menyala.' }] },
+      { s: [['w', 'I heard the math requirements for graduation are being changed.', 'Kudengar syarat matematika untuk kelulusan sedang diubah.'], ['m', 'Yes. And I may be short one course.', 'Ya. Dan mungkin aku kurang satu mata kuliah.'], ['n', 'What does the man mean?', 'Apa maksud pria itu?']],
+        items: [{ n: 3, q: 'What does the man mean?', qi: 'Apa maksud pria itu?', o: ['He isn’t sure what course to take.', 'The math course is too short.', 'He may not meet the graduation requirements.', 'The graduation date has been changed.'], oi: ['Ia tidak yakin mata kuliah apa yang harus diambil.', 'Mata kuliah matematikanya terlalu singkat.', 'Ia mungkin tidak memenuhi syarat kelulusan.', 'Tanggal wisuda telah diubah.'], k: 'C', w: '"Be short one course" berarti kekurangan satu mata kuliah. Dengan syarat yang baru, pria itu mungkin belum memenuhi syarat kelulusan. Pilihan B menjebak dengan kata "short".' }] },
+    ] },
+    { title: 'Part B', dir: 'Anda akan mendengar percakapan yang lebih panjang, masing-masing diikuti beberapa pertanyaan. Percakapan dan pertanyaan tidak diulang. Petunjuk bagian ini melarang mencatat atau menulis di buku soal.', groups: [
+      { title: 'Soal 4–7: percakapan tentang perjalanan', s: [
+        ['n', 'Questions 4 through 7. Listen to a conversation about a trip.', 'Soal 4 sampai 7. Dengarkan percakapan tentang sebuah perjalanan.'],
+        ['m', 'Are you ready for “The Big Apple”?', 'Kamu sudah siap ke “The Big Apple”?'],
+        ['w', 'Excuse me?', 'Maaf, apa maksudmu?'],
+        ['m', 'You know, New York City. You are going to New York with us, aren’t you? I wanted to show everybody around my old neighborhood.', 'Maksudku Kota New York. Kamu ikut ke New York bersama kami, bukan? Aku ingin mengajak semua orang berkeliling lingkungan tempat tinggalku dulu.'],
+        ['w', 'Oh... sure! I wouldn’t miss it, especially when the tour guide is a native New Yorker.', 'Oh, tentu! Aku tidak mau melewatkannya, apalagi pemandunya warga asli New York.'],
+        ['m', 'I thought we could start at the Museum of Modern Art. Right now there’s an exhibit on twentieth-century American painters.', 'Kupikir kita bisa mulai dari Museum of Modern Art. Saat ini ada pameran pelukis Amerika abad kedua puluh.'],
+        ['w', 'Fine with me... but what were you saying about... a big apple?', 'Aku setuju. Tetapi, apa yang tadi kamu katakan tentang apel besar?'],
+        ['m', '“The Big Apple.” It’s a nickname for New York. I think I heard once that it started with jazz musicians in the 20’s.', '“The Big Apple” adalah julukan New York. Seingatku, julukan itu berawal dari para musisi jaz pada tahun 1920-an.'],
+        ['w', 'Oh.', 'Oh.'],
+        ['m', 'Whenever they played a concert in a city, they called that city an “apple.” In those days, New York was the biggest city in the country, so they called it “The Big Apple.”', 'Setiap kali bermain konser di suatu kota, mereka menyebut kota itu “apple”. Pada masa itu New York adalah kota terbesar di negara ini, sehingga mereka menyebutnya “The Big Apple”.'],
+        ['w', 'Hey, I have an idea! Let’s go to a jazz club while we’re there.', 'Aku punya ide. Mari kita ke klub jaz selama di sana.'],
+        ['m', 'Sounds good.', 'Ide bagus.'],
+      ], items: [
+        { n: 4, q: 'What is the man planning to see?', qi: 'Apa yang berencana dilihat pria itu?', o: ['An art exhibit.', 'A Broadway play.', 'A modern dance production.', 'An opera.'], oi: ['Pameran seni.', 'Pertunjukan teater Broadway.', 'Pertunjukan tari modern.', 'Opera.'], k: 'A', w: 'Pria itu ingin mulai dari Museum of Modern Art yang sedang memamerkan karya pelukis Amerika abad kedua puluh.' },
+        { n: 5, q: 'What can be inferred about the man?', qi: 'Apa yang dapat disimpulkan tentang pria itu?', o: ['He is a jazz musician.', 'He wants to join the woman’s club.', 'He is in his twenties.', 'He was born in New York.'], oi: ['Ia musisi jaz.', 'Ia ingin bergabung dengan klub wanita itu.', 'Ia berusia dua puluhan.', 'Ia lahir di New York.'], k: 'D', w: 'Pria itu ingin menunjukkan "my old neighborhood", dan wanita menyebut pemandunya "a native New Yorker". Keduanya menunjukkan bahwa ia berasal dari New York. Pilihan C menjebak dengan "the 20’s", yang merujuk pada tahun 1920-an.' },
+        { n: 6, q: 'What does the word “Apple” in the phrase “The Big Apple” refer to?', qi: 'Kata “Apple” dalam frasa “The Big Apple” merujuk pada apa?', o: ['An instrument.', 'A city.', 'A theater.', 'A concert.'], oi: ['Alat musik.', 'Kota.', 'Teater.', 'Konser.'], k: 'B', w: 'Para musisi jaz menyebut kota tempat mereka bermain konser sebagai "apple". Jadi, "Apple" merujuk pada kota.' },
+        { n: 7, q: 'Who gave New York its nickname?', qi: 'Siapa yang memberi New York julukannya?', o: ['Painters.', 'Tour guides.', 'Musicians.', 'Grocers.'], oi: ['Pelukis.', 'Pemandu wisata.', 'Musisi.', 'Pedagang bahan makanan.'], k: 'C', w: 'Pria itu menyatakan bahwa julukan tersebut berawal dari musisi jaz pada tahun 1920-an.' },
+      ] },
+    ] },
+    { title: 'Part C', dir: 'Anda akan mendengar beberapa pembicaraan, masing-masing diikuti beberapa pertanyaan. Pembicaraan dan pertanyaan tidak diulang.', groups: [
+      { title: 'Contoh: pengumuman acara televisi', s: [
+        ['n', 'Listen to an instructor talk to his class about a television program.', 'Dengarkan seorang pengajar berbicara kepada kelasnya tentang sebuah acara televisi.'],
+        ['m', 'I’d like to tell you about an interesting TV program that’ll be shown this coming Thursday. It’ll be on from 9 to 10 pm on Channel 4. It’s part of a series called “Mysteries of Human Biology.” The subject of the program is the human brain: how it functions and how it can malfunction. Topics that will be covered are dreams, memory, and depression. These topics are illustrated with outstanding computer animation that makes the explanations easy to follow. Make an effort to see this show. Since we’ve been studying the nervous system in class, I know you’ll find it very helpful.', 'Saya ingin memberi tahu kalian tentang acara TV menarik yang akan ditayangkan Kamis ini, pukul 21.00 sampai 22.00 di Channel 4. Acara ini bagian dari serial “Mysteries of Human Biology”. Pokok bahasannya adalah otak manusia: cara kerjanya dan bagaimana fungsinya dapat terganggu. Topik yang dibahas adalah mimpi, ingatan, dan depresi. Topik-topik itu diilustrasikan dengan animasi komputer yang sangat baik sehingga penjelasannya mudah diikuti. Usahakan menonton acara ini. Karena kita sedang mempelajari sistem saraf di kelas, saya yakin acara ini akan sangat membantu.'],
+      ], items: [
+        { ex: 1, q: 'What is the main purpose of the program?', qi: 'Apa tujuan utama acara tersebut?', o: ['To demonstrate the latest use of computer graphics.', 'To discuss the possibility of an economic depression.', 'To explain the workings of the brain.', 'To dramatize a famous mystery story.'], oi: ['Memperagakan penggunaan grafis komputer terbaru.', 'Membahas kemungkinan terjadinya depresi ekonomi.', 'Menjelaskan cara kerja otak.', 'Mendramatisasi kisah misteri terkenal.'], k: 'C', w: 'Pokok bahasan acara itu adalah otak manusia dan cara kerjanya. Pilihan A, B, dan D memakai kata dari rekaman (computer animation, depression, mysteries) dengan makna yang berbeda.' },
+        { ex: 1, q: 'Why does the speaker recommend watching the program?', qi: 'Mengapa pembicara menganjurkan untuk menonton acara itu?', o: ['It is required of all science majors.', 'It will never be shown again.', 'It can help viewers improve their memory skills.', 'It will help with course work.'], oi: ['Acara itu wajib bagi semua mahasiswa sains.', 'Acara itu tidak akan ditayangkan lagi.', 'Acara itu dapat membantu penonton meningkatkan daya ingat.', 'Acara itu akan membantu perkuliahan.'], k: 'D', w: 'Pembicara menyebut kelas sedang mempelajari sistem saraf, sehingga acara itu akan membantu perkuliahan mereka.' },
+      ] },
+      { title: 'Soal 8–10: perilaku hewan', s: [
+        ['n', 'Questions 8 through 10. Listen to a talk about animal behavior.', 'Soal 8 sampai 10. Dengarkan pembicaraan tentang perilaku hewan.'],
+        ['w', 'Today’s discussion is about a common animal reaction: the yawn. The dictionary defines a yawn as “an involuntary reaction to fatigue or boredom.” That’s certainly true for human yawns, but not necessarily for animal yawns. The same action can have quite different meanings in different species.', 'Diskusi hari ini membahas reaksi umum pada hewan, yaitu menguap. Kamus mendefinisikan menguap sebagai “reaksi tak sadar terhadap kelelahan atau kebosanan”. Definisi itu memang berlaku untuk manusia, tetapi belum tentu untuk hewan. Tindakan yang sama dapat memiliki makna yang sangat berbeda pada spesies yang berbeda.'],
+        ['w', 'For example, some animals yawn to intimidate intruders on their territory. Fish and lizards are examples of this. Hippos use yawns when they want to settle a quarrel. Observers have seen two hippos yawn at each other for as long as two hours before they stop quarreling.', 'Misalnya, sebagian hewan menguap untuk menakut-nakuti penyusup di wilayahnya, seperti ikan dan kadal. Kuda nil menguap ketika ingin menyelesaikan pertikaian. Pengamat pernah melihat dua kuda nil saling menguap selama dua jam sebelum berhenti bertikai.'],
+        ['w', 'As for social animals like baboons or lions, they yawn to establish the pecking order within social groups, and lions often yawn to calm social tensions. Sometimes these animals yawn for a strictly physiological reason, that is, to increase oxygen levels. And curiously enough, when they yawn for a physical reason like that, they do what humans do: they try to stifle the yawn by looking away or by covering their mouths.', 'Hewan sosial seperti babun atau singa menguap untuk menegaskan urutan kekuasaan dalam kelompoknya, dan singa sering menguap untuk meredakan ketegangan. Kadang hewan-hewan ini menguap murni karena alasan fisiologis, yaitu untuk menaikkan kadar oksigen. Menariknya, ketika menguap karena alasan fisik seperti itu, mereka berbuat seperti manusia: berusaha menahan uapan dengan memalingkan muka atau menutup mulut.'],
+      ], items: [
+        { n: 8, q: 'What is the speaker’s main point?', qi: 'Apa pokok pembicaraan pembicara?', o: ['Animals yawn for a number of reasons.', 'Yawning results only from fatigue or boredom.', 'Human yawns are the same as those of other animals.', 'Only social animals yawn.'], oi: ['Hewan menguap karena berbagai alasan.', 'Menguap hanya disebabkan oleh kelelahan atau kebosanan.', 'Uapan manusia sama dengan uapan hewan lain.', 'Hanya hewan sosial yang menguap.'], k: 'A', w: 'Pembicara menyebut tindakan yang sama dapat memiliki makna berbeda pada spesies berbeda, lalu memberi beberapa alasan: menakut-nakuti, menyelesaikan pertikaian, menegaskan urutan kekuasaan, dan menambah oksigen.' },
+        { n: 9, q: 'According to the speaker, when are hippos likely to yawn?', qi: 'Menurut pembicara, kapan kuda nil cenderung menguap?', o: ['When they are swimming.', 'When they are quarreling.', 'When they are socializing.', 'When they are eating.'], oi: ['Saat berenang.', 'Saat bertikai.', 'Saat bersosialisasi.', 'Saat makan.'], k: 'B', w: '"Hippos use yawns when they want to settle a quarrel": kuda nil menguap saat bertikai untuk menyelesaikan pertikaian itu.' },
+        { n: 10, q: 'What physiological reason for yawning is mentioned?', qi: 'Alasan fisiologis apa yang disebutkan untuk menguap?', o: ['To exercise the jaw muscles.', 'To eliminate fatigue.', 'To get greater strength for attacking.', 'To gain more oxygen.'], oi: ['Melatih otot rahang.', 'Menghilangkan kelelahan.', 'Mendapat kekuatan lebih untuk menyerang.', 'Mendapat lebih banyak oksigen.'], k: 'D', w: 'Pembicara menyebut alasan fisiologis murni, yaitu "to increase oxygen levels".' },
+      ] },
+    ] },
+  ] },
+  { title: 'Section 2: Structure and Written Expression', parts: [
+    { title: 'Structure', dir: 'Setiap soal berupa kalimat rumpang dengan empat pilihan kata atau frasa. Pilih satu yang paling tepat melengkapi kalimat.', groups: [
+      { items: [
+        { ex: 1, we: 0, q: 'Geysers have often been compared to volcanoes ___ they both emit hot liquids from below the Earth’s surface.', qi: 'Geiser sering dibandingkan dengan gunung api karena keduanya menyemburkan cairan panas dari bawah permukaan bumi.', o: ['due to', 'because', 'in spite of', 'regardless of'], k: 'B', w: 'Setelah bagian kosong terdapat klausa lengkap ("they both emit..."), sehingga diperlukan konjungsi "because". "Due to", "in spite of", dan "regardless of" adalah preposisi yang harus diikuti nomina, bukan klausa.' },
+        { ex: 1, q: 'During the early period of ocean navigation, ___ any need for sophisticated instruments and techniques.', qi: 'Pada masa awal pelayaran samudra, hampir tidak ada kebutuhan akan instrumen dan teknik yang canggih.', o: ['so that hardly', 'where there hardly was', 'hardly was', 'there was hardly'], k: 'D', w: 'Kalimat belum memiliki subjek dan predikat utama. "There was hardly any need" melengkapinya dengan pola there + be. Pilihan C tidak memiliki subjek, sedangkan A dan B membentuk anak kalimat tanpa induk kalimat.' },
+        { n: 1, q: 'Refrigerating meats ___ the spread of bacteria.', qi: 'Mendinginkan daging memperlambat penyebaran bakteri.', o: ['retards', 'retarding', 'to retard', 'is retarded'], k: 'A', w: 'Subjeknya gerund "Refrigerating meats" (tunggal), sehingga diperlukan kata kerja utama bentuk tunggal aktif: "retards". "Is retarded" berbentuk pasif dan tidak cocok karena ada objek "the spread of bacteria".' },
+        { n: 2, q: 'Throughout the animal kingdom, ___ bigger than the elephant.', qi: 'Di seluruh dunia hewan, hanya paus yang lebih besar daripada gajah.', o: ['whale is only the', 'only the whale is', 'is the whale only', 'only whale is the'], k: 'B', w: 'Urutan yang benar adalah "only the whale" (subjek) diikuti "is" (kata kerja). "Only" di awal yang menerangkan subjek tidak menyebabkan inversi.' },
+        { n: 3, q: 'The fact ___ money orders can usually be easily cashed has made them a popular form of payment.', qi: 'Kenyataan bahwa wesel biasanya mudah dicairkan membuatnya menjadi alat pembayaran yang populer.', o: ['of', 'that', 'is that', 'which is'], k: 'B', w: 'Pola "the fact that + klausa" menyatakan isi kenyataan tersebut. Kata kerja utama kalimat sudah ada ("has made"), sehingga "is that" dan "which is" berlebihan.' },
+        { n: 4, q: 'The first article of the United States Constitution gives Congress ___ to pass laws.', qi: 'Pasal pertama Konstitusi Amerika Serikat memberi Kongres kekuasaan untuk membuat undang-undang.', o: ['the power', 'has the power', 'the power is', 'of the power'], k: 'A', w: 'Kata kerja "gives" memerlukan dua objek: "Congress" dan "the power". Kalimat sudah memiliki kata kerja, sehingga "has" dan "is" tidak diperlukan.' },
+      ] },
+    ] },
+    { title: 'Written Expression', dir: 'Setiap kalimat memiliki empat bagian bergaris bawah yang ditandai (A), (B), (C), dan (D). Pilih satu bagian yang harus diubah agar kalimat menjadi benar.', groups: [
+      { items: [
+        { ex: 1, we: 1, q: 'Guppies are sometimes [[call|A]] rainbow [[fish|B]] [[because|C]] of the males’ [[bright|D]] colors.', qi: 'Ikan gupi kadang disebut ikan pelangi karena warna ikan jantannya yang cerah.', k: 'A', fix: 'call → called', w: 'Setelah "are" diperlukan bentuk pasif be + verba bentuk ketiga: "are sometimes called".' },
+        { ex: 1, we: 1, q: '[[Serving|A]] several [[term|B]] in Congress, Shirley Chisholm became an [[important|C]] United States [[politician|D]].', qi: 'Setelah menjabat beberapa periode di Kongres, Shirley Chisholm menjadi politikus Amerika Serikat yang penting.', k: 'B', fix: 'term → terms', w: '"Several" diikuti nomina jamak, sehingga "term" harus menjadi "terms".' },
+        { n: 5, we: 1, q: '[[Electrical|A]] disturbances on Earth [[are frequently|B]] caused [[with|C]] storms [[on the surface|D]] of the sun.', qi: 'Gangguan listrik di Bumi sering disebabkan oleh badai di permukaan matahari.', k: 'C', fix: 'with → by', w: 'Pelaku dalam kalimat pasif ditandai "by": "caused by storms".' },
+        { n: 6, we: 1, q: 'Inventor Granville Woods received [[him|A]] first patent [[on|B]] January 3, 1884, [[for|C]] a [[steam|D]] boiler furnace.', qi: 'Penemu Granville Woods menerima paten pertamanya pada 3 Januari 1884 untuk tungku ketel uap.', k: 'A', fix: 'him → his', w: 'Sebelum nomina "first patent" diperlukan kata ganti kepemilikan "his", bukan kata ganti objek "him".' },
+        { n: 7, we: 1, q: 'A [[deficient|A]] of folic acid [[is rarely found|B]] in humans [[because|C]] the vitamin is contained [[in|D]] a wide variety of foods.', qi: 'Kekurangan asam folat jarang ditemukan pada manusia karena vitamin tersebut terdapat dalam berbagai jenis makanan.', k: 'A', fix: 'deficient → deficiency', w: 'Setelah artikel "A" dan sebelum "of" diperlukan nomina. "Deficient" adalah adjektiva; nominanya "deficiency".' },
+        { n: 8, we: 1, q: 'The gopher [[digs|A]] with the big strong claws of [[its|B]] two front [[foot|C]] and with its [[overhanging|D]] front teeth.', qi: 'Gopher menggali dengan cakar besar dan kuat pada kedua kaki depannya serta dengan gigi depannya yang menjorok.', k: 'C', fix: 'foot → feet', w: '"Two" memerlukan nomina jamak. Bentuk jamak "foot" adalah "feet".' },
+        { n: 9, we: 1, q: 'An internationally [[famous ballerina,|A]] Maria Tallchief [[demonstrated|B]] that [[the|C]] quality of ballet in North America could equal [[those|D]] of the ballet in Europe.', qi: 'Sebagai balerina terkenal di dunia, Maria Tallchief menunjukkan bahwa mutu balet di Amerika Utara dapat menyamai mutu balet di Eropa.', k: 'D', fix: 'those → that', w: 'Kata ganti pembanding harus sesuai dengan nomina yang digantikannya, yaitu "the quality" (tunggal). Karena itu, "those" harus diganti "that".' },
+        { n: 10, we: 1, q: '[[As|A]] two nuclei move closer together, their [[mutual|B]] electrostatic potential energy [[becomes|C]] [[more large|D]] and more positive.', qi: 'Ketika dua inti atom saling mendekat, energi potensial elektrostatis di antara keduanya menjadi lebih besar dan lebih positif.', k: 'D', fix: 'more large → larger', w: 'Adjektiva satu suku kata membentuk perbandingan dengan akhiran -er: "larger", bukan "more large".' },
+      ] },
+    ] },
+  ] },
+  { title: 'Section 3: Reading Comprehension', parts: [
+    { title: 'Reading', dir: 'Baca setiap bacaan, lalu jawab soal berdasarkan apa yang dinyatakan atau tersirat dalam bacaan.', groups: [
+      { title: 'Contoh bacaan', p: { lines: ['The railroad was not the first institution to impose', 'regularity on society, or to draw attention to the', 'importance of precise timekeeping. For as long as', 'merchants have set out their wares at daybreak and', 'communal festivities have been celebrated, people have', 'been in rough agreement with their neighbors as to the', 'time of day. The value of this tradition is today more', 'apparent than ever. Were it not for public acceptance of', 'a single yardstick of time, social life would be unbearably', 'chaotic: the massive daily transfers of goods, services,', 'and information would proceed in fits and starts; the', 'very fabric of modern society would begin to unravel.'], pi: [0],
+          tr: ['Kereta api bukan lembaga pertama yang menerapkan keteraturan dalam masyarakat atau yang menarik perhatian pada pentingnya ketepatan waktu. Selama pedagang menggelar dagangannya pada waktu fajar dan perayaan bersama diselenggarakan, orang-orang kurang lebih sudah bersepakat dengan tetangganya tentang waktu. Nilai tradisi ini kini lebih nyata daripada sebelumnya. Seandainya masyarakat tidak menerima satu ukuran waktu yang sama, kehidupan sosial akan kacau tak tertahankan: perpindahan barang, jasa, dan informasi dalam jumlah besar setiap hari akan tersendat-sendat, dan tatanan masyarakat modern akan mulai terurai.'] },
+        items: [
+          { ex: 1, q: 'What is the main idea of the passage?', qi: 'Apa ide pokok bacaan ini?', o: ['In modern society we must make more time for our neighbors.', 'The traditions of society are timeless.', 'An accepted way of measuring time is essential for the smooth functioning of society.', 'Society judges people by the times at which they conduct certain activities.'], oi: ['Dalam masyarakat modern kita harus menyediakan lebih banyak waktu untuk tetangga.', 'Tradisi masyarakat bersifat abadi.', 'Cara mengukur waktu yang diterima bersama sangat penting bagi kelancaran masyarakat.', 'Masyarakat menilai orang dari waktu mereka melakukan kegiatan tertentu.'], k: 'C', w: 'Bacaan menyatakan bahwa masyarakat perlu bersepakat tentang cara mengukur waktu agar dapat berjalan lancar.' },
+          { ex: 1, q: 'In line 7, the phrase “this tradition” refers to', qi: 'Pada baris 7, frasa “this tradition” merujuk pada', o: ['the practice of starting the business day at dawn', 'friendly relations between neighbors', 'the railroad’s reliance on time schedules', 'people’s agreement on the measurement of time'], oi: ['kebiasaan memulai hari kerja pada waktu fajar', 'hubungan baik antartetangga', 'ketergantungan kereta api pada jadwal', 'kesepakatan orang-orang tentang pengukuran waktu'], k: 'D', w: '"This tradition" merujuk pada klausa sebelumnya: "people have been in rough agreement with their neighbors as to the time of day".' },
+        ] },
+      { title: 'Soal 1–10: pipa Alaska', p: { lines: ['The Alaska pipeline starts at the frozen edge of the', 'Arctic Ocean. It stretches southward across the largest', 'and northernmost state in the United States, ending at', 'a remote ice-free seaport village nearly 800 miles from', 'where it begins. It is massive in size and extremely', 'complicated to operate.', 'The steel pipe crosses windswept plains and endless', 'miles of delicate tundra that tops the frozen ground. It', 'weaves through crooked canyons, climbs sheer', 'mountains, plunges over rocky crags, makes its way', 'through thick forests, and passes over or under hundreds', 'of rivers and streams. The pipe is 4 feet in diameter, and', 'up to 2 million barrels (or 84 million gallons) of crude', 'oil can be pumped through it daily.', 'Resting on H-shaped steel racks called “bents,” long', 'sections of the pipeline follow a zigzag course high', 'above the frozen earth. Other long sections drop out of', 'sight beneath spongy or rocky ground and return to the', 'surface later on. The pattern of the pipeline’s up-and-', 'down route is determined by the often harsh demands', 'of the arctic and subarctic climate, the tortuous lay of', 'the land, and the varied compositions of soil, rock, or', 'permafrost (permanently frozen ground). A little more', 'than half of the pipeline is elevated above the ground.', 'The remainder is buried anywhere from 3 to 12 feet,', 'depending largely upon the type of terrain and the', 'properties of the soil.', 'One of the largest in the world, the pipeline cost', 'approximately $8 billion and is by far the biggest', 'and most expensive construction project ever', 'undertaken by private industry. In fact, no single', 'business could raise that much money, so 8 major oil', 'companies formed a consortium in order to share', 'the costs. Each company controlled oil rights to', 'particular shares of land in the oil fields and paid', 'into the pipeline-construction fund according to the', 'size of its holdings. Today, despite enormous', 'problems of climate, supply shortages, equipment', 'breakdowns, labor disagreements, treacherous', 'terrain, a certain amount of mismanagement, and', 'even theft, the Alaska pipeline has been completed', 'and is operating.'], pi: [0, 6, 14, 27],
+          tr: ['Pipa Alaska berawal di tepi Samudra Arktik yang membeku. Pipa ini membentang ke selatan melintasi negara bagian terbesar dan paling utara di Amerika Serikat, lalu berakhir di sebuah desa pelabuhan terpencil yang bebas es, hampir 800 mil dari titik awalnya. Ukurannya sangat besar dan pengoperasiannya sangat rumit.', 'Pipa baja itu melintasi dataran berangin dan tundra rapuh sepanjang bermil-mil yang menutupi tanah beku. Pipa itu berkelok melewati ngarai, mendaki gunung terjal, menuruni tebing berbatu, menembus hutan lebat, dan melintas di atas atau di bawah ratusan sungai. Diameter pipa 4 kaki, dan hingga 2 juta barel (84 juta galon) minyak mentah dapat dipompa melaluinya setiap hari.', 'Dengan bertumpu pada rangka baja berbentuk H yang disebut “bents”, bagian-bagian panjang pipa mengikuti jalur zig-zag tinggi di atas tanah beku. Bagian panjang lainnya menghilang di bawah tanah yang lunak atau berbatu, lalu muncul kembali ke permukaan. Pola naik-turun jalur pipa ditentukan oleh tuntutan iklim arktik dan subarktik yang sering keras, bentuk muka bumi yang berliku, serta susunan tanah, batuan, atau permafrost (tanah yang membeku permanen) yang beragam. Sedikit lebih dari separuh pipa ditinggikan di atas tanah. Sisanya ditanam sedalam 3 sampai 12 kaki, terutama bergantung pada jenis medan dan sifat tanah.', 'Sebagai salah satu pipa terbesar di dunia, pipa ini menelan biaya sekitar 8 miliar dolar dan merupakan proyek konstruksi terbesar dan termahal yang pernah dikerjakan industri swasta. Tidak ada satu perusahaan pun yang sanggup mengumpulkan dana sebesar itu, sehingga 8 perusahaan minyak besar membentuk konsorsium untuk menanggung biayanya bersama. Setiap perusahaan menguasai hak minyak atas bagian lahan tertentu di ladang minyak dan menyetor dana pembangunan pipa sesuai luas lahannya. Kini, walaupun menghadapi masalah besar berupa iklim, kekurangan pasokan, kerusakan peralatan, perselisihan buruh, medan yang berbahaya, sejumlah salah urus, bahkan pencurian, pipa Alaska telah selesai dibangun dan beroperasi.'] },
+        items: [
+          { n: 1, q: 'The passage primarily discusses the pipeline’s', qi: 'Bacaan ini terutama membahas ... pipa tersebut.', o: ['operating costs', 'employees', 'consumers', 'construction'], oi: ['biaya operasional', 'karyawan', 'konsumen', 'pembangunan'], k: 'D', w: 'Bacaan membahas jalur, cara pemasangan, biaya, dan penyelesaian pembangunan pipa. Biaya yang disebut adalah biaya pembangunan, bukan biaya operasional.' },
+          { n: 2, q: 'The word “it” in line 5 refers to', qi: 'Kata “it” pada baris 5 merujuk pada', o: ['pipeline', 'ocean', 'state', 'village'], oi: ['pipa', 'samudra', 'negara bagian', 'desa'], k: 'A', w: '"Nearly 800 miles from where it begins" berarti 800 mil dari titik awal pipa. Subjek yang dibicarakan sejak kalimat pertama adalah "The Alaska pipeline".' },
+          { n: 3, q: 'According to the passage, 84 million gallons of oil can travel through the pipeline each', qi: 'Menurut bacaan, 84 juta galon minyak dapat mengalir melalui pipa setiap', o: ['day', 'week', 'month', 'year'], oi: ['hari', 'minggu', 'bulan', 'tahun'], k: 'A', w: 'Baris 13–14: "up to 2 million barrels (or 84 million gallons) of crude oil can be pumped through it daily".' },
+          { n: 4, q: 'The phrase “Resting on” in line 15 is closest in meaning to', qi: 'Frasa “Resting on” pada baris 15 paling dekat maknanya dengan', o: ['Consisting of', 'Supported by', 'Passing under', 'Protected with'], oi: ['Terdiri atas', 'Ditopang oleh', 'Melintas di bawah', 'Dilindungi dengan'], k: 'B', w: 'Pipa itu bertumpu pada rangka baja yang menahannya tinggi di atas tanah, jadi "resting on" bermakna ditopang oleh.' },
+          { n: 5, q: 'The author mentions all of the following as important in determining the pipeline’s route EXCEPT the', qi: 'Penulis menyebut semua hal berikut sebagai penentu jalur pipa, KECUALI', o: ['climate', 'lay of the land itself', 'local vegetation', 'kind of soil and rock'], oi: ['iklim', 'bentuk muka bumi', 'vegetasi setempat', 'jenis tanah dan batuan'], k: 'C', w: 'Baris 20–23 menyebut iklim, bentuk muka bumi, serta susunan tanah, batuan, dan permafrost. Vegetasi tidak disebut sebagai penentu jalur.' },
+          { n: 6, q: 'The word “undertaken” in line 31 is closest in meaning to', qi: 'Kata “undertaken” pada baris 31 paling dekat maknanya dengan', o: ['removed', 'selected', 'transported', 'attempted'], oi: ['disingkirkan', 'dipilih', 'diangkut', 'diupayakan atau dikerjakan'], k: 'D', w: '"A project undertaken by private industry" berarti proyek yang dikerjakan atau diupayakan oleh industri swasta.' },
+          { n: 7, q: 'How many companies shared the costs of constructing the pipeline?', qi: 'Berapa perusahaan yang menanggung bersama biaya pembangunan pipa?', o: ['Three', 'Four', 'Eight', 'Twelve'], oi: ['Tiga', 'Empat', 'Delapan', 'Dua belas'], k: 'C', w: 'Baris 32–34: "8 major oil companies formed a consortium in order to share the costs".' },
+          { n: 8, q: 'The word “particular” in line 35 is closest in meaning to', qi: 'Kata “particular” pada baris 35 paling dekat maknanya dengan', o: ['peculiar', 'specific', 'exceptional', 'equal'], oi: ['aneh', 'tertentu', 'luar biasa', 'sama besar'], k: 'B', w: '"Particular shares of land" berarti bagian lahan tertentu. "Peculiar" juga dapat berarti khas, tetapi dalam konteks ini maknanya aneh, sehingga tidak tepat.' },
+          { n: 9, q: 'Which of the following determined what percentage of the construction costs each member of the consortium would pay?', qi: 'Hal apa yang menentukan persentase biaya pembangunan yang dibayar setiap anggota konsorsium?', o: ['How much oil field land each company owned', 'How long each company had owned land in the oil fields', 'How many people worked for each company', 'How many oil wells were located on the company’s land'], oi: ['Luas lahan ladang minyak yang dimiliki setiap perusahaan', 'Lamanya setiap perusahaan memiliki lahan di ladang minyak', 'Jumlah pegawai setiap perusahaan', 'Jumlah sumur minyak di lahan perusahaan'], k: 'A', w: 'Baris 36–37: setiap perusahaan menyetor dana "according to the size of its holdings", yaitu sesuai luas lahan yang dikuasainya.' },
+          { n: 10, q: 'Where in the passage does the author provide a term for an earth covering that always remains frozen?', qi: 'Di bagian mana penulis memberikan istilah untuk lapisan tanah yang selalu membeku?', o: ['Line 4', 'Line 15', 'Line 23', 'Line 37'], oi: ['Baris 4', 'Baris 15', 'Baris 23', 'Baris 37'], k: 'C', w: 'Baris 23 memuat istilah "permafrost (permanently frozen ground)".' },
+        ] },
+    ] },
+  ] },
+];
+
+const LEVEL2 = [
+  { title: 'Section 1: Listening Comprehension', parts: [
+    { title: 'Part A', dir: 'Anda akan mendengar satu pernyataan singkat yang diucapkan satu kali. Baca empat kalimat di buku soal dan pilih kalimat yang maknanya paling dekat dengan pernyataan tersebut.', groups: [
+      { s: [['n', 'When she read the letter she couldn’t believe her eyes.', 'Ketika membaca surat itu, ia tidak percaya pada apa yang dilihatnya.']], items: [{ ex: 1, q: 'Choose the sentence closest in meaning.', qi: 'Pilih kalimat yang maknanya paling dekat.', o: ['She couldn’t see the letter well enough to read it.', 'She was amazed by what the letter said.', 'She was surprised to receive another letter.', 'She didn’t realize she had read the letter before.'], oi: ['Ia tidak dapat melihat surat itu dengan cukup jelas untuk membacanya.', 'Ia takjub dengan isi surat itu.', 'Ia terkejut menerima surat lagi.', 'Ia tidak sadar sudah pernah membaca surat itu.'], k: 'B', w: '"Couldn’t believe her eyes" adalah ungkapan untuk rasa takjub atau terkejut, bukan masalah penglihatan.' }] },
+      { s: [['n', 'To tell the truth, I’m not much interested in ancient history.', 'Sejujurnya, saya tidak begitu tertarik pada sejarah kuno.']], items: [{ n: 1, q: 'Choose the sentence closest in meaning.', qi: 'Pilih kalimat yang maknanya paling dekat.', o: ['There’s great interest shown in my ancient history class.', 'It’s hard to tell which facts are true in ancient history.', 'It isn’t easy to read ancient history texts.', 'I really don’t care much for ancient history.'], oi: ['Kelas sejarah kuno saya sangat diminati.', 'Sulit mengetahui fakta mana yang benar dalam sejarah kuno.', 'Teks sejarah kuno tidak mudah dibaca.', 'Saya memang tidak begitu menyukai sejarah kuno.'], k: 'D', w: '"Not much interested in" sama maknanya dengan "don’t care much for". Pilihan B menjebak dengan kata "tell" dan "true".' }] },
+      { s: [['m', 'He lacks discipline in his study habits.', 'Ia kurang disiplin dalam kebiasaan belajarnya.']], items: [{ n: 2, q: 'Choose the sentence closest in meaning.', qi: 'Pilih kalimat yang maknanya paling dekat.', o: ['His study habits are poor.', 'He doesn’t have a good place to study.', 'His habit is to study late.', 'He was disappointed with his studies.'], oi: ['Kebiasaan belajarnya buruk.', 'Ia tidak punya tempat belajar yang baik.', 'Ia terbiasa belajar larut malam.', 'Ia kecewa dengan studinya.'], k: 'A', w: 'Kurang disiplin dalam belajar berarti kebiasaan belajarnya buruk.' }] },
+      { s: [['n', 'She never wakes up before her alarm goes off.', 'Ia tidak pernah bangun sebelum alarmnya berbunyi.']], items: [{ n: 3, q: 'Choose the sentence closest in meaning.', qi: 'Pilih kalimat yang maknanya paling dekat.', o: ['She never hears her alarm clock ringing.', 'Her alarm clock doesn’t ring when it should.', 'She doesn’t know where her alarm clock is.', 'She always sleeps until the alarm clock wakes her.'], oi: ['Ia tidak pernah mendengar jam wekernya berbunyi.', 'Jam wekernya tidak berbunyi pada waktunya.', 'Ia tidak tahu letak jam wekernya.', 'Ia selalu tidur sampai jam weker membangunkannya.'], k: 'D', w: 'Tidak pernah bangun sebelum alarm berbunyi berarti ia selalu tidur sampai alarm membangunkannya. "Go off" berarti berbunyi.' }] },
+    ] },
+    { title: 'Part B', dir: 'Anda akan mendengar percakapan pendek antara dua orang, lalu satu pertanyaan. Percakapan dan pertanyaan tidak diulang.', groups: [
+      { s: [['w', 'How’s your new job?', 'Bagaimana pekerjaan barumu?'], ['m', 'OK, but it’ll take a while to learn the new ropes.', 'Lumayan, tetapi perlu waktu untuk memahami seluk-beluknya.'], ['n', 'What does the man say about his job?', 'Apa yang dikatakan pria itu tentang pekerjaannya?']], items: [{ ex: 1, q: 'What does the man say about his job?', qi: 'Apa yang dikatakan pria itu tentang pekerjaannya?', o: ['He has trouble getting there sometime.', 'He isn’t familiar with the work yet.', 'It makes him feel restricted.', 'He doesn’t have time to explain it.'], oi: ['Kadang ia kesulitan pergi ke sana.', 'Ia belum terbiasa dengan pekerjaannya.', 'Pekerjaan itu membuatnya merasa terkekang.', 'Ia tidak punya waktu untuk menjelaskannya.'], k: 'B', w: '"Learn the ropes" adalah idiom untuk mempelajari seluk-beluk pekerjaan. Jadi, ia belum terbiasa dengan pekerjaannya. Pilihan C menjebak dengan makna harfiah "ropes" (tali).' }] },
+      { s: [['m', 'Everybody said this astronomy course would be easy.', 'Semua orang bilang mata kuliah astronomi ini akan mudah.'], ['w', 'But it hasn’t quite worked out that way, has it?', 'Ternyata tidak begitu, bukan?'], ['n', 'What does the woman think about the course?', 'Apa pendapat wanita itu tentang mata kuliah tersebut?']], items: [{ n: 4, q: 'What does the woman think about the course?', qi: 'Apa pendapat wanita itu tentang mata kuliah tersebut?', o: ['It’s too long.', 'Few people took it.', 'It’s unexpectedly difficult.', 'There are too many field trips.'], oi: ['Terlalu panjang.', 'Sedikit orang yang mengambilnya.', 'Ternyata sulit, di luar dugaan.', 'Terlalu banyak kunjungan lapangan.'], k: 'C', w: 'Semua orang mengira mata kuliah itu mudah, tetapi wanita itu menyatakan kenyataannya tidak demikian. Artinya, mata kuliah itu ternyata sulit.' }] },
+      { s: [['m', 'Do you think Professor Smith will cancel class on account of the special conference?', 'Menurutmu Profesor Smith akan membatalkan kelas karena konferensi khusus itu?'], ['w', 'Not likely.', 'Kemungkinan tidak.'], ['n', 'What does the woman mean?', 'Apa maksud wanita itu?']], items: [{ n: 5, q: 'What does the woman mean?', qi: 'Apa maksud wanita itu?', o: ['She doesn’t like the professor very much.', 'She doubts classes will be canceled.', 'She doesn’t want to attend the conference.', 'She wonders whether the professor is an accountant.'], oi: ['Ia kurang menyukai profesor itu.', 'Ia ragu kelas akan dibatalkan.', 'Ia tidak ingin menghadiri konferensi.', 'Ia bertanya-tanya apakah profesor itu seorang akuntan.'], k: 'B', w: '"Not likely" berarti kemungkinan besar tidak, sehingga ia ragu kelas akan dibatalkan. Pilihan D menjebak dengan bunyi "on account of" yang mirip "accountant".' }] },
+      { s: [['m', 'This exam is going to cover a lot of chapters.', 'Ujian ini akan mencakup banyak bab.'], ['w', 'But it’s mostly a review of the required reading anyway, isn’t it?', 'Tetapi sebagian besar hanya mengulang bacaan wajib, bukan?'], ['n', 'What does the woman say about the exam?', 'Apa yang dikatakan wanita itu tentang ujian tersebut?']], items: [{ n: 6, q: 'What does the woman say about the exam?', qi: 'Apa yang dikatakan wanita itu tentang ujian tersebut?', o: ['Most of the students have taken it already.', 'The students are not ready to take it.', 'It won’t cover much new material.', 'It isn’t going to cover many chapters.'], oi: ['Sebagian besar mahasiswa sudah mengikutinya.', 'Para mahasiswa belum siap mengikutinya.', 'Ujian itu tidak banyak mencakup materi baru.', 'Ujian itu tidak akan mencakup banyak bab.'], k: 'C', w: 'Ujian itu sebagian besar mengulang bacaan wajib, jadi materi barunya sedikit. Pilihan D bertentangan dengan pernyataan pria bahwa babnya banyak.' }] },
+    ] },
+    { title: 'Part C', dir: 'Anda akan mendengar beberapa pembicaraan dan percakapan, masing-masing diikuti beberapa pertanyaan. Pembicaraan dan pertanyaan tidak diulang.', groups: [
+      { title: 'Contoh: kereta maglev', s: [
+        ['n', 'Listen to the talk.', 'Dengarkan pembicaraan berikut.'],
+        ['w', 'Although I think the United States generally has an excellent system of transportation, I do not think that it does a good job of transporting people between cities that are only a few hundred miles apart. A person commuting between Detroit and Chicago, or between San Francisco and Los Angeles, so-called strip cities, may spend only a relatively short time in the air while spending several hours getting to and from the airport. This situation makes flying almost as time-consuming as driving. Moreover, airplanes use a lot of their fuel just getting into the air. They simply are not fuel-efficient on short trips. High-speed trains may be an answer. One fairly new proposal for such a train is for something called a “maglev,” meaning a magnetically levitated train. Maglevs will not actually ride on the tracks, but will fly above tracks that are magnetically activated. This will save wear and tear on the tracks. These trains will go faster than one hundred fifty miles per hour. At that speed, conventional trains have trouble staying on the tracks. As you can see, maglevs offer exciting possibilities for the future.', 'Walaupun menurut saya sistem transportasi Amerika Serikat secara umum sangat baik, saya kira sistem itu kurang baik dalam mengangkut orang antarkota yang jaraknya hanya beberapa ratus mil. Orang yang pulang-pergi antara Detroit dan Chicago, atau antara San Francisco dan Los Angeles, yang disebut kota berjajar, mungkin hanya sebentar di udara, tetapi menghabiskan beberapa jam untuk pergi ke dan dari bandara. Akibatnya, naik pesawat hampir sama lamanya dengan menyetir. Selain itu, pesawat memakai banyak bahan bakar hanya untuk lepas landas, sehingga tidak hemat bahan bakar untuk perjalanan pendek. Kereta cepat dapat menjadi jawabannya. Salah satu usulan yang cukup baru adalah “maglev”, yaitu kereta yang melayang secara magnetis. Maglev tidak berjalan di atas rel, tetapi melayang di atas rel yang diaktifkan secara magnetis, sehingga rel tidak cepat aus. Kereta ini akan melaju lebih dari 150 mil per jam. Pada kecepatan itu, kereta biasa sulit tetap berada di atas rel. Jadi, maglev menawarkan kemungkinan yang menarik untuk masa depan.'],
+      ], items: [
+        { ex: 1, q: 'What is the main topic of the talk?', qi: 'Apa topik utama pembicaraan ini?', o: ['Energy conservation.', 'A new kind of transportation.', 'Strip cities.', 'Advantages of air transportation over railroads.'], oi: ['Penghematan energi.', 'Jenis transportasi baru.', 'Kota berjajar.', 'Keunggulan transportasi udara dibanding kereta api.'], k: 'B', w: 'Pembicaraan berpusat pada maglev sebagai jenis kereta baru untuk perjalanan antarkota yang dekat.' },
+        { ex: 1, q: 'When are airplanes not fuel efficient?', qi: 'Kapan pesawat tidak hemat bahan bakar?', o: ['On short trips.', 'On long trips.', 'When flying over cities.', 'When flying at high altitudes.'], oi: ['Pada perjalanan pendek.', 'Pada perjalanan panjang.', 'Saat terbang di atas kota.', 'Saat terbang di ketinggian.'], k: 'A', w: '"They simply are not fuel-efficient on short trips."' },
+        { ex: 1, q: 'How does a maglev operate?', qi: 'Bagaimana cara kerja maglev?', o: ['It uses nuclear energy.', 'It rests on a cushion of pressurized air.', 'It flies over magnetically activated tracks.', 'It uses a device similar to a jet engine.'], oi: ['Memakai energi nuklir.', 'Bertumpu pada bantalan udara bertekanan.', 'Melayang di atas rel yang diaktifkan secara magnetis.', 'Memakai alat yang mirip mesin jet.'], k: 'C', w: 'Maglev "will fly above tracks that are magnetically activated".' },
+      ] },
+      { title: 'Soal 7–10: mencari apartemen baru', s: [
+        ['n', 'Listen to a conversation about finding a new apartment.', 'Dengarkan percakapan tentang mencari apartemen baru.'],
+        ['m', 'Hey, I heard you’re looking for a different apartment.', 'Kudengar kamu sedang mencari apartemen lain.'],
+        ['w', 'Yeah, the place I’m in now is a real dump.', 'Ya, tempat tinggalku sekarang benar-benar buruk.'],
+        ['m', 'It looked okay when I was there.', 'Kelihatannya baik-baik saja waktu aku ke sana.'],
+        ['w', 'Oh, the boiler keeps breaking and when it does, we lose the heat for several days at a time.', 'Ketel pemanasnya terus rusak, dan setiap kali rusak kami tidak punya pemanas selama beberapa hari.'],
+        ['m', 'Why doesn’t the owner replace it?', 'Mengapa pemiliknya tidak menggantinya?'],
+        ['w', 'Well, she says it’s cheaper to keep fixing it. She’s a nice enough person; just sort of stingy. In any case, I’m sick of being cold.', 'Katanya lebih murah terus memperbaikinya. Orangnya cukup baik, hanya agak pelit. Yang jelas, aku sudah bosan kedinginan.'],
+        ['m', 'Can you get your deposit back if you move?', 'Apakah uang jaminanmu bisa kembali kalau kamu pindah?'],
+        ['w', 'If I give two months notice, I can get the whole thing back.', 'Kalau aku memberi tahu dua bulan sebelumnya, uangnya bisa kembali seluruhnya.'],
+        ['m', 'So, what kind of place are you looking for?', 'Jadi, tempat seperti apa yang kamu cari?'],
+        ['w', 'I think I’ll try to get into one of those high rises near the university. They’re nothing really special, but at least they’re new and functional.', 'Aku ingin mencoba salah satu gedung tinggi di dekat universitas. Tidak istimewa, tetapi setidaknya baru dan berfungsi baik.'],
+        ['m', 'I’ve heard that those buildings are pretty noisy. The walls are thin and you can hear everything going on in the other apartments.', 'Kudengar gedung-gedung itu cukup bising. Dindingnya tipis, dan semua yang terjadi di apartemen lain terdengar.'],
+        ['w', 'Oh, that’ll never do. I need some place quiet to finish my thesis. I guess I’ll have to look at some more ads. Maybe new isn’t necessarily better.', 'Wah, itu tidak cocok. Aku butuh tempat yang tenang untuk menyelesaikan tesis. Sepertinya aku harus melihat iklan lain. Mungkin yang baru belum tentu lebih baik.'],
+        ['m', 'Why don’t you try some of those apartments in Windsor? They’re supposed to be nice.', 'Bagaimana kalau mencoba apartemen di Windsor? Katanya bagus.'],
+        ['w', 'Aren’t they awfully expensive?', 'Bukankah harganya sangat mahal?'],
+        ['m', 'Not really. You’d be surprised at how reasonable some of them are. The problem with being out there is that the bus doesn’t run out that way.', 'Tidak juga. Kamu akan heran betapa wajar harga sebagiannya. Masalahnya, bus tidak melewati daerah itu.'],
+        ['w', 'That’d definitely be a problem. I can’t afford a car right now. I guess I’d better check a few places here in the city before I make a decision.', 'Itu jelas masalah. Aku belum mampu membeli mobil. Sebaiknya aku memeriksa beberapa tempat di kota ini sebelum memutuskan.'],
+      ], items: [
+        { n: 7, q: 'What is wrong with the woman’s current apartment?', qi: 'Apa masalah apartemen wanita itu sekarang?', o: ['It’s too noisy.', 'It’s not convenient to the university.', 'The heating system is defective.', 'The owner is unpleasant.'], oi: ['Terlalu bising.', 'Letaknya tidak dekat universitas.', 'Sistem pemanasnya rusak.', 'Pemiliknya tidak menyenangkan.'], k: 'C', w: 'Ketel pemanasnya terus rusak sehingga ia kehilangan pemanas berhari-hari. Pemiliknya justru disebut "a nice enough person".' },
+        { n: 8, q: 'What must the woman do to have her deposit returned?', qi: 'Apa yang harus dilakukan wanita itu agar uang jaminannya kembali?', o: ['Tell the owner two months in advance that she’s moving.', 'Alert the housing authorities to her problem.', 'Move to another apartment in the same building.', 'Leave by the end of the month.'], oi: ['Memberi tahu pemilik dua bulan sebelumnya bahwa ia akan pindah.', 'Melaporkan masalahnya kepada dinas perumahan.', 'Pindah ke apartemen lain di gedung yang sama.', 'Keluar paling lambat akhir bulan.'], k: 'A', w: '"If I give two months notice, I can get the whole thing back."' },
+        { n: 9, q: 'What does the woman require of her next apartment?', qi: 'Apa syarat wanita itu untuk apartemen berikutnya?', o: ['It must be on a higher floor.', 'It must have quiet surroundings.', 'It must be within driving distance of the university.', 'It must be in a new building.'], oi: ['Harus di lantai yang lebih tinggi.', 'Lingkungannya harus tenang.', 'Harus terjangkau dengan mobil dari universitas.', 'Harus di gedung baru.'], k: 'B', w: '"I need some place quiet to finish my thesis." Ia juga menyatakan bahwa yang baru belum tentu lebih baik, sehingga D tidak tepat.' },
+        { n: 10, q: 'Why might living in Windsor be a problem for the woman?', qi: 'Mengapa tinggal di Windsor dapat menjadi masalah bagi wanita itu?', o: ['Rent would be very expensive.', 'Public transportation wouldn’t be available.', 'Apartment complexes in Windsor are old.', 'Apartments in Windsor tend to be noisy.'], oi: ['Sewanya akan sangat mahal.', 'Tidak tersedia transportasi umum.', 'Kompleks apartemen di Windsor sudah tua.', 'Apartemen di Windsor cenderung bising.'], k: 'B', w: 'Bus tidak melewati Windsor, dan ia tidak mampu membeli mobil. Pria itu menyatakan harganya tidak semahal dugaan, sehingga A tidak tepat.' },
+      ] },
+    ] },
+  ] },
+  { title: 'Section 2: Structure and Written Expression', parts: [
+    { title: 'Structure', dir: 'Pilih satu kata atau frasa yang paling tepat melengkapi kalimat.', groups: [
+      { items: [
+        { ex: 1, q: 'Mt. Hood ___ in the state of Oregon.', qi: 'Gunung Hood terletak di negara bagian Oregon.', o: ['although', 'and', 'is', 'which'], k: 'C', w: 'Kalimat belum memiliki kata kerja. "Is" melengkapi subjek "Mt. Hood".' },
+        { n: 1, q: '___ most important event in San Francisco’s history was the disastrous earthquake and fire of 1906.', qi: 'Peristiwa terpenting dalam sejarah San Francisco adalah gempa dan kebakaran dahsyat tahun 1906.', o: ['The', 'It was the', 'That the', 'There was a'], k: 'A', w: 'Superlatif "most important" memerlukan artikel "the", dan kata kerja utama "was" sudah ada. Pilihan B dan D menambah kata kerja kedua.' },
+        { n: 2, q: 'Vegetables are an excellent source ___ vitamins.', qi: 'Sayuran adalah sumber vitamin yang sangat baik.', o: ['of', 'has', 'where', 'that'], k: 'A', w: 'Pola yang benar adalah "a source of" + nomina.' },
+        { n: 3, q: 'Microscopes make small things appear larger than ___.', qi: 'Mikroskop membuat benda kecil tampak lebih besar daripada ukuran sebenarnya.', o: ['really are', 'are really', 'are they really', 'they really are'], k: 'D', w: 'Setelah "than" diperlukan klausa berurutan normal: subjek "they", adverbia "really", lalu kata kerja "are". Inversi pada C hanya dipakai dalam kalimat tanya.' },
+        { n: 4, q: 'The city of Montreal ___ over 70 square miles.', qi: 'Kota Montreal meliputi lebih dari 70 mil persegi.', o: ['covers', 'that covers', 'covering', 'is covered'], k: 'A', w: 'Kalimat memerlukan kata kerja utama aktif bentuk tunggal. "That covers" dan "covering" tidak membentuk predikat, dan "is covered" berbentuk pasif.' },
+        { n: 5, q: 'Janet Collins’s struggle to make a place for herself in ballet is the kind of a life story ___ a fascinating novel might be written.', qi: 'Perjuangan Janet Collins untuk mendapat tempat di dunia balet adalah jenis kisah hidup yang dapat dijadikan novel yang memikat.', o: ['of', 'by', 'for whom', 'about which'], k: 'D', w: 'Diperlukan pronomina relatif untuk benda ("which") dengan preposisi yang sesuai: novel ditulis "about" sebuah kisah. "Whom" hanya untuk orang.' },
+      ] },
+    ] },
+    { title: 'Written Expression', dir: 'Pilih satu bagian bergaris bawah yang harus diubah agar kalimat menjadi benar.', groups: [
+      { items: [
+        { ex: 1, we: 1, q: '[[Fewest|A]] than half of all the adults fully [[understand|B]] the [[kinds|C]] and amounts of exercise necessary for an [[effective|D]] physical fitness program.', qi: 'Kurang dari separuh orang dewasa benar-benar memahami jenis dan jumlah olahraga yang diperlukan untuk program kebugaran yang efektif.', k: 'A', fix: 'Fewest → Fewer', w: 'Kata "than" menuntut bentuk komparatif "fewer", bukan superlatif "fewest".' },
+        { n: 6, we: 1, q: 'How [[many|A]] people know that the Brooklyn Bridge, [[built|B]] in 1883, [[were|C]] the world’s first suspension [[bridge|D]]?', qi: 'Berapa banyak orang yang tahu bahwa Jembatan Brooklyn, yang dibangun pada 1883, adalah jembatan gantung pertama di dunia?', k: 'C', fix: 'were → was', w: 'Subjek klausa "the Brooklyn Bridge" tunggal, sehingga kata kerjanya "was".' },
+        { n: 7, we: 1, q: 'Anna Maxwell’s [[gift|A]] for [[organization|B]] was [[exemplified|C]] by her service [[while|D]] the Spanish-American War in 1898.', qi: 'Bakat Anna Maxwell dalam berorganisasi tampak dari pengabdiannya selama Perang Spanyol-Amerika tahun 1898.', k: 'D', fix: 'while → during', w: '"While" diikuti klausa, sedangkan "the Spanish-American War" adalah frasa nomina. Preposisi yang tepat adalah "during".' },
+        { n: 8, we: 1, q: 'When a [[severe|A]] ankle [[injury|B]] forced [[herself|C]] to give up reporting in 1926, Margaret Mitchell [[began|D]] writing her novel, Gone with the Wind.', qi: 'Ketika cedera pergelangan kaki yang parah memaksanya berhenti menjadi reporter pada 1926, Margaret Mitchell mulai menulis novelnya, Gone with the Wind.', k: 'C', fix: 'herself → her', w: 'Kata ganti refleksif hanya dipakai jika objek sama dengan subjek. Subjek klausa ini "injury", sehingga objeknya "her".' },
+        { n: 9, we: 1, q: 'Anne Elizabeth McDowell is [[best|A]] [[remembered for|B]] a [[weekly|C]] journal, Woman’s Advocate, [[who|D]] she launched in January 1855.', qi: 'Anne Elizabeth McDowell paling dikenang karena jurnal mingguan Woman’s Advocate, yang ia terbitkan pada Januari 1855.', k: 'D', fix: 'who → which', w: 'Pronomina relatif untuk benda (jurnal) adalah "which" atau "that", bukan "who".' },
+        { n: 10, we: 1, q: 'A ray of light passing [[through|A]] [[the center|B]] of a thin lens [[keep|C]] its [[original|D]] direction.', qi: 'Seberkas cahaya yang melewati pusat lensa tipis mempertahankan arah awalnya.', k: 'C', fix: 'keep → keeps', w: 'Subjeknya "A ray of light" (tunggal), sehingga kata kerjanya "keeps".' },
+      ] },
+    ] },
+  ] },
+  { title: 'Section 3: Vocabulary and Reading Comprehension', parts: [
+    { title: 'Vocabulary', dir: 'Setiap kalimat memiliki satu kata atau frasa bergaris bawah. Pilih padanan yang paling mempertahankan makna kalimat jika menggantikan bagian bergaris bawah tersebut.', groups: [
+      { items: [
+        { ex: 1, q: 'It is difficult to get young people to plan for their old age, which seems very {{distant}} to them.', qi: 'Sulit membuat kaum muda merencanakan masa tua, yang terasa sangat jauh bagi mereka.', o: ['impossible', 'faraway', 'observable', 'fearful'], oi: ['mustahil', 'jauh', 'dapat diamati', 'menakutkan'], k: 'B', w: '"Distant" berarti jauh, sama dengan "faraway".' },
+        { n: 1, q: 'Receptors for the sense of smell are located at the {{top}} of the nasal cavity.', qi: 'Reseptor indra penciuman terletak di bagian atas rongga hidung.', o: ['upper end', 'inner edge', 'mouth', 'division'], oi: ['ujung atas', 'tepi dalam', 'mulut atau lubang', 'sekat'], k: 'A', w: '"Top" dalam konteks ini berarti bagian atas, yaitu "upper end".' },
+        { n: 2, q: 'Passenger ships and {{aircraft}} are often equipped with ship-to-shore or air-to-land radio telephones.', qi: 'Kapal penumpang dan pesawat sering dilengkapi telepon radio kapal-ke-darat atau udara-ke-darat.', o: ['highways', 'railroads', 'planes', 'sailboats'], oi: ['jalan raya', 'rel kereta', 'pesawat', 'perahu layar'], k: 'C', w: '"Aircraft" berarti pesawat terbang, yaitu "planes".' },
+        { n: 3, q: 'Dotting the marshy expanse of the Florida Everglades are little islands known {{locally}} as hummocks.', qi: 'Di hamparan rawa Florida Everglades tersebar pulau-pulau kecil yang oleh penduduk setempat disebut hummock.', o: ['generally', 'to all', 'in that area', 'occasionally'], oi: ['secara umum', 'oleh semua orang', 'di daerah itu', 'kadang-kadang'], k: 'C', w: '"Locally" berarti di daerah setempat, yaitu "in that area".' },
+        { n: 4, q: 'It is not possible for people to {{remember}} everything that they have thought, felt, or done.', qi: 'Orang tidak mungkin mengingat semua yang pernah mereka pikirkan, rasakan, atau lakukan.', o: ['recall', 'appreciate', 'repeat', 'discuss'], oi: ['mengingat kembali', 'menghargai', 'mengulangi', 'membahas'], k: 'A', w: '"Remember" bersinonim dengan "recall".' },
+        { n: 5, q: 'When preparing a {{diet}}, a person should be aware that vitamin D acts to increase the amount of calcium absorbed by the body.', qi: 'Ketika menyusun pola makan, seseorang perlu tahu bahwa vitamin D meningkatkan jumlah kalsium yang diserap tubuh.', o: ['schedule of exercise', 'nutritional plan', 'study of longevity', 'medicinal chart'], oi: ['jadwal olahraga', 'rencana gizi', 'kajian umur panjang', 'bagan obat'], k: 'B', w: 'Dalam konteks menyusun asupan kalsium dan vitamin, "diet" berarti rencana makan atau rencana gizi.' },
+      ] },
+    ] },
+    { title: 'Reading Comprehension', dir: 'Jawab soal berdasarkan apa yang dinyatakan atau tersirat dalam bacaan.', groups: [
+      { title: 'Soal 6–8: jam atom', p: { lines: ['A new atomic clock being developed for navigation', 'satellites will perform better than previous devices. The', 'clock, which incorporates a hydrogen maser, will use a', 'new microwave cavity design to provide a compact and', 'lightweight package, and new electronic techniques to', 'maintain long-term stability. The clock can provide', 'precise navigation information because it is stable to', 'one second in three million years. The differences in', 'the time when signals from four satellites arrive at one', 'location can be used to calculate that position to within', 'a few yards.'], pi: [0],
+          tr: ['Jam atom baru yang sedang dikembangkan untuk satelit navigasi akan bekerja lebih baik daripada perangkat sebelumnya. Jam yang memuat maser hidrogen ini akan memakai rancangan rongga gelombang mikro baru agar ringkas dan ringan, serta teknik elektronik baru untuk menjaga kestabilan jangka panjang. Jam ini dapat memberikan informasi navigasi yang presisi karena simpangannya hanya satu detik dalam tiga juta tahun. Selisih waktu tibanya sinyal dari empat satelit di satu lokasi dapat dipakai untuk menghitung posisi lokasi itu hingga ketelitian beberapa yard.'] },
+        items: [
+          { ex: 1, q: 'From the passage, it can be inferred that which of the following characteristics of the clock mentioned will be most impressive?', qi: 'Dari bacaan dapat disimpulkan bahwa ciri jam manakah yang paling mengesankan?', o: ['Its compact size', 'Its weight', 'Its accuracy', 'Its ability to measure distance'], oi: ['Ukurannya yang ringkas', 'Bobotnya', 'Ketepatannya', 'Kemampuannya mengukur jarak'], k: 'C', w: 'Simpangan satu detik dalam tiga juta tahun menunjukkan ketepatan yang luar biasa.' },
+          { n: 6, q: 'It can be inferred from the passage that the new clock will be', qi: 'Dari bacaan dapat disimpulkan bahwa jam baru itu akan', o: ['long-lasting', 'harmful to humans', 'produced in great numbers', 'very attractive looking'], oi: ['tahan lama', 'berbahaya bagi manusia', 'diproduksi dalam jumlah besar', 'berpenampilan sangat menarik'], k: 'A', w: 'Teknik elektronik baru dipakai "to maintain long-term stability", sehingga jam itu dapat disimpulkan tahan lama.' },
+          { n: 7, q: 'According to the passage, signals from how many satellites will be used to calculate a position?', qi: 'Menurut bacaan, sinyal dari berapa satelit dipakai untuk menghitung posisi?', o: ['1', '2', '3', '4'], oi: ['1', '2', '3', '4'], k: 'D', w: '"Signals from four satellites arrive at one location."' },
+          { n: 8, q: 'What is the primary purpose of the passage?', qi: 'Apa tujuan utama bacaan ini?', o: ['To teach a lesson', 'To sell a product', 'To support a theory', 'To provide information'], oi: ['Memberi pelajaran moral', 'Menjual produk', 'Mendukung suatu teori', 'Memberikan informasi'], k: 'D', w: 'Bacaan menjelaskan fakta tentang jam atom baru tanpa membujuk atau berargumen.' },
+        ] },
+    ] },
+  ] },
+];
+
+// ---------- Render ----------
+function stem(it) {
+  let h = esc(it.q);
+  h = h.replace(/_{3,}/, '<span class="blank" aria-label="bagian kosong"></span>');
+  h = h.replace(/\[\[([^|\]]+)\|([A-D])\]\]/g, '<span class="u"><span class="uw">$1</span><span class="ul" aria-hidden="true">$2</span></span><span class="sr"> ($2)</span>');
+  h = h.replace(/\{\{([^}]+)\}\}/g, '<span class="uv">$1</span>');
+  return h;
+}
+const weOpts = (it) => [...it.q.matchAll(/\[\[([^|\]]+)\|([A-D])\]\]/g)].map((m) => m[1]);
+
+let uid = 0;
+function itemHtml(it) {
+  const id = `q${++uid}`;
+  const opts = it.we ? weOpts(it) : it.o;
+  it.opts = opts;
+  const label = it.ex ? '<span class="tagx">Contoh</span>' : `<span class="qn">${it.n}</span>`;
+  const head = it.ex ? `<p class="qh">${label}</p>` : `<p class="qh"><span class="sr">Soal </span>${label}</p>`;
+  return `<div class="item" id="${id}" data-id="${id}">${head}<p class="stem${it.we ? ' we' : ''}">${stem(it)}</p>
+<div class="opts" role="group" aria-label="Pilihan jawaban">${opts.map((o, i) => `<button type="button" class="opt" data-l="${L[i]}"><span class="ov" aria-hidden="true">${L[i]}</span><span class="tx">${esc(o)}</span><span class="mk"></span></button>`).join('')}</div>
+<div class="fb" hidden></div></div>`;
+}
+function fbHtml(it, chosen) {
+  const ok = chosen === it.k;
+  const keyTx = it.opts[L.indexOf(it.k)];
+  const tr = it.oi ? `<p><span class="lbl">Terjemahan pilihan</span></p><ol>${it.oi.map((o) => `<li>${esc(o)}</li>`).join('')}</ol>` : '';
+  return `<p class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Benar' : `Kurang tepat. Kunci: ${it.k}`}</p>
+${it.fix ? `<p><span class="lbl">Perbaikan</span>${esc(it.fix)}</p>` : `<p><span class="lbl">Kunci</span>(${it.k}) ${esc(keyTx)}</p>`}
+<p><span class="lbl">Pembahasan</span>${esc(it.w)}</p>
+<p><span class="lbl">Terjemahan</span>${esc(it.qi)}</p>${tr}`;
+}
+function scriptHtml(s, title) {
+  return `<details class="script"><summary>Transkrip dan terjemahan</summary>${s.map(([sp, en, id]) => `<p class="sl"><span class="sp">${SP[sp]}</span><span lang="en">${esc(en)}</span><span class="id">${esc(id)}</span></p>`).join('')}</details>`;
+}
+function passageHtml(p) {
+  const paras = [];
+  p.lines.forEach((l, i) => {
+    if (p.pi.includes(i)) paras.push([]);
+    const sep = /-$/.test(l) ? '' : ' ';
+    paras.at(-1).push(`<span class="ln"${(i + 1) % 5 === 0 ? ` data-n="${i + 1}"` : ''}>${esc(l)}</span>${sep}`);
+  });
+  return `<div class="psg"><div class="lines" lang="en" role="group" aria-label="Bacaan, bernomor baris">${paras.map((x) => `<p>${x.join('')}</p>`).join('')}</div><details class="trans"><summary>Terjemahan bacaan</summary>${p.tr.map((t) => `<p>${esc(t)}</p>`).join('')}</details></div>`;
+}
+
+const ITEMS = {};
+const SCRIPTS = {};
+function levelHtml(level, key) {
+  return level.map((sec) => `<h3>${esc(sec.title)}</h3>${sec.parts.map((part, pi) => {
+    const pid = `${key}-${sec.title.slice(8, 9)}-${pi}`;
+    const groups = part.groups.map((g, gi) => {
+      const gid = `${pid}-${gi}`;
+      const listen = !!g.s;
+      if (listen) SCRIPTS[gid] = g.s;
+      const items = g.items.map((it) => { const h = itemHtml(it); ITEMS[`q${uid}`] = it; return h; }).join('');
+      const playBtn = listen ? `<button type="button" class="btn play" data-g="${gid}">Dengarkan</button>` : '';
+      const headTitle = g.title || (listen ? '' : '');
+      const head = (headTitle || listen) ? `<div class="grp-h">${headTitle ? `<b>${esc(headTitle)}</b>` : '<b></b>'}${playBtn}</div>` : '';
+      return `<div class="grp">${head}${listen ? scriptHtml(g.s) : ''}${g.p ? passageHtml(g.p) : ''}${items}</div>`;
+    }).join('');
+    return `<div class="part" id="${pid}"><div class="part-h"><h4>${esc(part.title)}</h4><button type="button" class="btn reset" data-p="${pid}" disabled>Ulangi</button></div><p class="dir">${esc(part.dir)}</p>${groups}</div>`;
+  }).join('')}`).join('');
+}
+document.getElementById('level1').innerHTML = levelHtml(LEVEL1, 'l1');
+document.getElementById('level2').innerHTML = levelHtml(LEVEL2, 'l2');
+
+// ---------- Interaksi soal ----------
+document.addEventListener('click', (e) => {
+  const opt = e.target.closest('.opt');
+  if (opt) {
+    const box = opt.closest('.item');
+    if (box.dataset.done) return;
+    const it = ITEMS[box.dataset.id];
+    const chosen = opt.dataset.l;
+    box.dataset.done = '1';
+    box.querySelectorAll('.opt').forEach((b) => {
+      const l = b.dataset.l;
+      b.setAttribute('aria-disabled', 'true');
+      if (l === it.k) { b.classList.add('key'); b.querySelector('.mk').textContent = 'Kunci'; }
+      if (l === chosen) { b.classList.add('sel'); b.setAttribute('aria-pressed', 'true'); if (l !== it.k) { b.classList.add('no'); b.querySelector('.mk').textContent = 'Pilihan Anda'; } }
+    });
+    const fb = box.querySelector('.fb');
+    fb.innerHTML = fbHtml(it, chosen);
+    fb.hidden = false;
+    const part = box.closest('.part');
+    part.querySelector('.reset').disabled = false;
+    return;
+  }
+  const rs = e.target.closest('.reset');
+  if (rs) {
+    const part = document.getElementById(rs.dataset.p);
+    part.querySelectorAll('.item').forEach((box) => {
+      delete box.dataset.done;
+      box.querySelectorAll('.opt').forEach((b) => { b.className = 'opt'; b.removeAttribute('aria-disabled'); b.removeAttribute('aria-pressed'); b.querySelector('.mk').textContent = ''; });
+      const fb = box.querySelector('.fb'); fb.hidden = true; fb.innerHTML = '';
+    });
+    rs.disabled = true;
+    part.querySelector('.opt')?.focus();
+    return;
+  }
+  const pb = e.target.closest('.play');
+  if (pb) play(pb);
+});
+
+// ---------- Suara sintetis ----------
+const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+let playing = null;
+function pickVoices() {
+  const vs = (synth?.getVoices() || []).filter((v) => /^en/i.test(v.lang));
+  const us = vs.filter((v) => /en[-_]US/i.test(v.lang));
+  const pool = us.length ? us : vs;
+  const male = pool.find((v) => /david|guy|mark|male|daniel|alex|fred|christopher|eric|roger|steffan/i.test(v.name));
+  const female = pool.find((v) => /zira|aria|jenny|female|samantha|susan|michelle|ava|allison|google us english/i.test(v.name));
+  const fallback = pool[0] || null;
+  return { m: male || fallback, w: female || fallback, n: pool.find((v) => v !== male && v !== female) || fallback };
+}
+function stopAll() {
+  synth?.cancel();
+  if (playing) { playing.textContent = 'Dengarkan'; playing.classList.remove('on'); playing.removeAttribute('aria-pressed'); }
+  playing = null;
+}
+function play(btn) {
+  if (!synth) return;
+  if (playing === btn) { stopAll(); return; }
+  stopAll();
+  const lines = SCRIPTS[btn.dataset.g];
+  const v = pickVoices();
+  playing = btn;
+  btn.textContent = 'Berhenti';
+  btn.classList.add('on');
+  btn.setAttribute('aria-pressed', 'true');
+  lines.forEach(([sp, en], i) => {
+    const u = new SpeechSynthesisUtterance(en);
+    u.lang = 'en-US';
+    if (v[sp]) u.voice = v[sp];
+    u.rate = 0.95;
+    u.pitch = sp === 'm' ? 0.85 : sp === 'w' ? 1.15 : 1;
+    if (i === lines.length - 1) u.onend = () => { if (playing === btn) stopAll(); };
+    u.onerror = (ev) => { if (ev.error !== 'interrupted' && ev.error !== 'canceled' && playing === btn) { stopAll(); btn.textContent = 'Suara gagal diputar'; setTimeout(() => { if (!playing) btn.textContent = 'Dengarkan'; }, 3000); } };
+    synth.speak(u);
+  });
+}
+if (!synth) {
+  document.querySelectorAll('.play').forEach((b) => { b.disabled = true; });
+  document.getElementById('ttsNote').textContent = 'Rekaman asli tidak tersedia, dan peramban ini tidak mendukung pembacaan suara. Gunakan transkrip.';
+} else {
+  synth.getVoices();
+  if ('onvoiceschanged' in synth) synth.onvoiceschanged = () => synth.getVoices();
+  window.addEventListener('pagehide', () => synth.cancel());
+}
+
+// ---------- Tabel dan kalkulator skor ----------
+const ROWS = [[48, 50], [45, 47], [42, 44], [39, 41], [36, 38], [33, 35], [30, 32], [27, 29], [24, 26], [21, 23], [18, 20], [15, 17], [12, 14], [9, 11], [0, 8]];
+const CONV = {
+  s1: ['64-68', '59-62', '56-58', '54-56', '52-54', '51-52', '49-50', '48-49', '46-47', '45-46', '43-44', '40-42', '36-39', '32-33', '31'],
+  s2: [null, null, null, null, '63-68', '59-61', '56-58', '53-55', '50-52', '48-49', '45-47', '42-44', '38-40', '32-36', '31'],
+  s3: ['65-67', '62-64', '59-61', '57-58', '55-56', '53-54', '51-52', '49-50', '47-48', '44-46', '41-43', '37-40', '31-35', '31', '31'],
+};
+const MAX = { s1: 50, s2: 40, s3: 50 };
+const dash = (r) => r.replace('-', '–');
+document.getElementById('convBody').innerHTML = ROWS.map(([a, b], i) => `<tr><th scope="row">${a}–${b}</th>${['s1', 's2', 's3'].map((s) => `<td class="r">${CONV[s][i] ? dash(CONV[s][i]) : ''}</td>`).join('')}</tr>`).join('');
+function range(sec, n) {
+  let i = ROWS.findIndex(([a, b]) => n >= a && n <= b);
+  if (sec === 's2' && i < 4) i = 4;
+  const [lo, hi] = CONV[sec][i].split('-').map(Number);
+  return [lo, hi ?? lo];
+}
+const calc = document.getElementById('calc');
+const out = document.getElementById('calcOut');
+function update() {
+  const vals = {};
+  let empty = 0;
+  let bad = [];
+  for (const s of ['s1', 's2', 's3']) {
+    const inp = calc.elements[s];
+    const raw = inp.value.trim();
+    inp.removeAttribute('aria-invalid');
+    if (raw === '') { empty++; continue; }
+    const n = Number(raw);
+    if (!Number.isInteger(n) || n < 0 || n > MAX[s]) { bad.push(inp); inp.setAttribute('aria-invalid', 'true'); continue; }
+    vals[s] = n;
+  }
+  if (bad.length) { out.innerHTML = `<p class="warn">Isi bilangan bulat 0–${bad.map((b) => MAX[b.name]).join(' atau 0–')} pada kolom yang ditandai.</p>`; return; }
+  if (empty) { out.innerHTML = '<p class="note">Isi jumlah jawaban benar ketiga bagian.</p>'; return; }
+  const r = ['s1', 's2', 's3'].map((s) => range(s, vals[s]));
+  const lo = r.reduce((t, x) => t + x[0], 0), hi = r.reduce((t, x) => t + x[1], 0);
+  const tlo = Math.round(lo * 10 / 3), thi = Math.round(hi * 10 / 3);
+  out.innerHTML = `<p>Skor konversi: ${r.map((x) => (x[0] === x[1] ? x[0] : `${x[0]}–${x[1]}`)).join(', ')}. Jumlah ${lo === hi ? lo : `${lo}–${hi}`}.</p><span class="big">${tlo === thi ? tlo : `${tlo}–${thi}`}</span><p class="note">Perkiraan rentang skor total</p>`;
+}
+calc.addEventListener('input', update);
+calc.addEventListener('submit', (e) => { e.preventDefault(); update(); });
+update();
+
+// ---------- Daftar isi ----------
+const chs = [...document.querySelectorAll('section.ch')];
+const tocHtml = chs.map((s) => `<li><a href="#${s.id}">${esc(s.querySelector('h2').textContent)}</a></li>`).join('');
+document.getElementById('tocList').innerHTML = tocHtml;
+document.getElementById('tocListM').innerHTML = tocHtml;
+document.getElementById('tocListM').addEventListener('click', (e) => { if (e.target.closest('a')) e.currentTarget.closest('details').open = false; });
+const links = [...document.querySelectorAll('#tocList a')];
+if ('IntersectionObserver' in window) {
+  const seen = new Map();
+  const io = new IntersectionObserver((es) => {
+    es.forEach((en) => seen.set(en.target.id, en.isIntersecting));
+    const cur = chs.find((s) => seen.get(s.id));
+    if (cur) links.forEach((a) => a.setAttribute('aria-current', String(a.getAttribute('href') === `#${cur.id}`)));
+  }, { rootMargin: '0px 0px -70% 0px' });
+  chs.forEach((s) => io.observe(s));
+}
+})();
+</script>
+</body>
+</html>

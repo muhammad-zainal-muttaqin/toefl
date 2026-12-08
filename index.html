@@ -237,7 +237,7 @@ const answered = (r) => Object.keys(r.a || {}).length;
 function homeView() {
   const tests = T.tests.map((t) => `<section class="test"><h2>${esc(t.title)}</h2>${t.sections.map((s) => secRow(SEC[s.id])).join('')}</section>`).join('');
   const warn = storeOk ? '' : '<p class="warn">Riwayat tidak dapat disimpan di peramban ini. Latihan tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
-  return `<header class="cover"><div class="band wrap"><h1 tabindex="-1">Latihan TOEFL</h1></div></header><main class="band wrap">${warn}${tests}</main>`;
+  return `<header class="cover"><div class="band wrap"><h1 tabindex="-1">Latihan TOEFL</h1><a class="btn" href="materi.html">Materi</a></div></header><main class="band wrap">${warn}${tests}</main>`;
 }
 
 function secRow(s) {
