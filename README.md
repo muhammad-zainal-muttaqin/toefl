@@ -1,6 +1,6 @@
 # Latihan TOEFL
 
-Halaman `materi.html` memuat terjemahan buku panduan peserta TOEFL ITP, kiat belajar, contoh soal Level 1 dan Level 2 dengan pembahasan, serta kalkulator skor tes latihan.
+Halaman `materi.html` memuat kisi-kisi TOEFL ITP yang disusun dari pola soal Mock Test 1–16 dan tes latihan resmi ETS, terjemahan buku panduan peserta TOEFL ITP, kiat belajar, contoh soal Level 1 dan Level 2 dengan pembahasan, serta kalkulator skor tes latihan.
 
 Situs ini memuat 16 paket latihan TOEFL ITP. Setiap paket berisi 40 soal Structure & Written Expression dan 50 soal Reading. Mode Latihan menampilkan pembahasan setelah soal dijawab. Mode Simulasi menggunakan batas waktu dan menampilkan hasil setelah pengumpulan.
 
