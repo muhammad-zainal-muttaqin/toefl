@@ -221,22 +221,23 @@ const optText = (it, l) => it.opts[L.indexOf(l)];
 const keyText = (it) => (it.free ? '' : ` Kunci: ${it.key} (${esc(optText(it, it.key))}).`);
 
 let storeOk = true;
-let store = { hist: {}, run: null, last: null };
+let store = { hist: {}, runs: {}, active: null, exp: {}, last: null };
 let view = { name: 'home' };
+const runKey = (sec, mode) => `${sec}|${mode}`;
+const activeRun = () => (store.active ? store.runs[store.active] : null);
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch { storeOk = false; } };
 const load = () => { try { const raw = localStorage.getItem(KEY); if (raw) store = { ...store, ...JSON.parse(raw) }; } catch { storeOk = false; } };
-const R = () => (view.review ? store.last : store.run);
+const R = () => (view.review ? store.last : activeRun());
 
 const clock = (ms) => { const t = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; };
 const dur = (ms) => { const t = Math.round(ms / 1000), m = Math.floor(t / 60), s = t % 60; return m ? `${m} menit ${s} detik` : `${s} detik`; };
 const strip = (res) => `<div class="strip" aria-hidden="true">${[...res].map((c) => `<i${c === '1' ? ' class="k"' : ''}></i>`).join('')}</div>`;
+const answered = (r) => Object.keys(r.a || {}).length;
 
 function homeView() {
-  const r = store.run;
-  const resume = r ? `<div class="resume"><p>Belum selesai: <b>${esc(SEC[r.sec].test)}, ${esc(SEC[r.sec].title)}</b> (${MODE[r.mode]}), soal ${r.i + 1} dari ${r.ns.length}${r.mode === 'simulasi' ? `, sisa waktu ${clock(r.left)}` : ''}.</p><div class="acts"><button class="btn pri" data-act="resume">Lanjutkan</button><button class="btn" data-act="discard">Buang</button></div></div>` : '';
   const tests = T.tests.map((t) => `<section class="test"><h2>${esc(t.title)}</h2>${t.sections.map((s) => secRow(SEC[s.id])).join('')}</section>`).join('');
   const warn = storeOk ? '' : '<p class="warn">Riwayat tidak dapat disimpan di peramban ini. Latihan tetap berjalan, tetapi hasilnya hilang saat halaman ditutup.</p>';
-  return `<header class="cover"><div class="band wrap"><h1 tabindex="-1">Latihan TOEFL</h1>${resume}</div></header><main class="band wrap">${warn}${tests}</main>`;
+  return `<header class="cover"><div class="band wrap"><h1 tabindex="-1">Latihan TOEFL</h1></div></header><main class="band wrap">${warn}${tests}</main>`;
 }
 
 function secRow(s) {
@@ -244,21 +245,31 @@ function secRow(s) {
   const last = h.at(-1);
   const full = h.filter((x) => x.full);
   const best = full.length ? Math.max(...full.map((x) => x.score)) : null;
+  const rl = store.runs[runKey(s.id, 'latihan')];
+  const rs = store.runs[runKey(s.id, 'simulasi')];
+  const prog = [
+    rl ? `<p>Progres Latihan: <b>${answered(rl)}/${rl.ns.length}</b> dijawab</p>` : '',
+    rs ? `<p>Progres Simulasi: <b>${answered(rs)}/${rs.ns.length}</b> dijawab, sisa ${clock(rs.left)}</p>` : '',
+  ].filter(Boolean).join('');
   const hist = last
     ? `<p>Terakhir ${last.score}/${last.total} (${MODE[last.mode]})${best !== null ? `, terbaik ${best}/${s.items.length}` : ''}</p>${full.length ? strip(full.at(-1).res) : ''}`
-    : '<p class="mut">Belum dikerjakan</p>';
+    : (prog ? '' : '<p class="mut">Belum dikerjakan</p>');
+  const latLabel = rl ? `Latihan (${answered(rl)}/${rl.ns.length})` : 'Latihan';
+  const simLabel = rs ? `Simulasi (${answered(rs)}/${rs.ns.length})` : `Simulasi ${s.minutes} menit`;
+  const resetBtn = rl || rs ? `<button class="btn" data-act="reset" data-sec="${s.id}">Reset progres</button>` : '';
   const again = store.last && store.last.sec === s.id ? `<button class="btn" data-act="result">Hasil terakhir</button>` : '';
-  return `<div class="row"><div><h3>${esc(s.title)}</h3><p class="meta">${s.items.length} soal, ${s.minutes} menit</p></div><div>${hist}</div><div class="acts"><button class="btn" data-act="start" data-sec="${s.id}" data-mode="latihan">Latihan</button><button class="btn pri" data-act="start" data-sec="${s.id}" data-mode="simulasi">Simulasi ${s.minutes} menit</button>${again}</div></div>`;
+  return `<div class="row"><div><h3>${esc(s.title)}</h3><p class="meta">${s.items.length} soal, ${s.minutes} menit</p></div><div>${prog}${hist}</div><div class="acts"><button class="btn" data-act="start" data-sec="${s.id}" data-mode="latihan">${latLabel}</button><button class="btn pri" data-act="start" data-sec="${s.id}" data-mode="simulasi">${simLabel}</button>${resetBtn}${again}</div></div>`;
 }
 
 
 function runView() {
   const r = R(), s = SEC[r.sec];
   const rd = !!s.passages;
+  const reset = view.review ? '' : '<button class="btn sm" data-act="resetrun">Reset</button>';
   const done = view.review ? '' : `<button class="btn sm pri" data-act="finish">${r.mode === 'simulasi' ? 'Kumpulkan' : 'Selesai'}</button>`;
   const timer = r.mode === 'simulasi' && !view.review ? '<p class="clock" id="clock" role="timer" aria-label="Sisa waktu"></p>' : '';
   const psg = rd ? `<section class="psg" id="psg" aria-labelledby="psgT"><div class="psg-h"><h2 id="psgT"></h2><button class="btn sm only-narrow" data-act="psg" aria-expanded="true" aria-controls="psgB">Sembunyikan</button></div><div class="psg-body" id="psgB" tabindex="0"></div></section>` : '';
-  return `<header class="bar"><div class="bar-in"><button class="btn sm" data-act="quit">${view.review ? 'Ke hasil' : 'Keluar'}</button><p class="where"><b>${esc(s.title)}</b><span>${esc(s.test)}, ${view.review ? 'tinjauan' : MODE[r.mode]}</span></p><p class="count" id="count"></p>${timer}${done}</div></header><main class="run ${rd ? 'rd' : 'sw'}">${psg}<section class="q" id="q" aria-labelledby="qh"></section><section class="sheet" aria-labelledby="shT"><h2 id="shT">Lembar jawaban</h2><div class="grid" id="grid"></div></section></main><p class="sr" id="live" aria-live="polite"></p>`;
+  return `<header class="bar"><div class="bar-in"><button class="btn sm" data-act="quit">${view.review ? 'Ke hasil' : 'Keluar'}</button><p class="where"><b>${esc(s.title)}</b><span>${esc(s.test)}, ${view.review ? 'tinjauan' : MODE[r.mode]}</span></p><p class="count" id="count"></p>${timer}${reset}${done}</div></header><main class="run ${rd ? 'rd' : 'sw'}">${psg}<section class="q" id="q" aria-labelledby="qh"></section><section class="sheet" aria-labelledby="shT"><h2 id="shT">Lembar jawaban</h2><div class="grid" id="grid"></div></section></main><p class="sr" id="live" aria-live="polite"></p>`;
 }
 
 function revealed(r, n) { return view.review || view.name === 'result' || (r.mode === 'latihan' && !!r.a[n]); }
@@ -278,7 +289,6 @@ function feedback(it, a, preview = false) {
   return `<p class="verdict${preview ? '' : good ? ' ok' : ' no'}">${verdict}</p>${it.fix ? `<p><b>Perbaikan:</b> ${esc(it.fix)}</p>` : ''}${it.why && !it.more ? `<p>${esc(it.why)}</p>` : ''}${it.note ? `<p class="note">${esc(it.note)}</p>` : ''}`;
 }
 
-const EXP = {};
 const fill = (e) => e.q.replace(/_{3,}/, e.opts[L.indexOf(e.key)]);
 
 const GRAM_SYM = [
@@ -402,7 +412,7 @@ function annHTML(segs) {
 }
 
 function exHTML(id, e, k) {
-  const a = EXP[`${id}|${k}`];
+  const a = store.exp[`${id}|${k}`];
   const opts = e.opts.map((o, j) => {
     const l = L[j], ok = a && l === e.key, no = a === l && l !== e.key;
     return `<button class="xo${ok ? ' ok' : ''}${no ? ' no' : ''}" data-act="expick" data-k="${k}" data-l="${l}" aria-pressed="${a === l}"${a ? ' aria-disabled="true"' : ''}><span class="ov" aria-hidden="true">${l}</span><span class="tx"><span class="sr">${l}. </span>${esc(o)}</span></button>`;
@@ -500,9 +510,10 @@ function paintSheet() {
 
 function paintClock() {
   const el = document.getElementById('clock');
-  if (!el || !store.run) return;
-  el.textContent = clock(store.run.left);
-  el.classList.toggle('low', store.run.left < 300000);
+  const r = activeRun();
+  if (!el || !r) return;
+  el.textContent = clock(r.left);
+  el.classList.toggle('low', r.left < 300000);
 }
 
 function resultView() {
@@ -546,14 +557,28 @@ function show(v) {
   app.querySelector('#qh, h1')?.focus({ preventScroll: true });
 }
 
-function startRun(id, mode, ns) {
+function startRun(id, mode, ns, fresh = false) {
   const s = SEC[id];
+  const key = runKey(id, mode);
+  if (!fresh && !ns && store.runs[key]) {
+    store.active = key;
+    save();
+    show({ name: 'run' });
+    return;
+  }
   const nums = ns || s.items.map((it) => it.n);
   const run = { sec: id, mode, ns: nums, i: 0, a: {}, spent: 0 };
   if (mode === 'simulasi') run.left = Math.ceil(s.minutes * nums.length / s.items.length) * 60000;
-  store.run = run;
+  store.runs[key] = run;
+  store.active = key;
   save();
   show({ name: 'run' });
+}
+
+function clearExp(secId) {
+  for (const k of Object.keys(store.exp)) {
+    if (k.startsWith(`${secId}|`)) delete store.exp[k];
+  }
 }
 
 function pick(l) {
@@ -584,7 +609,7 @@ function goTo(i) {
 }
 
 function finish(timeout) {
-  const r = store.run;
+  const r = activeRun();
   if (!r) return;
   const s = SEC[r.sec];
   const res = r.ns.map((n) => (right(s.byN[n], r.a[n]) ? '1' : '0')).join('');
@@ -594,7 +619,8 @@ function finish(timeout) {
   h.push({ at: Date.now(), score: r.score, total: r.ns.length, mode: r.mode, full: r.ns.length === s.items.length, res });
   store.hist[r.sec] = h.slice(-30);
   store.last = r;
-  store.run = null;
+  delete store.runs[runKey(r.sec, r.mode)];
+  store.active = null;
   save();
   if (dlg.open) dlg.close();
   show({ name: 'result' });
@@ -612,17 +638,34 @@ document.getElementById('dlgNo').addEventListener('click', () => dlg.close());
 document.getElementById('dlgOk').addEventListener('click', () => { dlg.close(); const f = onOk; onOk = null; f && f(); });
 
 const ACT = {
-  start: (b) => {
-    const go = () => startRun(b.dataset.sec, b.dataset.mode);
-    store.run ? ask('Latihan yang belum selesai akan dibuang. Mulai yang baru?', 'Mulai baru', go) : go();
+  start: (b) => startRun(b.dataset.sec, b.dataset.mode),
+  reset: (b) => {
+    const sec = b.dataset.sec;
+    ask('Reset progres latihan dan simulasi pada bagian ini?', 'Reset progres', () => {
+      delete store.runs[runKey(sec, 'latihan')];
+      delete store.runs[runKey(sec, 'simulasi')];
+      if (store.active && store.active.startsWith(`${sec}|`)) store.active = null;
+      clearExp(sec);
+      save();
+      render();
+    });
   },
-  resume: () => show({ name: 'run' }),
-  discard: () => ask('Buang latihan yang belum selesai?', 'Buang', () => { store.run = null; save(); render(); }),
-  quit: () => { if (!view.review) save(); show({ name: view.review ? 'result' : 'home' }); },
-  home: () => show({ name: 'home' }),
+  resetrun: () => {
+    const r = activeRun();
+    if (!r) return;
+    ask(`Reset progres ${MODE[r.mode]} ini dan mulai ulang dari soal 1?`, 'Reset', () => {
+      if (r.mode === 'latihan') clearExp(r.sec);
+      startRun(r.sec, r.mode, null, true);
+    });
+  },
+  quit: () => {
+    if (!view.review) { store.active = null; save(); }
+    show({ name: view.review ? 'result' : 'home' });
+  },
+  home: () => { store.active = null; save(); show({ name: 'home' }); },
   result: () => show({ name: 'result' }),
   finish: () => {
-    const r = store.run;
+    const r = activeRun();
     const blank = r.ns.filter((n) => !r.a[n]).length;
     ask(blank ? `${blank} soal belum dijawab. Kumpulkan sekarang?` : 'Kumpulkan dan lihat hasil?', 'Kumpulkan', () => finish(false));
   },
@@ -639,14 +682,15 @@ const ACT = {
     b.setAttribute('aria-expanded', String(!shut));
     b.textContent = shut ? 'Tampilkan' : 'Sembunyikan';
   },
-  retry: () => { const r = store.last, s = SEC[r.sec]; startRun(r.sec, r.mode, r.ns.filter((n) => !right(s.byN[n], r.a[n]))); },
-  again: () => { const r = store.last; startRun(r.sec, r.mode, r.ns); },
+  retry: () => { const r = store.last, s = SEC[r.sec]; startRun(r.sec, r.mode, r.ns.filter((n) => !right(s.byN[n], r.a[n])), true); },
+  again: () => { const r = store.last; startRun(r.sec, r.mode, r.ns, true); },
   review: (b) => { store.last.i = Number(b.dataset.i); show({ name: 'run', review: true }); },
   expick: (b) => {
     const r = R(), s = SEC[r.sec], n = r.ns[r.i], k = Number(b.dataset.k);
     const id = `${s.id}|${n}|${k}`;
-    if (EXP[id]) return;
-    EXP[id] = b.dataset.l;
+    if (store.exp[id]) return;
+    store.exp[id] = b.dataset.l;
+    save();
     keepFocus(() => paintQ());
     const e = s.byN[n].more.ex[k];
     document.getElementById('live').textContent = b.dataset.l === e.key ? `Contoh ${k + 1} benar.` : `Contoh ${k + 1} belum tepat, jawabannya ${e.key}.`;
@@ -672,7 +716,7 @@ let tick = performance.now(), ticks = 0;
 setInterval(() => {
   const now = performance.now(), dt = now - tick;
   tick = now;
-  const r = store.run;
+  const r = activeRun();
   if (view.name !== 'run' || view.review || !r) return;
   r.spent += dt;
   if (r.mode === 'simulasi') {
@@ -682,7 +726,7 @@ setInterval(() => {
   }
   if (++ticks % 5 === 0) save();
 }, 1000);
-const flush = () => { if (store.run) save(); };
+const flush = () => { if (activeRun()) save(); };
 addEventListener('pagehide', flush);
 document.addEventListener('visibilitychange', () => document.hidden && flush());
 
@@ -691,8 +735,20 @@ if (hot && hot.snapshot) hot.snapshot(() => store);
 const start = (data) => {
   if (data && data.hist) store = { ...store, ...data };
   else load();
-  if (store.run && !SEC[store.run.sec]) store.run = null;
+  if (!store.runs || typeof store.runs !== 'object') store.runs = {};
+  if (!store.exp || typeof store.exp !== 'object') store.exp = {};
+  if (store.run && SEC[store.run.sec]) {
+    const k = runKey(store.run.sec, store.run.mode);
+    if (!store.runs[k]) store.runs[k] = store.run;
+    if (!store.active) store.active = k;
+  }
+  delete store.run;
+  for (const k of Object.keys(store.runs)) {
+    if (!store.runs[k] || !SEC[store.runs[k].sec]) delete store.runs[k];
+  }
+  if (store.active && !store.runs[store.active]) store.active = null;
   if (store.last && !SEC[store.last.sec]) store.last = null;
+  if (activeRun()) view = { name: 'run' };
   render();
 };
 hot && hot.ready ? hot.ready(start) : start(hot && hot.data);
