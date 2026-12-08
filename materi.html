@@ -143,17 +143,32 @@ tfoot td,tfoot th{font-weight:700;border-top:1.5px solid var(--edge)}
 .warn{color:var(--no);font:600 15px var(--sans)}
 
 /* Kisi-kisi */
-.basis{font-size:16px;color:var(--mut)}
+
 .nw{white-space:nowrap}
 @media(max-width:620px){.t3 th,.t3 td{padding:9px 10px}}
 .sum li{margin-bottom:10px}
-.topics{list-style:none;margin:10px 0 22px;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;max-width:none}
-.topics li{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-.topics h5{margin:0;font:700 17px/1.35 var(--sans);text-wrap:balance}
-.topics .term{font-weight:500;font-size:14px;color:var(--mut)}
-.topics p{margin:6px 0 0;font-size:16px;line-height:1.6}
-.topics .ex{padding:8px 12px;border-radius:6px;background:var(--bg)}
-.topics .meta{font:600 13px var(--sans);color:var(--mut)}
+.topic{margin:0 0 16px;padding:16px 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.topic h5{margin:0;font:700 18px/1.35 var(--sans);text-wrap:balance}
+.topic .term{font-weight:500;font-size:15px;color:var(--mut)}
+.topic .meta{margin:4px 0 10px;font:600 13px var(--sans);color:var(--mut)}
+.topic ul{margin:0 0 12px;font-size:16px;line-height:1.6}
+.topic li{margin-bottom:4px}
+.topic .ex{margin:8px 0 0;padding:8px 12px;border-radius:6px;background:var(--bg);font-size:16px;line-height:1.6}
+.topic .trap{margin:10px 0 0;font-size:15px;line-height:1.55;color:var(--mut)}
+.how{margin:8px 0 22px;max-width:66ch}
+.how dt{font:700 16px var(--sans);margin-top:12px}
+.how dd{margin:2px 0 0;font-size:16px;line-height:1.6}
+.cols{columns:2 260px;column-gap:28px;max-width:none}
+.cols li{break-inside:avoid}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 20px;margin:10px 0 18px}
+.vgrid div{display:flex;flex-wrap:wrap;gap:0 6px;padding:7px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+.vgrid dt{font-weight:700}
+.vgrid dd{margin:0;color:var(--mut)}
+.vgrid dd::before{content:"= "}
+.more-d{margin:0 0 24px}
+.ux th[scope=row]{width:44%}
+th .no{display:block;margin-top:2px;font-weight:500;color:var(--mut)}
+.more-d summary{display:flex;align-items:center;min-height:48px;font:700 16px var(--sans);color:var(--acc2);cursor:pointer}
 s{color:var(--no);text-decoration-thickness:2px}
 ins{color:var(--ok);text-decoration:none;font-weight:600;box-shadow:inset 0 -2px var(--ok)}
 .lvls{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:12px 0 22px}
@@ -166,7 +181,7 @@ ins{color:var(--ok);text-decoration:none;font-weight:600;box-shadow:inset 0 -2px
 .basis-d{margin:18px 0 8px;border-top:1px solid var(--line)}
 .basis-d summary{display:flex;align-items:center;min-height:48px;font:700 16px var(--sans);color:var(--acc2)}
 .basis-d ul{font-size:16px}
-@media(min-width:760px){.topics,.lvls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:760px){.lvls{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Kalkulator */
 .calc{margin:18px 0 24px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .calc h4{margin:0 0 12px}
@@ -222,189 +237,517 @@ body{font-size:17px}
 
 <section class="ch" id="kisi-kisi">
 <h2>Kisi-kisi TOEFL berdasarkan pola soal terbaru 2026</h2>
-<p class="basis">Disusun dari 640 soal Structure and Written Expression pada Mock Test 1–16, 80 soal Structure, 98 soal Reading, dan 100 soal Listening dari tes latihan resmi ETS, serta deskriptor skor ETS 2025. Format TOEFL ITP Level 1 tidak berubah pada 2026; pembaruan ETS tahun 2026 hanya berlaku untuk TOEFL iBT.</p>
-
-<h3>Ringkasan</h3>
-<ol class="num sum">
-  <li><b>Tidak ada kisi-kisi per nomor.</b> Yang tetap hanya pembagiannya: nomor 1–15 melengkapi kalimat (Structure) dan nomor 16–40 mencari bagian yang salah (Written Expression). Topik tata bahasa berpindah-pindah di setiap paket.</li>
-  <li><b>Grammar: kuasai enam topik inti dulu,</b> yaitu kalimat penjelas benda, kelengkapan subjek dan kata kerja, bentuk kata, bentuk kata kerja, struktur sejajar, dan kata sambung. Keenamnya sering muncul baik di paket latihan maupun di soal resmi.</li>
-  <li><b>Reading: perbanyak kosakata akademik.</b> Pada soal resmi, 31 dari 98 soal Reading menanyakan sinonim kata (<span class="en">closest in meaning to</span>). Soal pertama setiap bacaan biasanya menanyakan ide pokok (8 dari 10 bacaan).</li>
-  <li><b>Listening: latih makna tersirat.</b> Pada Part A, 27 dari 60 soal resmi menanyakan maksud tersirat (<span class="en">imply</span>, <span class="en">inferred</span>) dan 22 soal menanyakan maksud ucapan (<span class="en">mean</span>). Soal pertama setiap percakapan panjang dan ceramah selalu menanyakan topik atau tujuan.</li>
-  <li><b>Target skor:</b> skor total minimum B1 adalah 433, B2 543, dan C1 620. Rencana belajar per tingkat ada di bawah.</li>
-</ol>
-
-<h3>Structure and Written Expression</h3>
-<p>Pada 16 paket latihan, nomor 1–15 paling sering menguji klausa: kalimat penjelas benda, kelengkapan subjek dan kata kerja, kata sambung, inversi, dan perbandingan. Nomor 16–40 paling sering menguji bentuk kata, kesesuaian subjek dan kata kerja, struktur sejajar, bentuk kata kerja, kata ganti, serta tunggal-jamak. Kecenderungan ini tidak berlaku pasti untuk nomor tertentu.</p>
-<p>Topik di bawah dikelompokkan menurut konsistensinya di dua sumber: persentase pada 640 soal paket latihan dan jumlah pada 80 soal resmi ETS. Setiap contoh berasal dari soal resmi.</p>
-
-<h4>Tingkat 1: paling konsisten</h4>
-<ol class="topics">
-  <li><h5>Kalimat penjelas benda <span class="term">(klausa relatif dan partisipel)</span></h5>
-    <p>Ciri: pilihan berisi <i>who, which, that, whose</i>, atau kata kerja <i>-ing/-ed</i> sesudah nomina.</p>
-    <p class="ex en">… were people <s>of whose</s> <ins>whose</ins> culture was highly oriented toward music and dance.</p>
-    <p class="meta">Paket 12% · resmi 12 dari 80</p></li>
-  <li><h5>Kelengkapan subjek dan kata kerja <span class="term">(kelengkapan klausa)</span></h5>
-    <p>Ciri: kalimat rumpang belum punya subjek atau kata kerja utama; pilihan berbeda pada ada atau tidaknya subjek dan kata kerja.</p>
-    <p class="ex en">Long before the advent of written literature, <ins>people recorded</ins> their myths and stories in oral poems …</p>
-    <p class="meta">Paket 7% · resmi 9 dari 80</p></li>
-  <li><h5>Bentuk kata <span class="term">(word form)</span></h5>
-    <p>Ciri: kata berakar sama dengan kelas kata yang salah, misalnya adverbia di depan nomina.</p>
-    <p class="ex en">… formerly constituted a <s>seriously</s> <ins>serious</ins> barrier to east-west trade.</p>
-    <p class="meta">Paket 7% · resmi 8 dari 80</p></li>
-  <li><h5>Bentuk dan kala kata kerja <span class="term">(termasuk pasif)</span></h5>
-    <p>Ciri: bentuk <i>-ing</i>, <i>-ed</i>, atau bentuk ketiga sesudah <i>be/have</i>; kalimat pasif tanpa <i>be</i>.</p>
-    <p class="ex en">… the peanut is said to <s>have introduced</s> <ins>have been introduced</ins> to North America by early explorers.</p>
-    <p class="meta">Paket 7% · resmi 5 dari 80</p></li>
-  <li><h5>Struktur sejajar <span class="term">(parallel structure)</span></h5>
-    <p>Ciri: daftar dengan <i>and</i> atau <i>or</i> yang salah satu unsurnya berbeda kelas kata.</p>
-    <p class="ex en">In terms of its size, influence, and <s>visible</s> <ins>visibility</ins>, the corporation has become …</p>
-    <p class="meta">Paket 6% · resmi 5 dari 80</p></li>
-  <li><h5>Kata sambung dan klausa keterangan <span class="term">(klausa adverbial)</span></h5>
-    <p>Ciri: <i>because, although, despite, so, while</i>; konjungsi diikuti klausa, preposisi diikuti nomina.</p>
-    <p class="ex en">Earth's atmosphere is in perpetual motion <s>because</s> <ins>because of</ins> differences in solar heating …</p>
-    <p class="meta">Paket 6% · resmi 5 dari 80</p></li>
-</ol>
-
-<h4>Tingkat 2: sering, dengan frekuensi berbeda antarsumber</h4>
-<ol class="topics">
-  <li><h5>Kesesuaian subjek dan kata kerja <span class="term">(subject-verb agreement)</span></h5>
-    <p>Ciri: subjek dan kata kerja terpisah frasa panjang, sehingga jumlahnya tidak cocok.</p>
-    <p class="ex en">… in which the growth of microorganisms <s>are</s> <ins>is</ins> inhibited.</p>
-    <p class="meta">Paket 7% · resmi 3 dari 80</p></li>
-  <li><h5>Preposisi <span class="term">(preposisi dan pasangan tetapnya)</span></h5>
-    <p>Ciri: pilihan berbeda pada <i>in/on/at/of/to</i>, atau pasangan tetap seperti <i>between … and</i>.</p>
-    <p class="ex en"><s>Among</s> <ins>Between</ins> 1963 and 1965 United States manufacturers of detergents …</p>
-    <p class="meta">Paket 3% · resmi 8 dari 80</p></li>
-  <li><h5>Urutan terbalik <span class="term">(inversi)</span></h5>
-    <p>Ciri: kalimat diawali <i>Not until, Only, Never, Seldom</i>; kata kerja bantu mendahului subjek.</p>
-    <p class="ex en">Not until the 1820s <ins>did physical education become</ins> part of the curriculum …</p>
-    <p class="meta">Paket 8% · resmi 2 dari 80</p></li>
-  <li><h5>Perbandingan <span class="term">(komparatif dan superlatif)</span></h5>
-    <p>Ciri: <i>-er, more, the most, as … as</i>.</p>
-    <p class="ex en">In their designs the Shakers always sought <ins>the simplest solution</ins> to a problem …</p>
-    <p class="meta">Paket 7% · resmi 2 dari 80</p></li>
-  <li><h5>Artikel dan penentu jumlah <span class="term">(determiner)</span></h5>
-    <p>Ciri: <i>much/many, few/little, a/an/the</i> di depan nomina.</p>
-    <p class="ex en">… to provide <s>many</s> <ins>much</ins> of its forward propulsion.</p>
-    <p class="meta">Paket 4% · resmi 5 dari 80</p></li>
-  <li><h5>Tunggal dan jamak <span class="term">(singular/plural)</span></h5>
-    <p>Ciri: penanda jumlah seperti <i>a series of, several, many</i>, atau angka, diikuti nomina tunggal.</p>
-    <p class="ex en">Boston began a series of urban renewal <s>project</s> <ins>projects</ins> during the 1960s …</p>
-    <p class="meta">Paket 4% · resmi 3 dari 80</p></li>
-</ol>
-
-<h4>Tingkat 3: lebih jarang</h4>
+<h3>Peta soal</h3>
 <div class="tbl">
-<table class="t3">
-<thead><tr><th scope="col">Topik</th><th scope="col">Contoh resmi</th><th class="r" scope="col">Paket · resmi</th></tr></thead>
+<table>
+<thead><tr><th scope="col">Bagian</th><th scope="col">Bentuk soal</th><th scope="col">Yang paling sering diuji</th></tr></thead>
 <tbody>
-<tr><th scope="row">Klausa sebagai benda (<i>that, what, whether</i>)</th><td class="en">… which means <ins>that they do not live</ins> in colonies</td><td class="r nw">5% · 1</td></tr>
-<tr><th scope="row">Kata ganti</th><td class="en">… more than six million items in <s>itself</s> <ins>its</ins> collections</td><td class="r nw">4% · 1</td></tr>
-<tr><th scope="row">Pasangan penghubung (<i>neither … nor</i>)</th><td class="en">neither have to be spelled the same way <ins>nor</ins> look alike</td><td class="r nw">3% · 2</td></tr>
-<tr><th scope="row">Gerund dan infinitif</th><td class="en"><s>Write</s> <ins>Writing</ins> poetry is a craft …</td><td class="r nw">3% · 1</td></tr>
-<tr><th scope="row">Pilihan kata dan kata berlebih</th><td class="en">objects that are <s>too much far</s> <ins>too far</ins> away</td><td class="r nw">3% · 2</td></tr>
-<tr><th scope="row">Keterangan nama (aposisi)</th><td class="en">Carbohydrates, <ins>one</ins> of the three principal constituents of food, …</td><td class="r nw">2% · 2</td></tr>
-<tr><th scope="row">Urutan kata</th><td class="en">a single <s>definition formal</s> <ins>formal definition</ins></td><td class="r nw">2% · 4</td></tr>
-<tr><th scope="row">Modal dan pengandaian</th><td>Tidak ada pada soal resmi</td><td class="r nw">1% · 0</td></tr>
+<tr><th scope="row">Listening Part A<span class="no">No. 1–30</span></th><td>Percakapan pendek, satu soal</td><td>Makna tersirat, maksud ucapan, <i>idiom</i>, saran, tindakan berikutnya</td></tr>
+<tr><th scope="row">Listening Part B<span class="no">No. 31–37</span></th><td>2 percakapan panjang</td><td>Topik percakapan, detail</td></tr>
+<tr><th scope="row">Listening Part C<span class="no">No. 38–50</span></th><td>3 ceramah</td><td>Topik atau tujuan ceramah, detail</td></tr>
+<tr><th scope="row">Structure<span class="no">No. 1–15</span></th><td>Melengkapi kalimat</td><td><i>Adjective clause</i>, kelengkapan <i>subject-verb</i>, <i>adverb clause</i>, <i>inversion</i>, <i>comparison</i></td></tr>
+<tr><th scope="row">Written Expression<span class="no">No. 16–40</span></th><td>Mencari bagian yang salah</td><td><i>Subject-verb agreement</i>, <i>word form</i>, <i>parallel structure</i>, <i>verb form</i>, <i>pronoun</i></td></tr>
+<tr><th scope="row">Reading<span class="no">No. 1–50</span></th><td>5 bacaan, sekitar 10 soal per bacaan</td><td><i>Vocabulary</i>, detail, <i>inference</i>, <i>main idea</i>, <i>reference</i></td></tr>
 </tbody>
 </table>
+</div>
+
+<h3>Prioritas belajar</h3>
+<ol class="num sum">
+  <li><b>Structure and Written Expression:</b> kuasai enam topik Tingkat 1 lebih dulu, yaitu <i>adjective clause</i>, kelengkapan <i>subject-verb</i>, <i>word form</i>, <i>verb form</i>, <i>parallel structure</i>, dan <i>adverb clause</i>.</li>
+  <li><b>Reading:</b> hafalkan kosakata akademik. Sebanyak 31 dari 98 soal Reading resmi adalah soal <i>vocabulary</i>.</li>
+  <li><b>Listening:</b> latih makna tersirat dan <i>idiom</i>. Sebanyak 49 dari 60 soal Part A resmi menanyakan maksud atau makna tersirat ucapan.</li>
+  <li><b>Nomor soal:</b> topik tidak terikat nomor tertentu. Pembagian yang tetap hanya Structure (1–15) dan Written Expression (16–40).</li>
+</ol>
+
+<h3>Kecenderungan per rentang nomor</h3>
+<div class="tbl">
+<table>
+<caption>Topik terbanyak pada 640 soal Mock Test 1–16 (jumlah soal dalam kurung)</caption>
+<thead><tr><th scope="col">Nomor</th><th scope="col">Topik yang paling sering muncul</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="nw">1–5</th><td><i>Adjective clause</i> (20), <i>inversion</i> (18), kelengkapan <i>subject-verb</i> (16), <i>noun clause</i> (9)</td></tr>
+<tr><th scope="row" class="nw">6–10</th><td><i>Comparison</i> (14), <i>adverb clause</i> (12), kelengkapan <i>subject-verb</i> (10), <i>inversion</i> (10)</td></tr>
+<tr><th scope="row" class="nw">11–15</th><td><i>Inversion</i> (15), <i>adjective clause</i> (15), <i>adverb clause</i> (11), kelengkapan <i>subject-verb</i> (8)</td></tr>
+<tr><th scope="row" class="nw">16–23</th><td><i>Subject-verb agreement</i> (20), <i>word form</i> (18), <i>parallel structure</i> (16), <i>pronoun</i> (15)</td></tr>
+<tr><th scope="row" class="nw">24–31</th><td><i>Subject-verb agreement</i> (14), <i>adjective clause</i> (13), <i>word form</i> (12), <i>verb form</i> (12)</td></tr>
+<tr><th scope="row" class="nw">32–40</th><td><i>Verb form</i> (16), <i>word form</i> (16), <i>adjective clause</i> (12), <i>correlative conjunction</i> (10), <i>noun clause</i> (10)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Structure and Written Expression</h3>
+<p>Tingkat ditentukan dari frekuensi pada 640 soal paket latihan dan 80 soal resmi ETS. Semua contoh diambil dari soal resmi.</p>
+
+<h4>Tingkat 1: paling sering</h4>
+
+<div class="topic">
+<h5>Adjective clause dan participle <span class="term">(klausa relatif)</span></h5>
+<p class="meta">Paket 12% · resmi 12 dari 80</p>
+<ul>
+  <li><i>who</i> untuk orang sebagai subjek, <i>whom</i> untuk orang sebagai objek, <i>which</i> untuk benda atau hewan, <i>that</i> untuk orang atau benda tanpa koma, <i>whose</i> + <i>noun</i> untuk kepemilikan.</li>
+  <li><i>Preposition</i> + <i>which/whom</i>: <i>the center through which immigrants entered</i>, <i>about 200 species of which are native</i>.</li>
+  <li><i>Reduced clause</i>: <i>noun</i> + <i>V-ing</i> untuk makna aktif, <i>noun</i> + <i>V3</i> untuk makna pasif.</li>
+  <li><i>Participle</i> di awal kalimat menerangkan subjek sesudah koma: <i>Made primarily from plant oils, perfumes were used …</i></li>
+  <li>Klausa relatif tidak mengulang subjek atau objeknya: <i>the book which I read</i>, bukan <i>the book which I read it</i>.</li>
+  <li><i>what</i> tidak dipakai sesudah <i>noun</i>; <i>that</i> tidak dipakai sesudah koma.</li>
+</ul>
+<p class="ex en">The earliest known inhabitants of North America were people <s>of whose</s> <ins>whose</ins> culture was highly oriented toward music and dance.</p>
+<p class="ex en">A gene is a biological unit of information <s>who</s> <ins>which</ins> directs the activity of a cell or organism during its lifetime.</p>
+<p class="ex en"><s>Establishing</s> <ins>Established</ins> outside Minneapolis, Minnesota, in 1976, the Minnesota Valley National Wildlife Refuge contains more than 9,000 acres …</p>
+<p class="ex en">Ellis Island in Upper New York Bay was the principal reception center <ins>through which immigrants entered</ins> the United States from 1892 to 1943.</p>
+<p class="trap">Pengecoh: pilihan yang menambahkan <i>verb</i> utama kedua, misalnya <i>Made them</i> atau <i>They made</i>, sehingga kalimat memiliki dua klausa tanpa penghubung.</p>
+</div>
+
+<div class="topic">
+<h5>Subject dan verb <span class="term">(kelengkapan klausa)</span></h5>
+<p class="meta">Paket 7% · resmi 9 dari 80</p>
+<ul>
+  <li>Setiap klausa memerlukan tepat satu <i>subject</i> dan satu <i>verb</i> utama.</li>
+  <li>Bentuk <i>V-ing</i> dan <i>to V</i> tanpa <i>auxiliary</i> tidak dapat menjadi <i>verb</i> utama.</li>
+  <li>Frasa yang diawali <i>preposition</i> (<i>in, of, at, by</i>) tidak dapat menjadi <i>subject</i>.</li>
+  <li>Dua klausa memerlukan penghubung: <i>conjunction</i>, <i>relative pronoun</i>, atau titik koma.</li>
+  <li><i>There is/are</i> + <i>noun</i> menyatakan keberadaan; <i>it</i> menjadi subjek semu dalam <i>It is … that</i> dan <i>find it + adjective + to V</i>.</li>
+</ul>
+<p class="ex en">Long before the advent of written literature, <ins>people recorded</ins> their myths and stories in oral poems told by successive generations.</p>
+<p class="ex en">Psychologists who study information processing have found <ins>it instructive</ins> to identify and describe several memory structures …</p>
+<p class="ex en"><s>There</s> <ins>It</ins> was in Kitty Hawk, North Carolina, on December 17, 1903, that the first controlled flight of a powered, heavier-than-air craft took place.</p>
+<p class="trap">Pengecoh: pilihan yang tampak lengkap tetapi menambahkan <i>verb</i> kedua (<i>is</i>, <i>was</i>) pada kalimat yang sudah memiliki <i>verb</i> utama.</p>
+</div>
+
+<div class="topic">
+<h5>Word form <span class="term">(bentuk kata)</span></h5>
+<p class="meta">Paket 7% · resmi 8 dari 80</p>
+<ul>
+  <li><i>Noun</i> menempati posisi subjek, objek, dan posisi sesudah <i>article</i>, <i>possessive</i>, atau <i>preposition</i>.</li>
+  <li><i>Adjective</i> berada di depan <i>noun</i>, sesudah <i>linking verb</i> (<i>be, seem, become, remain</i>), dan dalam pola <i>make + objek + adjective</i>.</li>
+  <li><i>Adverb</i> menerangkan <i>verb</i>, <i>adjective</i>, <i>adverb</i> lain, atau seluruh kalimat.</li>
+  <li>Akhiran <i>noun</i>: <i>-tion, -ment, -ness, -ity, -ance, -ence</i>. Akhiran <i>adjective</i>: <i>-ful, -ous, -ive, -al, -able, -ic</i>. Akhiran <i>adverb</i>: <i>-ly</i>. Akhiran <i>verb</i>: <i>-ize, -ify, -en</i>.</li>
+  <li>Beberapa kata berakhiran <i>-ly</i> adalah <i>adjective</i>: <i>friendly, costly, likely, lively</i>.</li>
+</ul>
+<p class="ex en">The mountains … formerly constituted a <s>seriously</s> <ins>serious</ins> barrier to east-west trade in British Columbia.</p>
+<p class="ex en">One of the most <s>significance</s> <ins>significant</ins> political movements since the Second World War ended has been …</p>
+<p class="ex en">Searching for alternate forms of energy does not <s>necessary</s> <ins>necessarily</ins> mean the abandonment of fossil fuels.</p>
+<p class="ex en">The brilliance of the Sun's disk makes observations of the corona and nearby stars <ins>impossible</ins> with ordinary telescopes …</p>
+</div>
+
+<div class="topic">
+<h5>Verb form dan tense <span class="term">(bentuk kata kerja)</span></h5>
+<p class="meta">Paket 7% · resmi 5 dari 80</p>
+<ul>
+  <li><i>Modal</i> + <i>V1</i> (<i>can go</i>); <i>have</i> + <i>V3</i> (<i>has gone</i>); <i>be</i> + <i>V-ing</i> untuk progresif; <i>be</i> + <i>V3</i> untuk pasif.</li>
+  <li><i>Passive voice</i> dipakai bila subjek menerima tindakan: <i>is said to have been introduced</i>.</li>
+  <li><i>Reduced passive</i>: <i>noun</i> + <i>V3</i> (<i>preparations used for entertainment</i>); <i>reduced active</i>: <i>noun</i> + <i>V-ing</i>.</li>
+  <li>Penanda waktu menentukan <i>tense</i>: tahun lampau dan <i>ago</i> memakai <i>past</i>; <i>since</i> dan <i>for</i> + durasi sampai sekarang memakai <i>present perfect</i>; <i>by the time</i> + <i>past</i> memakai <i>past perfect</i>.</li>
+  <li>Sesudah <i>to</i> sebagai <i>infinitive</i> memakai <i>V1</i>.</li>
+</ul>
+<p class="ex en">Fireworks, combustible or explosive preparations <s>using</s> <ins>used</ins> for entertainment, were probably first devised in ancient China.</p>
+<p class="ex en">… the peanut is said to <s>have introduced</s> <ins>have been introduced</ins> to North America by early explorers.</p>
+<p class="ex en">Leather is dried under natural or controlled humidity conditions, <s>prepared</s> <ins>preparing</ins> it for subsequent softening and finishing operations.</p>
+<p class="ex en">When <ins>people are awakened</ins> from REM sleep, … they usually report that they have been dreaming.</p>
+</div>
+
+<div class="topic">
+<h5>Parallel structure <span class="term">(struktur sejajar)</span></h5>
+<p class="meta">Paket 6% · resmi 5 dari 80</p>
+<ul>
+  <li>Unsur yang dihubungkan <i>and</i>, <i>or</i>, <i>but</i>, <i>rather than</i>, dan <i>than</i> harus sejenis: <i>noun</i> dengan <i>noun</i>, <i>adjective</i> dengan <i>adjective</i>, <i>V-ing</i> dengan <i>V-ing</i>, <i>to V</i> dengan <i>to V</i>, klausa dengan klausa.</li>
+  <li>Pada daftar tiga unsur (<i>A, B, and C</i>), periksa unsur terakhir lebih dulu.</li>
+  <li>Pasangan <i>both … and</i>, <i>either … or</i>, dan <i>not only … but also</i> juga harus sejajar.</li>
+  <li><i>Verb</i> yang berurutan harus berbentuk sama: <i>minimizes …, eliminates …, and prevents …</i></li>
+</ul>
+<p class="ex en">In terms of its size, influence, and <s>visible</s> <ins>visibility</ins>, the corporation has become the dominant business form …</p>
+<p class="ex en">A lubricant minimizes the introduction of dirt …, eliminates wear by keeping the surfaces apart, and <s>prevention</s> <ins>prevents</ins> corrosion.</p>
+<p class="ex en">… gardens are places to grow plants for pleasure and to provide beauty and <s>relaxed</s> <ins>relaxation</ins>.</p>
+<p class="ex en">… persons who combine natural talent with well-developed techniques, <s>dedicate</s> <ins>dedication</ins>, and self-discipline.</p>
+</div>
+
+<div class="topic">
+<h5>Adverb clause dan conjunction <span class="term">(klausa keterangan)</span></h5>
+<p class="meta">Paket 6% · resmi 5 dari 80</p>
+<ul>
+  <li><i>Conjunction</i> + klausa (<i>S + V</i>): <i>because, although, though, even though, while, whereas, when, once, since, as, unless, if, so that</i>.</li>
+  <li><i>Preposition</i> + <i>noun phrase</i>: <i>because of, due to, despite, in spite of, during, instead of</i>.</li>
+  <li><i>so</i> menyatakan akibat; <i>just as … , so …</i> menyatakan kesamaan.</li>
+  <li><i>Reduced adverb clause</i>: <i>When played in certain ways, …</i>, <i>While eating, …</i>; subjek yang dihilangkan sama dengan subjek klausa utama.</li>
+  <li>Satu hubungan tidak memakai dua penghubung, misalnya <i>although</i> dan <i>but</i> dalam satu kalimat.</li>
+</ul>
+<p class="ex en">Earth's atmosphere is in perpetual motion <s>because</s> <ins>because of</ins> differences in solar heating …</p>
+<p class="ex en">… a mixed or coniferous forest, <s>despite</s> <ins>although</ins> it is often noted in fields, thickets, and city parks.</p>
+<p class="ex en">When played in certain ways, the bassoon can produce comical sounds, <ins>so</ins> it is sometimes referred to as the clown of the orchestra.</p>
+<p class="ex en">… the hyperbolic functions are related to the hyperbola, <ins>just as</ins> the trigonometric functions are related to the circle.</p>
+</div>
+
+<h4>Tingkat 2: sering</h4>
+
+<div class="topic">
+<h5>Subject-verb agreement <span class="term">(kesesuaian subjek dan predikat)</span></h5>
+<p class="meta">Paket 7% · resmi 3 dari 80</p>
+<ul>
+  <li>Cari subjek inti dan abaikan frasa di antaranya: <i>of …</i>, <i>along with</i>, <i>as well as</i>, <i>together with</i>.</li>
+  <li>Tunggal: <i>each, every, one of + plural noun, the number of</i>, <i>gerund</i> sebagai subjek, dan <i>uncountable noun</i>.</li>
+  <li>Jamak: <i>a number of</i>, <i>both … and</i>, dan <i>noun</i> jamak tak beraturan (<i>people, phenomena, data</i>).</li>
+  <li><i>either … or</i> dan <i>neither … nor</i>: <i>verb</i> mengikuti subjek yang terdekat.</li>
+  <li><i>Verb</i> dalam klausa relatif mengikuti <i>noun</i> yang diterangkan; <i>verb</i> sesudah <i>there</i> mengikuti <i>noun</i> sesudahnya.</li>
+</ul>
+<p class="ex en">… a relatively dry, stable product in which the growth of microorganisms <s>are</s> <ins>is</ins> inhibited.</p>
+<p class="ex en">… people are rational beings who <s>possesses</s> <ins>possess</ins> the capacity for truth and goodness.</p>
+<p class="ex en">Like wood, paper is a hygroscopic material; that is, it absorbs water from, and also <s>release</s> <ins>releases</ins> water, into the air.</p>
+</div>
+
+<div class="topic">
+<h5>Preposition <span class="term">(kata depan)</span></h5>
+<p class="meta">Paket 3% · resmi 8 dari 80</p>
+<ul>
+  <li><i>between</i> untuk dua pihak dan berpasangan dengan <i>and</i>; <i>among</i> untuk lebih dari dua.</li>
+  <li>Pasangan tetap: <i>consist of, depend on, refer to, result in/from, contribute to, be capable of, be responsible for, be different from, be similar to, in addition to, rights for</i>.</li>
+  <li>Waktu: <i>in</i> + tahun atau bulan, <i>on</i> + hari atau tanggal, <i>at</i> + jam; <i>from … to/until</i>.</li>
+  <li>Tempat: <i>outside</i>, <i>inside</i>, <i>throughout</i>; <i>out</i> tidak langsung diikuti <i>noun</i> tempat.</li>
+</ul>
+<p class="ex en"><s>Among</s> <ins>Between</ins> 1963 and 1965 United States manufacturers of detergents voluntarily changed their process …</p>
+<p class="ex en">Hurricanes consist <s>at</s> <ins>of</ins> high-velocity winds blowing circularly around a low-pressure center …</p>
+<p class="ex en">… the struggle to gain equal rights <s>to</s> <ins>for</ins> African Americans in his home state, Mississippi.</p>
+<p class="ex en">… the number of planets then known to exist <s>out</s> <ins>outside</ins> the solar system.</p>
+</div>
+
+<div class="topic">
+<h5>Inversion <span class="term">(inversi)</span></h5>
+<p class="meta">Paket 8% · resmi 2 dari 80</p>
+<ul>
+  <li>Kata negatif atau pembatas di awal kalimat diikuti <i>auxiliary</i> + <i>subject</i> + <i>verb</i>: <i>Never, Rarely, Seldom, Hardly, Scarcely, Little, No sooner, Not until, Only + keterangan, Not only</i>.</li>
+  <li><i>Not until</i> dan <i>Only after/when</i> + keterangan atau klausa: inversi terjadi pada klausa utama.</li>
+  <li><i>Conditional</i> tanpa <i>if</i>: <i>Had I known</i> = <i>If I had known</i>; <i>Should you need</i>; <i>Were it not for</i>.</li>
+  <li><i>So + adjective + be + subject + that</i>: <i>So rare is the bird that …</i></li>
+  <li>Keterangan tempat di awal dengan <i>verb</i> tak transitif: <i>In the center of the square stands a statue.</i></li>
+  <li>Perbandingan di awal kalimat: <i>More important than X is Y.</i></li>
+</ul>
+<p class="ex en">Not until the 1820s <ins>did physical education become</ins> part of the curriculum of Harvard and Yale universities.</p>
+<p class="ex en">Perhaps even more important than the accuracy and reliability of a meteorological instrument <ins>is that it be positioned correctly</ins>.</p>
+<p class="trap">Pengecoh: pilihan berinversi pada kalimat yang tidak diawali kata negatif, atau pilihan berurutan normal sesudah <i>Not until</i>.</p>
+</div>
+
+<div class="topic">
+<h5>Comparative dan superlative <span class="term">(perbandingan)</span></h5>
+<p class="meta">Paket 7% · resmi 2 dari 80</p>
+<ul>
+  <li><i>Adjective</i> satu suku kata memakai <i>-er/-est</i>; dua suku kata atau lebih memakai <i>more/most</i>. Keduanya tidak dipakai bersamaan, misalnya <i>more larger</i>.</li>
+  <li>Bentuk tak beraturan: <i>good, better, best</i>; <i>bad, worse, worst</i>; <i>far, farther/further</i>; <i>little, less, least</i>; <i>many/much, more, most</i>.</li>
+  <li><i>the</i> + <i>superlative</i>; <i>comparative</i> + <i>than</i>; <i>as + adjective + as</i>; <i>the same as</i>; <i>different from</i>; <i>similar to</i>.</li>
+  <li><i>The more …, the more …</i> untuk dua perubahan yang beriringan.</li>
+  <li>Yang dibandingkan harus setara: <i>the climate of Jakarta is hotter than that of Bandung</i>.</li>
+</ul>
+<p class="ex en">In their designs the Shakers always sought <ins>the simplest solution</ins> to a problem, whether it was a rocking chair or a steam engine.</p>
+</div>
+
+<div class="topic">
+<h5>Article dan determiner <span class="term">(artikel dan penentu)</span></h5>
+<p class="meta">Paket 4% · resmi 5 dari 80</p>
+<ul>
+  <li><i>a</i> sebelum bunyi konsonan, <i>an</i> sebelum bunyi vokal (<i>an hour, a university</i>); keduanya hanya untuk <i>countable noun</i> tunggal.</li>
+  <li><i>the</i> untuk benda tertentu, <i>superlative</i>, bilangan urutan, dan <i>noun</i> yang diikuti <i>of</i> (<i>the mechanism of formation</i>).</li>
+  <li><i>Countable</i>: <i>many, few, a few, several, a number of</i>. <i>Uncountable</i>: <i>much, little, a little, an amount of</i>.</li>
+  <li><i>another</i> + <i>noun</i> tunggal; <i>other</i> + <i>noun</i> jamak; <i>each/every</i> + <i>noun</i> tunggal.</li>
+</ul>
+<p class="ex en">As a dogfish swims, an S-shaped wave passes down its body … to provide <s>many</s> <ins>much</ins> of its forward propulsion.</p>
+<p class="ex en">… geologists and biologists hope to understand <ins>the</ins> mechanism of formation, migration, and entrapment of petroleum …</p>
+<p class="ex en">United States aviation pioneer Amelia Earhart set <ins>several</ins> long-distance flight records.</p>
+</div>
+
+<div class="topic">
+<h5>Singular dan plural noun <span class="term">(nomina tunggal dan jamak)</span></h5>
+<p class="meta">Paket 4% · resmi 3 dari 80</p>
+<ul>
+  <li><i>Noun</i> jamak sesudah <i>several, many, a few, both, a series of, one of the, all of the</i>, dan angka lebih dari satu.</li>
+  <li><i>Noun</i> tunggal sesudah <i>a/an, each, every, another</i>.</li>
+  <li><i>Uncountable noun</i> tidak dijamakkan: <i>information, equipment, research, evidence, advice, furniture</i>.</li>
+  <li>Jamak tak beraturan: <i>phenomenon/phenomena, criterion/criteria, analysis/analyses, foot/feet, child/children</i>.</li>
+  <li><i>Compound adjective</i> berbentuk tunggal: <i>a two-year program</i>, bukan <i>a two-years program</i>.</li>
+</ul>
+<p class="ex en">Boston began a series of urban renewal <s>project</s> <ins>projects</ins> during the 1960s …</p>
+<p class="ex en">Of all the organized, independent <s>city</s> <ins>cities</ins> in Texas, Laredo, founded in 1755, is the oldest.</p>
+<p class="ex en">Soybeans contain a rich <s>concentrations</s> <ins>concentration</ins> of phytoestrogens …</p>
+</div>
+
+<h4>Tingkat 3: lebih jarang</h4>
+
+<div class="topic">
+<h5>Noun clause <span class="term">(klausa nomina)</span></h5>
+<p class="meta">Paket 5% · resmi 1 dari 80</p>
+<ul>
+  <li><i>that, what, whether, if, how, why, when, where, who</i> + <i>S + V</i> berfungsi sebagai subjek atau objek.</li>
+  <li>Urutan kata tetap urutan pernyataan: <i>how it works</i>, bukan <i>how does it work</i>.</li>
+  <li><i>what</i> berarti <i>the thing that</i> dan tidak didahului <i>noun</i>.</li>
+  <li><i>Noun clause</i> sebagai subjek diikuti <i>verb</i> tunggal: <i>That he left early surprised us.</i></li>
+</ul>
+<p class="ex en">Mason bees are solitary bees, which means <ins>that they do not live</ins> in colonies like honeybees or bumblebees.</p>
+</div>
+
+<div class="topic">
+<h5>Pronoun <span class="term">(kata ganti)</span></h5>
+<p class="meta">Paket 4% · resmi 1 dari 80</p>
+<ul>
+  <li>Subjek: <i>he, she, it, they</i>. Objek: <i>him, her, it, them</i>. Sebelum <i>noun</i>: <i>his, her, its, their</i>. Berdiri sendiri: <i>his, hers, theirs</i>.</li>
+  <li><i>Reflexive pronoun</i> (<i>itself, themselves</i>) hanya dipakai bila merujuk subjek yang sama.</li>
+  <li><i>its</i> (milik) berbeda dari <i>it's</i> (<i>it is</i>).</li>
+  <li><i>Pronoun</i> harus cocok jumlahnya dengan <i>noun</i> yang dirujuk.</li>
+</ul>
+<p class="ex en">The Music Division of the Library of Congress … has more than six million items in <s>itself</s> <ins>its</ins> collections.</p>
+</div>
+
+<div class="topic">
+<h5>Correlative conjunction <span class="term">(konjungsi berpasangan)</span></h5>
+<p class="meta">Paket 3% · resmi 2 dari 80</p>
+<ul>
+  <li>Pasangan tetap: <i>both … and</i>, <i>either … or</i>, <i>neither … nor</i>, <i>not only … but (also)</i>, <i>whether … or</i>.</li>
+  <li>Pasangan tidak boleh tertukar, misalnya <i>neither … or</i> atau <i>both … or</i>.</li>
+  <li><i>nor</i> hanya dipakai dengan <i>neither</i> atau sesudah klausa negatif.</li>
+</ul>
+<p class="ex en">… words neither have to be spelled the same way <ins>nor</ins> look alike in order to rhyme.</p>
+<p class="ex en">… a trial jury … consists of twelve people, often with one or two additional jurors, <s>nor</s> <ins>or</ins> alternatives.</p>
+</div>
+
+<div class="topic">
+<h5>Gerund dan infinitive</h5>
+<p class="meta">Paket 3% · resmi 1 dari 80</p>
+<ul>
+  <li><i>Gerund</i> menjadi subjek dan dipakai sesudah <i>preposition</i>: <i>Writing poetry is …</i>, <i>by removing water</i>.</li>
+  <li><i>Gerund</i> sesudah <i>enjoy, avoid, finish, consider, suggest, deny, mind, keep, involve</i>.</li>
+  <li><i>Infinitive</i> sesudah <i>want, decide, plan, hope, agree, refuse, need, manage, fail</i>, sesudah <i>adjective</i> (<i>easy to learn</i>), dan untuk menyatakan tujuan.</li>
+  <li><i>used to + V1</i> (kebiasaan lampau) berbeda dari <i>be used to + V-ing</i> (sudah terbiasa).</li>
+</ul>
+<p class="ex en"><s>Write</s> <ins>Writing</ins> poetry is a craft in which the poet works with words as a carpenter works with wood.</p>
+</div>
+
+<div class="topic">
+<h5>Word choice dan redundancy <span class="term">(pilihan kata)</span></h5>
+<p class="meta">Paket 3% · resmi 2 dari 80</p>
+<ul>
+  <li>Pasangan kata mirip: <i>make/do, like/alike, rise/raise, lie/lay, percent/percentage, ago/before, so/such, too/very</i>.</li>
+  <li><i>percent</i> dipakai sesudah angka; <i>percentage</i> dipakai tanpa angka (<i>a large percentage</i>).</li>
+  <li>Kata berlebih: <i>return back</i>, <i>advance forward</i>, <i>for over 6,000 years ago</i>.</li>
+  <li><i>too</i> + <i>adjective</i> tanpa <i>much</i>: <i>too far</i>, bukan <i>too much far</i>.</li>
+</ul>
+<p class="ex en">The element potassium makes up less than one half <s>percentage</s> <ins>percent</ins> of the human body.</p>
+<p class="ex en">Radar can determine … the speed of objects that are <s>too much far</s> <ins>too far</ins> away for the human eye to see.</p>
+<p class="ex en">Copper … has been mined for over 6,000 <s>years ago</s> <ins>years</ins>.</p>
+</div>
+
+<div class="topic">
+<h5>Appositive <span class="term">(aposisi)</span></h5>
+<p class="meta">Paket 2% · resmi 2 dari 80</p>
+<ul>
+  <li><i>Appositive</i> adalah <i>noun phrase</i> di antara koma yang menjelaskan <i>noun</i> sebelumnya.</li>
+  <li><i>Appositive</i> tidak memiliki <i>verb</i> dan tidak diawali <i>relative pronoun</i>.</li>
+</ul>
+<p class="ex en">Portland, <ins>Maine's largest city</ins>, is located primarily on two hilly peninsulas overlooking Casco Bay …</p>
+<p class="ex en">Carbohydrates, <ins>one</ins> of the three principal constituents of food, form the bulk of the average human diet.</p>
+</div>
+
+<div class="topic">
+<h5>Word order <span class="term">(urutan kata)</span></h5>
+<p class="meta">Paket 2% · resmi 4 dari 80</p>
+<ul>
+  <li><i>Adjective</i> berada di depan <i>noun</i>: <i>formal definition</i>, <i>distinctive characteristics</i>.</li>
+  <li><i>enough</i> berada sesudah <i>adjective</i> (<i>large enough</i>), tetapi sebelum <i>noun</i> (<i>enough water</i>).</li>
+  <li>Urutan tetap: <i>soon after</i>, <i>long before</i>, <i>even more</i>.</li>
+</ul>
+<p class="ex en">Scientists cannot agree on a single <s>definition formal</s> <ins>formal definition</ins> of life …</p>
+<p class="ex en">Used for making pottery, clay has two <s>characteristics distinctive</s> <ins>distinctive characteristics</ins> …</p>
+<p class="ex en">Research on artificial intelligence began <s>after soon</s> <ins>soon after</ins> the development of the modern digital computer …</p>
+</div>
+
+<div class="topic">
+<h5>Modal, conditional, dan subjunctive</h5>
+<p class="meta">Paket 1% · resmi 0 dari 80</p>
+<ul>
+  <li><i>Modal</i> + <i>V1</i>; <i>must/may/might have + V3</i> untuk dugaan tentang masa lampau.</li>
+  <li><i>If + present, will + V1</i>; <i>If + past, would + V1</i>; <i>If + past perfect, would have + V3</i>.</li>
+  <li><i>Subjunctive</i>: <i>suggest, recommend, insist, require, important, essential that</i> + <i>subject</i> + <i>V1</i> (<i>that it be positioned</i>).</li>
+  <li><i>wish</i> + <i>past</i> untuk kenyataan sekarang; <i>wish</i> + <i>past perfect</i> untuk kenyataan lampau.</li>
+</ul>
 </div>
 
 <div class="box">
 <h4>Daftar periksa Written Expression</h4>
-<p>Periksa setiap bagian bergaris bawah dengan urutan ini.</p>
 <ol class="num">
-  <li>Apakah kata kerja cocok dengan subjeknya, tunggal atau jamak?</li>
-  <li>Apakah kelas katanya tepat: adjektiva di depan nomina, adverbia di depan adjektiva atau kata kerja?</li>
-  <li>Apakah unsur dalam daftar memiliki bentuk yang sejajar?</li>
-  <li>Apakah bentuk kata kerja tepat, termasuk pasif dan bentuk sesudah <i>have</i>?</li>
-  <li>Apakah kata ganti, artikel, dan bentuk tunggal-jamak sesuai dengan nomina yang dirujuk?</li>
-  <li>Apakah preposisinya pasangan yang benar?</li>
+  <li><i>Subject-verb agreement</i>: apakah <i>verb</i> cocok dengan <i>subject</i>-nya, <i>singular</i> atau <i>plural</i>?</li>
+  <li><i>Word form</i>: apakah <i>adjective</i> dipakai di depan <i>noun</i> dan <i>adverb</i> di depan <i>adjective</i> atau <i>verb</i>?</li>
+  <li><i>Parallel structure</i>: apakah semua unsur dalam daftar berbentuk sama?</li>
+  <li><i>Verb form</i>: apakah bentuk kata kerjanya tepat, termasuk <i>passive voice</i> dan <i>V3</i> sesudah <i>have</i>?</li>
+  <li><i>Pronoun</i>, <i>article</i>, dan <i>singular-plural</i>: apakah semuanya sesuai dengan <i>noun</i> yang dirujuk?</li>
+  <li><i>Preposition</i> dan <i>word choice</i>: apakah pasangannya benar dan tidak ada kata berlebih?</li>
 </ol>
 </div>
 
 <h3>Reading</h3>
-<p>Setiap bacaan diikuti sekitar 10 soal, dan soal sering merujuk nomor baris (<span class="en">in line 12</span>). Sebaran jenis soal pada 98 soal Reading resmi:</p>
 <div class="tbl">
 <table>
+<caption>Jenis soal pada 98 soal Reading resmi</caption>
 <thead><tr><th scope="col">Jenis soal</th><th scope="col">Pertanyaan khas</th><th class="r" scope="col">Jumlah</th></tr></thead>
 <tbody>
-<tr><th scope="row">Kosakata</th><td class="en">The word “…” in line 12 is closest in meaning to</td><td class="r">31</td></tr>
+<tr><th scope="row">Vocabulary</th><td class="en">The word “…” in line 12 is closest in meaning to</td><td class="r">31</td></tr>
 <tr><th scope="row">Detail</th><td class="en">According to the passage / the second paragraph, …</td><td class="r">28</td></tr>
-<tr><th scope="row">Tersirat (inferensi)</th><td class="en">It can be inferred from the passage that …</td><td class="r">12</td></tr>
-<tr><th scope="row">Ide pokok</th><td class="en">What does the passage mainly discuss?</td><td class="r">9</td></tr>
-<tr><th scope="row">Rujukan kata ganti</th><td class="en">The word “it” in line 18 refers to</td><td class="r">6</td></tr>
-<tr><th scope="row">Yang tidak disebut</th><td class="en">… all of the following EXCEPT / Which is NOT true …</td><td class="r">6</td></tr>
-<tr><th scope="row">Tujuan penulis</th><td class="en">Why does the author mention …?</td><td class="r">5</td></tr>
-<tr><th scope="row">Sikap penulis</th><td class="en">What is the author’s attitude toward …?</td><td class="r">1</td></tr>
+<tr><th scope="row">Inference</th><td class="en">It can be inferred from the passage that …</td><td class="r">12</td></tr>
+<tr><th scope="row">Main idea</th><td class="en">What does the passage mainly discuss?</td><td class="r">9</td></tr>
+<tr><th scope="row">Reference</th><td class="en">The word “it” in line 18 refers to</td><td class="r">6</td></tr>
+<tr><th scope="row">NOT/EXCEPT</th><td class="en">… all of the following EXCEPT / Which is NOT true …</td><td class="r">6</td></tr>
+<tr><th scope="row">Author’s purpose</th><td class="en">Why does the author mention …?</td><td class="r">5</td></tr>
+<tr><th scope="row">Author’s attitude</th><td class="en">What is the author’s attitude toward …?</td><td class="r">1</td></tr>
 </tbody>
 </table>
 </div>
-<ul>
-  <li>Soal pertama biasanya menanyakan ide pokok (8 dari 10 bacaan). Baca kalimat pertama setiap paragraf sebelum menjawabnya.</li>
-  <li>Soal kosakata menguji makna kata sesuai konteks. Ganti kata itu dengan pilihan jawaban, lalu baca ulang kalimatnya.</li>
-  <li>Soal rujukan: cari nomina sebelum kata ganti yang jumlahnya cocok (<i>it</i> tunggal, <i>they</i> jamak).</li>
+
+<h4>Cara menjawab per jenis soal</h4>
+<dl class="how">
+  <dt>Main idea</dt><dd>Biasanya soal pertama (8 dari 10 bacaan). Baca kalimat pertama setiap paragraf, lalu pilih jawaban yang mencakup seluruh bacaan, bukan satu paragraf.</dd>
+  <dt>Vocabulary</dt><dd>Kata yang diuji sering memiliki makna umum dan makna khusus; jawabannya mengikuti konteks. Ganti kata itu dengan setiap pilihan, lalu baca ulang kalimatnya.</dd>
+  <dt>Detail</dt><dd>Cari kata kunci soal di bacaan. Jawaban benar biasanya parafrase kalimat bacaan, bukan salinan kata per kata. Urutan soal detail mengikuti urutan bacaan.</dd>
+  <dt>Inference</dt><dd>Jawaban tidak tertulis langsung, tetapi pasti benar berdasarkan bacaan. Hindari pilihan yang terlalu luas atau memakai kata mutlak seperti <i>always</i> dan <i>all</i>.</dd>
+  <dt>Reference</dt><dd>Cari <i>noun</i> sebelum <i>pronoun</i> yang cocok jumlahnya: <i>it/its</i> tunggal, <i>they/them/their</i> jamak. Uji dengan mengganti <i>pronoun</i> itu dengan pilihan jawaban.</dd>
+  <dt>NOT/EXCEPT</dt><dd>Tiga pilihan disebut di bacaan; jawabannya pilihan yang tidak disebut atau bertentangan dengan bacaan. Coret setiap pilihan yang ditemukan.</dd>
+  <dt>Author’s purpose</dt><dd>Baca kalimat sebelum dan sesudah hal yang disebut. Penulis biasanya menyebutnya sebagai contoh, pembanding, atau bukti.</dd>
+  <dt>Author’s attitude</dt><dd>Perhatikan <i>adjective</i> dan <i>adverb</i> yang menilai. Sikap penulis bacaan akademik umumnya netral, objektif, atau positif secara hati-hati.</dd>
+</dl>
+
+<h4>Topik bacaan pada tes resmi</h4>
+<ul class="cols">
+  <li>Perpindahan penduduk Amerika Serikat akhir abad ke-19</li>
+  <li>Struktur bagian dalam Bumi</li>
+  <li>Fosil dalam amber</li>
+  <li>Sastra lisan penduduk asli Amerika</li>
+  <li>Pewarna tekstil alami dan kimia</li>
+  <li>Pemetaan permukaan Venus</li>
+  <li>Kota industri Pullman</li>
+  <li>Industri tiram Teluk Chesapeake</li>
+  <li>Sayap serangga</li>
+  <li>Formalisme dalam penilaian seni</li>
 </ul>
 
+<h4>Kosakata Reading pada soal resmi</h4>
+<dl class="vgrid"><div><dt class="en">abandoned</dt><dd class="en">left behind</dd></div><div><dt class="en">appreciably</dt><dd class="en">noticeably</dd></div><div><dt class="en">are easily disposed</dt><dd class="en">have a tendency</dd></div><div><dt class="en">bury</dt><dd class="en">cover</dd></div><div><dt class="en">clout</dt><dd class="en">influence</dd></div><div><dt class="en">compelling</dt><dd class="en">forceful</dd></div><div><dt class="en">concentrate on</dt><dd class="en">focus on</dd></div><div><dt class="en">constricted</dt><dd class="en">reduced</dd></div><div><dt class="en">equipped</dt><dd class="en">furnished</dd></div><div><dt class="en">era</dt><dd class="en">period</dd></div><div><dt class="en">expansion</dt><dd class="en">growth</dd></div><div><dt class="en">flexible</dt><dd class="en">able to bend</dd></div><div><dt class="en">functioned</dt><dd class="en">acted</dd></div><div><dt class="en">grievances</dt><dd class="en">complaints</dd></div><div><dt class="en">inevitably</dt><dd class="en">unavoidably</dd></div><div><dt class="en">intact</dt><dd class="en">unchanged</dd></div><div><dt class="en">invariably</dt><dd class="en">without exception</dd></div><div><dt class="en">isolated</dt><dd class="en">separated</dd></div><div><dt class="en">link</dt><dd class="en">join</dd></div><div><dt class="en">manufactured</dt><dd class="en">made</dd></div><div><dt class="en">mere</dt><dd class="en">insignificant</dd></div><div><dt class="en">misconception</dt><dd class="en">false belief</dd></div><div><dt class="en">retain</dt><dd class="en">keep</dd></div><div><dt class="en">speculative</dt><dd class="en">theoretical</dd></div><div><dt class="en">stems from</dt><dd class="en">grows out of</dd></div><div><dt class="en">superseded</dt><dd class="en">replaced</dd></div><div><dt class="en">thoroughly</dt><dd class="en">completely</dd></div><div><dt class="en">Thus</dt><dd class="en">consequently</dd></div><div><dt class="en">trace</dt><dd class="en">very small</dd></div><div><dt class="en">Ultimately</dt><dd class="en">in the end</dd></div><div><dt class="en">vast</dt><dd class="en">extensive</dd></div></dl>
+
+<details class="more-d">
+<summary>Kosakata Reading pada Mock Test 1–15 (107 kata)</summary>
+<dl class="vgrid"><div><dt class="en">acquire</dt><dd class="en">obtain</dd></div><div><dt class="en">acquired</dt><dd class="en">gained</dd></div><div><dt class="en">analogous</dt><dd class="en">similar</dd></div><div><dt class="en">anchor</dt><dd class="en">hold firmly</dd></div><div><dt class="en">assuredly</dt><dd class="en">certainly</dd></div><div><dt class="en">avid</dt><dd class="en">eager</dd></div><div><dt class="en">barren</dt><dd class="en">lifeless</dd></div><div><dt class="en">bracketing</dt><dd class="en">setting limits on</dd></div><div><dt class="en">census</dt><dd class="en">count</dd></div><div><dt class="en">clear</dt><dd class="en">unobstructed</dd></div><div><dt class="en">compound</dt><dd class="en">worsen</dd></div><div><dt class="en">considerably</dt><dd class="en">substantially</dd></div><div><dt class="en">conspicuous</dt><dd class="en">easily noticed</dd></div><div><dt class="en">consume</dt><dd class="en">eat</dd></div><div><dt class="en">conventional</dt><dd class="en">established</dd></div><div><dt class="en">converge</dt><dd class="en">gather</dd></div><div><dt class="en">cope</dt><dd class="en">manage</dd></div><div><dt class="en">counterpart</dt><dd class="en">equivalent</dd></div><div><dt class="en">counts</dt><dd class="en">matters</dd></div><div><dt class="en">crude</dt><dd class="en">rough</dd></div><div><dt class="en">dependable</dt><dd class="en">reliable</dd></div><div><dt class="en">depleted</dt><dd class="en">used up</dd></div><div><dt class="en">deposited</dt><dd class="en">placed</dd></div><div><dt class="en">devised</dt><dd class="en">designed</dd></div><div><dt class="en">discarded</dt><dd class="en">thrown away</dd></div><div><dt class="en">discrepancy</dt><dd class="en">difference</dd></div><div><dt class="en">displaced</dt><dd class="en">took the place of</dd></div><div><dt class="en">dispose of</dt><dd class="en">get rid of</dd></div><div><dt class="en">distinctive</dt><dd class="en">characteristic</dd></div><div><dt class="en">diverse</dt><dd class="en">dissimilar</dd></div><div><dt class="en">durable</dt><dd class="en">long-lasting</dd></div><div><dt class="en">eclectic</dt><dd class="en">drawn from diverse sources</dd></div><div><dt class="en">elaborate</dt><dd class="en">detailed</dd></div><div><dt class="en">elapsed</dt><dd class="en">passed</dd></div><div><dt class="en">emerging</dt><dd class="en">coming out</dd></div><div><dt class="en">endured</dt><dd class="en">underwent</dd></div><div><dt class="en">erected</dt><dd class="en">built</dd></div><div><dt class="en">erratic</dt><dd class="en">unpredictable</dd></div><div><dt class="en">excludes</dt><dd class="en">keeps out</dd></div><div><dt class="en">extent</dt><dd class="en">size</dd></div><div><dt class="en">fabricated</dt><dd class="en">made</dd></div><div><dt class="en">faithful</dt><dd class="en">accurate</dd></div><div><dt class="en">fells</dt><dd class="en">cuts down</dd></div><div><dt class="en">flourished</dt><dd class="en">thrived</dd></div><div><dt class="en">forages</dt><dd class="en">searches for food</dd></div><div><dt class="en">foreshadows</dt><dd class="en">anticipates</dd></div><div><dt class="en">formidable</dt><dd class="en">impressive</dd></div><div><dt class="en">fragmentary</dt><dd class="en">incomplete</dd></div><div><dt class="en">gauges</dt><dd class="en">estimates</dd></div><div><dt class="en">gesture</dt><dd class="en">expression</dd></div><div><dt class="en">glare</dt><dd class="en">intense brightness</dd></div><div><dt class="en">heaped</dt><dd class="en">piled</dd></div><div><dt class="en">initiate</dt><dd class="en">cause</dd></div><div><dt class="en">innovation</dt><dd class="en">new idea</dd></div><div><dt class="en">intimate</dt><dd class="en">close</dd></div><div><dt class="en">justify</dt><dd class="en">prove</dd></div><div><dt class="en">lags</dt><dd class="en">trails</dd></div><div><dt class="en">lies</dt><dd class="en">is located</dd></div><div><dt class="en">limits</dt><dd class="en">boundaries</dd></div><div><dt class="en">maxim</dt><dd class="en">principle</dd></div><div><dt class="en">modest</dt><dd class="en">limited</dd></div><div><dt class="en">momentum</dt><dd class="en">driving force</dd></div><div><dt class="en">myriad</dt><dd class="en">numerous</dd></div><div><dt class="en">obscured</dt><dd class="en">hid</dd></div><div><dt class="en">obstructing</dt><dd class="en">blocking</dd></div><div><dt class="en">parted</dt><dd class="en">broke</dd></div><div><dt class="en">perforated</dt><dd class="en">punched with holes</dd></div><div><dt class="en">persisted</dt><dd class="en">persevered</dd></div><div><dt class="en">plunge</dt><dd class="en">penetrate</dd></div><div><dt class="en">pooled</dt><dd class="en">combined</dd></div><div><dt class="en">precarious</dt><dd class="en">insecure</dd></div><div><dt class="en">precise</dt><dd class="en">exact</dd></div><div><dt class="en">premature</dt><dd class="en">too early</dd></div><div><dt class="en">progressively</dt><dd class="en">steadily</dd></div><div><dt class="en">provisioning</dt><dd class="en">supplying</dd></div><div><dt class="en">radiated</dt><dd class="en">spread outward</dd></div><div><dt class="en">ratified</dt><dd class="en">formally approved</dd></div><div><dt class="en">reconcile</dt><dd class="en">bring into agreement</dd></div><div><dt class="en">reinforce</dt><dd class="en">strengthen</dd></div><div><dt class="en">relinquished</dt><dd class="en">gave up</dd></div><div><dt class="en">remarkable</dt><dd class="en">significant</dd></div><div><dt class="en">remnants</dt><dd class="en">surviving portions</dd></div><div><dt class="en">resembled</dt><dd class="en">was similar to</dd></div><div><dt class="en">restraint</dt><dd class="en">moderation</dd></div><div><dt class="en">retained</dt><dd class="en">kept</dd></div><div><dt class="en">Scarcely</dt><dd class="en">barely</dd></div><div><dt class="en">scored</dt><dd class="en">cut shallow lines in</dd></div><div><dt class="en">served as</dt><dd class="en">functioned as</dd></div><div><dt class="en">sharp decline</dt><dd class="en">steep drop</dd></div><div><dt class="en">shielded</dt><dd class="en">protected</dd></div><div><dt class="en">shun</dt><dd class="en">avoid</dd></div><div><dt class="en">sites</dt><dd class="en">places</dd></div><div><dt class="en">sluggish</dt><dd class="en">slow-moving</dd></div><div><dt class="en">sorted</dt><dd class="en">classified</dd></div><div><dt class="en">spontaneously</dt><dd class="en">on their own</dd></div><div><dt class="en">staggering</dt><dd class="en">astonishing</dd></div><div><dt class="en">staked</dt><dd class="en">risked</dd></div><div><dt class="en">static</dt><dd class="en">unchanging</dd></div><div><dt class="en">stricken</dt><dd class="en">afflicted</dd></div><div><dt class="en">sustain</dt><dd class="en">prolong</dd></div><div><dt class="en">tracts</dt><dd class="en">areas</dd></div><div><dt class="en">ultimate</dt><dd class="en">final</dd></div><div><dt class="en">unmistakably</dt><dd class="en">clearly</dd></div><div><dt class="en">unsteady</dt><dd class="en">irregular</dd></div><div><dt class="en">unveiled</dt><dd class="en">made public</dd></div><div><dt class="en">vigorously</dt><dd class="en">forcefully</dd></div><div><dt class="en">vindicated</dt><dd class="en">shown to be correct</dd></div></dl>
+</details>
+
 <h3>Listening</h3>
-<p>Susunan kelompok soal sama di kedua tes latihan resmi:</p>
-<div class="tbl">
-<table>
-<thead><tr><th scope="col">Bagian</th><th scope="col">Nomor</th><th scope="col">Isi</th></tr></thead>
-<tbody>
-<tr><th scope="row">Part A</th><td>1–30</td><td>30 percakapan pendek, satu soal per percakapan</td></tr>
-<tr><th scope="row">Part B</th><td>31–37</td><td>2 percakapan panjang (4 dan 3 soal)</td></tr>
-<tr><th scope="row">Part C</th><td>38–50</td><td>3 ceramah (4, 5, dan 4 soal)</td></tr>
-</tbody>
-</table>
-</div>
 <div class="tbl">
 <table>
 <caption>Pertanyaan Part A pada 60 soal resmi</caption>
-<thead><tr><th scope="col">Jenis</th><th scope="col">Pertanyaan khas</th><th class="r" scope="col">Jumlah</th></tr></thead>
+<thead><tr><th scope="col">Jenis soal</th><th scope="col">Pertanyaan khas</th><th class="r" scope="col">Jumlah</th></tr></thead>
 <tbody>
-<tr><th scope="row">Maksud tersirat</th><td class="en">What does the woman imply? / What can be inferred about the man?</td><td class="r">27</td></tr>
-<tr><th scope="row">Maksud ucapan</th><td class="en">What does the man mean?</td><td class="r">22</td></tr>
-<tr><th scope="row">Tindakan berikutnya</th><td class="en">What will the woman probably do next?</td><td class="r">5</td></tr>
-<tr><th scope="row">Saran</th><td class="en">What does the man suggest the woman do?</td><td class="r">4</td></tr>
+<tr><th scope="row">Implication</th><td class="en">What does the woman imply? / What can be inferred about the man?</td><td class="r">27</td></tr>
+<tr><th scope="row">Meaning</th><td class="en">What does the man mean?</td><td class="r">22</td></tr>
+<tr><th scope="row">Future action</th><td class="en">What will the woman probably do next?</td><td class="r">5</td></tr>
+<tr><th scope="row">Suggestion</th><td class="en">What does the man suggest the woman do?</td><td class="r">4</td></tr>
 <tr><th scope="row">Detail</th><td class="en">What does the woman want to know?</td><td class="r">2</td></tr>
 </tbody>
 </table>
 </div>
+
+<h4>Pola yang diuji pada Part A</h4>
 <ul>
-  <li>Part A banyak memakai idiom dan jawaban tidak langsung. Jawaban yang mengulang kata dari rekaman sering merupakan jebakan.</li>
-  <li>Part B dan C: soal pertama setiap percakapan atau ceramah selalu menanyakan topik atau tujuan (10 dari 10). Soal sisanya sebagian besar detail (<span class="en">According to the professor, …</span>), sehingga perhatikan contoh, angka, dan alasan yang disebut.</li>
+  <li>Soal hampir selalu menanyakan ucapan pembicara kedua. Jawaban benar adalah parafrase ucapan itu.</li>
+  <li>Pilihan yang memuat kata berbunyi mirip dengan kata di rekaman biasanya pengecoh.</li>
+  <li>Jawaban sering tidak langsung: pertanyaan dijawab dengan pertanyaan lain, alasan, atau informasi tambahan.</li>
+  <li>Situasi yang umum: kuliah, tugas, ujian, perpustakaan, asrama, pendaftaran mata kuliah, dan kegiatan kampus.</li>
+</ul>
+<div class="tbl">
+<table class="ux">
+<caption>Ungkapan yang sering menentukan jawaban</caption>
+<thead><tr><th scope="col">Fungsi</th><th scope="col">Ungkapan</th></tr></thead>
+<tbody>
+<tr><th scope="row">Setuju<span class="no">Pembicara sependapat.</span></th><td class="en">So do I. <br>Me too. <br>Neither do I. <br>You can say that again. <br>I couldn’t agree more.</td></tr>
+<tr><th scope="row">Ragu atau tidak setuju<span class="no">Pembicara tidak yakin atau tidak sependapat.</span></th><td class="en">I’m not so sure. <br>I doubt it. <br>Not that I know of.</td></tr>
+<tr><th scope="row">Saran<span class="no">Pembicara menyarankan sesuatu.</span></th><td class="en">Why don’t you …? <br>How about …? <br>You’d better … <br>If I were you, …</td></tr>
+<tr><th scope="row">Kebalikan kenyataan<span class="no">Kenyataannya sebaliknya: tidak punya, tidak tahu, atau tidak melakukan.</span></th><td class="en">I wish I had … <br>If I had known, … <br>I should have …</td></tr>
+<tr><th scope="row">Terkejut<span class="no">Pembicara tidak menyangka hal itu.</span></th><td class="en">Really? <br>You mean …? <br>I didn’t know …</td></tr>
+<tr><th scope="row">Negatif<span class="no">Dua negasi bermakna positif; <i>hardly, barely, scarcely</i> berarti hampir tidak.</span></th><td class="en">It’s not unusual. <br>Nobody was absent. <br>I can hardly …</td></tr>
+<tr><th scope="row">Kausatif<span class="no">Orang lain yang melakukan pekerjaan itu.</span></th><td class="en">I had my car repaired. <br>She got her hair cut.</td></tr>
+<tr><th scope="row">Menolak ajakan<span class="no">Pembicara menolak secara halus dan menunda.</span></th><td class="en">Maybe some other time. <br>I’ll take a rain check.</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tbl">
+<table>
+<caption>Idiom yang sering muncul</caption>
+<thead><tr><th scope="col">Idiom</th><th scope="col">Makna</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="en">I don’t feel up to it</th><td>tidak sanggup atau tidak ingin melakukannya</td></tr>
+<tr><th scope="row" class="en">It’s probably for the best</th><td>mungkin itu yang terbaik</td></tr>
+<tr><th scope="row" class="en">call it a day</th><td>berhenti bekerja untuk hari ini</td></tr>
+<tr><th scope="row" class="en">hit the books</th><td>belajar dengan serius</td></tr>
+<tr><th scope="row" class="en">under the weather</th><td>kurang sehat</td></tr>
+<tr><th scope="row" class="en">a piece of cake</th><td>sangat mudah</td></tr>
+<tr><th scope="row" class="en">out of the question</th><td>tidak mungkin</td></tr>
+<tr><th scope="row" class="en">sleep on it</th><td>memikirkannya dulu sebelum memutuskan</td></tr>
+<tr><th scope="row" class="en">see eye to eye</th><td>sependapat</td></tr>
+<tr><th scope="row" class="en">fill in for someone</th><td>menggantikan seseorang untuk sementara</td></tr>
+<tr><th scope="row" class="en">drop by</th><td>mampir</td></tr>
+<tr><th scope="row" class="en">run into someone</th><td>bertemu tanpa sengaja</td></tr>
+<tr><th scope="row" class="en">catch up on</th><td>mengejar yang tertinggal</td></tr>
+<tr><th scope="row" class="en">pull an all-nighter</th><td>begadang semalaman untuk belajar atau bekerja</td></tr>
+<tr><th scope="row" class="en">be all ears</th><td>siap mendengarkan</td></tr>
+<tr><th scope="row" class="en">in the same boat</th><td>mengalami kesulitan yang sama</td></tr>
+<tr><th scope="row" class="en">give someone a hand</th><td>membantu seseorang</td></tr>
+<tr><th scope="row" class="en">on the tip of my tongue</th><td>hampir teringat</td></tr>
+<tr><th scope="row" class="en">not my cup of tea</th><td>bukan kesukaan saya</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>Part B dan Part C</h4>
+<ul>
+  <li>Part B (31–37): 2 percakapan dengan 4 dan 3 soal. Part C (38–50): 3 ceramah dengan 4, 5, dan 4 soal.</li>
+  <li>Soal pertama setiap percakapan dan ceramah selalu menanyakan topik atau tujuan (10 dari 10): <span class="en">What is the conversation mainly about? / What is the main purpose of the talk?</span></li>
+  <li>Soal berikutnya sebagian besar soal detail dan muncul sesuai urutan rekaman: <span class="en">According to the professor, … / What kind of … / Why does the professor mention …?</span></li>
+  <li>Catat angka, tahun, contoh, alasan, dan perbandingan yang disebut pembicara.</li>
+</ul>
+<h4>Topik percakapan dan ceramah pada tes resmi</h4>
+<ul class="cols">
+  <li>Kontes menyanyi</li>
+  <li>Pengaruh pada karya seorang seniman</li>
+  <li>Peran sentuhan dalam pemasaran</li>
+  <li>Kekeliruan tafsir sejarah</li>
+  <li>Jejak kaki fosil yang baru ditemukan</li>
+  <li>Konser yang dihadiri seorang mahasiswa</li>
+  <li>Polusi cahaya</li>
+  <li>Studi longitudinal dan studi <i>cross-sectional</i></li>
+  <li>Variasi medan gravitasi Bumi</li>
+  <li>Industri penting abad ke-19</li>
 </ul>
 
 <h3>Rencana belajar per target skor</h3>
-<p>Isi tabel berikut diringkas dari deskriptor skor resmi ETS. Angka di judul tiap tingkat adalah skor minimum total dan per bagian (Listening, Structure, Reading).</p>
+<p>Isi bagian ini diringkas dari deskriptor skor resmi ETS. Angka di judul tiap tingkat adalah skor minimum total, lalu skor minimum Listening, Structure, dan Reading.</p>
 <div class="lvls">
   <section class="lvl" aria-labelledby="lvA2"><h4 id="lvA2">A2 · total 343 <span>(38, 32, 33)</span></h4>
-    <dl><dt>Structure</dt><dd>Tense dasar, subjek tunggal-jamak sederhana, <i>linking verb</i>, perbandingan sederhana, kata sambung dan preposisi umum.</dd>
-    <dt>Listening</dt><dd>Ide pokok percakapan sehari-hari, kosakata dasar, kata ganti dasar.</dd>
-    <dt>Reading</dt><dd>Makna umum kalimat sederhana, rujukan <i>it/they</i>, mencari informasi yang ditunjuk (<span class="en">in line x</span>).</dd></dl></section>
+    <dl><dt>Structure</dt><dd><i>Tense</i> yang umum, <i>subject singular-plural</i> dalam kalimat sederhana, <i>linking verb</i>, <i>comparative</i> sederhana, serta <i>conjunction</i> dan <i>preposition</i> yang umum.</dd>
+    <dt>Listening</dt><dd><i>Main idea</i> percakapan sehari-hari, kosakata dasar, dan rujukan <i>pronoun</i> dasar.</dd>
+    <dt>Reading</dt><dd>Makna umum kalimat sederhana, rujukan <i>it/they</i>, dan informasi yang lokasinya ditunjukkan (<span class="en">in line x</span>).</dd></dl></section>
   <section class="lvl" aria-labelledby="lvB1"><h4 id="lvB1">B1 · total 433 <span>(46, 43, 41)</span></h4>
-    <dl><dt>Structure</dt><dd>Tense umum termasuk pasif, <i>there is/are</i>, kata kerja yang menuntut <i>to</i>, <i>-ing</i>, atau <i>that</i>, klausa dengan <i>before/if</i>, struktur kalimat walau subjek dan kata kerja berjauhan.</dd>
-    <dt>Listening</dt><dd>Idiom umum (<span class="en">I don’t feel up to it</span>), saran tidak langsung, undangan dan permintaan maaf, rujukan kata ganti.</dd>
-    <dt>Reading</dt><dd>Proses dan cerita sederhana, informasi yang diparafrasakan, perbandingan, kata sambung <i>and/or/but</i>.</dd></dl></section>
+    <dl><dt>Structure</dt><dd><i>Tense</i> umum termasuk <i>passive voice</i>, <i>there is/are</i>, <i>verb</i> yang menuntut <i>infinitive</i>, <i>gerund</i>, atau klausa <i>that</i>, klausa dengan <i>before/if</i>, dan struktur kalimat yang <i>subject</i> serta <i>verb</i>-nya berjauhan.</dd>
+    <dt>Listening</dt><dd><i>Idiom</i> umum (<span class="en">I don’t feel up to it</span>), saran tidak langsung, ungkapan undangan dan permintaan maaf, dan rujukan <i>pronoun</i>.</dd>
+    <dt>Reading</dt><dd>Uraian proses dan narasi sederhana, informasi yang diparafrasakan, perbandingan, dan <i>conjunction and/or/but</i>.</dd></dl></section>
   <section class="lvl" aria-labelledby="lvB2"><h4 id="lvB2">B2 · total 543 <span>(55, 53, 55)</span></h4>
-    <dl><dt>Structure</dt><dd>Bentuk kata dengan akhiran, penjelas nomina (partisipel, klausa relatif, aposisi), pasangan preposisi tetap (<i>refer to</i>), pengecualian aturan.</dd>
-    <dt>Listening</dt><dd>Makna tersirat dari dua ucapan, idiom (<span class="en">It’s probably for the best</span>), ide pokok dan detail yang ditekankan dalam ceramah.</dd>
-    <dt>Reading</dt><dd>Teks sains dan sosial, ide pokok dan detail yang tersurat maupun tersirat.</dd></dl></section>
+    <dl><dt>Structure</dt><dd><i>Word form</i> dengan <i>suffix</i>, <i>modifier</i> untuk <i>noun</i> (<i>participle</i>, <i>adjective clause</i>, <i>appositive</i>), <i>verb</i> dengan <i>preposition</i> tetap (<i>refer to</i>), dan pengecualian aturan.</dd>
+    <dt>Listening</dt><dd>Implikasi dari dua ujaran, <i>idiom</i> (<span class="en">It’s probably for the best</span>), serta <i>main idea</i> dan detail yang ditekankan dalam ceramah.</dd>
+    <dt>Reading</dt><dd>Teks akademik bertopik sains dan sosial, serta <i>main idea</i> dan detail yang tersurat maupun tersirat.</dd></dl></section>
   <section class="lvl" aria-labelledby="lvC1"><h4 id="lvC1">C1 · total 620 <span>(62, 64, 60)</span></h4>
-    <dl><dt>Structure</dt><dd>Tense yang jarang, subjunctive, klausa ringkas (<i>while eating</i>), kalimat kompleks, inversi (<span class="en">Only recently was the star discovered</span>).</dd>
-    <dt>Listening</dt><dd>Ide pokok yang harus disimpulkan, urutan waktu yang rumit, kosakata abstrak.</dd>
-    <dt>Reading</dt><dd>Teks abstrak, kosakata akademik yang jarang, hubungan antarkalimat tanpa kata penanda.</dd></dl></section>
+    <dl><dt>Structure</dt><dd><i>Tense</i> yang jarang dipakai, <i>subjunctive</i>, <i>reduced clause</i> (<i>while eating</i>, <i>how to go</i>), kelengkapan kalimat kompleks, dan <i>inversion</i> (<span class="en">Only recently was the star discovered</span>).</dd>
+    <dt>Listening</dt><dd><i>Main idea</i> yang harus disimpulkan, hubungan waktu yang kompleks, dan kosakata abstrak.</dd>
+    <dt>Reading</dt><dd>Teks abstrak, kosakata akademik yang jarang, dan hubungan antarkalimat tanpa <i>discourse marker</i>.</dd></dl></section>
 </div>
 
 <details class="basis-d">
 <summary>Dasar data dan batasannya</summary>
 <ul>
-  <li>Topik grammar diberi label oleh lima agen AI (Sonnet) dengan 20 kategori. Sebanyak 51 dari 640 soal ditandai ragu, dan frasa partisipel di awal kalimat dapat masuk kalimat penjelas benda atau klausa keterangan.</li>
-  <li>Dari 16 paket, Mock Test 16 berasal dari soal resmi ETS. Tiga belas paket lain ditulis AI dengan meniru gaya soal ITP, sehingga persentase paket menggambarkan bahan latihan situs, bukan tes asli. Contohnya, inversi 8% di paket tetapi 2 dari 80 di soal resmi, sedangkan preposisi 3% di paket tetapi 8 dari 80 di soal resmi.</li>
+  <li>Sumber: 640 soal Structure and Written Expression pada Mock Test 1–16, serta 80 soal Structure, 98 soal Reading, dan 100 soal Listening dari Practice Test A dan B resmi ETS. Format TOEFL ITP Level 1 tidak berubah pada 2026; pembaruan ETS 2026 hanya berlaku untuk TOEFL iBT.</li>
+  <li>Topik <i>grammar</i> setiap soal diberi label oleh lima agen AI (Sonnet) dengan 20 kategori. Sebanyak 51 dari 640 soal ditandai ragu, dan frasa <i>participle</i> di awal kalimat dapat masuk kategori <i>adjective clause</i> atau <i>adverb clause</i>.</li>
+  <li>Dari 16 paket, Mock Test 16 berasal dari soal resmi ETS. Tiga belas paket lain ditulis AI dengan meniru gaya soal ITP, sehingga persentase paket menggambarkan bahan latihan situs, bukan tes asli. Contohnya, <i>inversion</i> 8% di paket, tetapi 2 dari 80 di soal resmi, sedangkan <i>preposition</i> 3% di paket, tetapi 8 dari 80 di soal resmi.</li>
   <li>Soal resmi berasal dari Practice Test A dan B (<span class="en">TOEFL ITP Practice Tests Level 1 Volume 3</span>, ETS 2020). Sampelnya kecil, jadi selisih satu atau dua soal tidak bermakna.</li>
   <li>Jenis soal Reading dan Listening resmi dihitung dari kalimat pertanyaannya. Dua soal Reading tidak terbaca dari berkas PDF.</li>
-  <li>ETS tidak menerbitkan frekuensi topik. Penelitian di Indonesia (antara lain <a href="https://ejournal.uin-suska.ac.id/index.php/IJIELT/article/download/13773/6622" target="_blank" rel="noopener">UIN Suska Riau, 2021</a>) mengukur topik yang sulit bagi mahasiswa, seperti struktur sejajar, klausa ringkas, dan adjektiva-adverbia, bukan frekuensinya. Kisi-kisi lain yang beredar di internet juga tidak menyertakan data; topik yang paling sering mereka sebut adalah kesesuaian subjek dan kata kerja serta struktur sejajar.</li>
+  <li>ETS tidak menerbitkan frekuensi topik. Penelitian di Indonesia (antara lain <a href="https://ejournal.uin-suska.ac.id/index.php/IJIELT/article/download/13773/6622" target="_blank" rel="noopener">UIN Suska Riau, 2021</a>) mengukur topik yang sulit bagi mahasiswa, seperti <i>parallel structure</i>, <i>reduced clause</i>, dan <i>adjective-adverb</i>, bukan frekuensinya. Kisi-kisi lain yang beredar di internet juga tidak menyertakan data; topik yang paling sering mereka sebut adalah <i>subject-verb agreement</i> dan <i>parallel structure</i>.</li>
   <li>Sumber ETS: <a href="https://www.ets.org/toefl/itp/test-content.html" target="_blank" rel="noopener">format tes</a>, <a href="https://www.ets.org/toefl/itp/scoring.html" target="_blank" rel="noopener">skor dan CEFR</a>, <a href="https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-itp-level-1-score-descriptors.pdf" target="_blank" rel="noopener">deskriptor skor Level 1</a>, dan <a href="https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/upcoming-updates-jan-2026.html" target="_blank" rel="noopener">pembaruan 2026 untuk iBT</a>.</li>
 </ul>
 </details>
