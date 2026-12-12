@@ -2,6 +2,13 @@
 
 Repo ini memuat 16 paket. Paket HOTS tampil sebagai Mock Test 1; urutan paket lain ditetapkan melalui `ORDER` di `tools/build-data.mjs`. Nomor Mock pada catatan di bawah merujuk ke id internal (`m1`, `m2`, dan seterusnya). Tiap paket memiliki 40 soal Structure & Written Expression dan 50 soal Reading. Semua soal memiliki pembahasan. Tiap soal Structure & Written Expression juga memiliki lima contoh latihan.
 
+## Penambahan 2026-12-12
+
+- Paket baru `m22` (tampil sebagai Mock Test 17) dirakit dari bahan Reading 225 dan SWE 525: 40 soal Structure & Written Expression dan 5 bacaan / 50 soal Reading, lengkap dengan pembahasan panjang dan lima contoh latihan per soal grammar. Sumbernya adalah screenshot ujian; catatan lengkapnya ada di `pembahasan_swe525.md` dan `pembahasan_reading225.md`.
+- `pembahasan_reading225.md` dilengkapi menjadi 5 bacaan utuh, 50 soal berbahasa Inggris dengan opsi A-D, kunci, dan pembahasan.
+- Panjang bacaan `m22` (273-370 kata) berada di bawah batas 400 kata pada `check-mock`; ini sesuai sumber aslinya dan tidak dipanjangkan. Sebaran kunci Written Expression juga tidak seimbang (11 dari 25 berkunci D) karena posisi kesalahan mengikuti kalimat sumber.
+
+
 Situs terbit di [Claude Artifact](https://claude.ai/artifact/Ve934LfKez6HrpQLkXZFgR) dan [GitHub Pages](https://muhammad-zainal-muttaqin.github.io/toefl/).
 
 ## Penambahan 2026-12-08

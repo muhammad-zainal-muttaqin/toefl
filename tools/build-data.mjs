@@ -179,7 +179,7 @@ for (const t of tests) {
 // Urutan tampil: paket HOTS (m11) di posisi pertama, paket lain diacak. Id tetap agar progres tersimpan tidak berubah.
 // Paket pengganti memakai id baru. Id yang dipensiunkan tetap diurai, tetapi tidak diterbitkan.
 const RETIRED = ['m1', 'm2', 'm3', 'm13', 'm14'];
-const ORDER = ['m11', 'm7', 'm19', 'm18', 'm9', 'm16', 'm20', 'm5', 'm10', 'm17', 'm12', 'm6', 'm4', 'm15', 'm8', 'm21'];
+const ORDER = ['m11', 'm7', 'm19', 'm18', 'm9', 'm16', 'm20', 'm5', 'm10', 'm17', 'm12', 'm6', 'm4', 'm15', 'm8', 'm21', 'm22'];
 if (!CHECK) {
   for (const id of RETIRED) tests.splice(tests.findIndex((t) => t.id === id), 1);
   const missing = ORDER.filter((id) => !tests.some((t) => t.id === id));
